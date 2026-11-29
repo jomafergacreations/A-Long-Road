@@ -1,0 +1,497 @@
+{
+ "_meta": {
+  "fuente": "powerpyx-100",
+  "regla_100": "La lista 100% se desbloquea tras la historia (Progreso > Estadísticas > 100% Completion). Nada es perdible. Requiere todo: robos (bancos/préstamos/cámaras), hallazgos submarinos, galerías de tiro, drones y barajas de Bret.",
+  "ubicaciones": "Solo Kenton Sets y Meditaciones tienen ya ubicaciones descritas. El resto: cada guía enlazada da las ubicaciones con capturas del mapa, sin coordenadas en texto. Hay que marcarlas a mano sobre el mapa o importarlas de un conjunto de datos abierto.",
+  "otras_actividades_confirmadas": "Pesca, gimnasio, boxeo/lucha, buceo, esquí acuático, kayak, motos de agua, patinete eléctrico, salto BASE/paracaidismo, clubes nocturnos, clubes de striptease, apuestas, TV, compras (Vandal, 31/8/2026, previo al lanzamiento).",
+  "fecha": "2026-11-29"
+ },
+ "categorias": [
+  {
+   "grupo": "Historia y tareas",
+   "nombre_original": "Story Completion",
+   "nombre_es": "Completar la historia",
+   "requisito_100": null,
+   "total": null,
+   "guia_ubicaciones": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+   "ubicaciones": []
+  },
+  {
+   "grupo": "Historia y tareas",
+   "nombre_original": "Optional Tasks",
+   "nombre_es": "Tareas opcionales",
+   "requisito_100": 100,
+   "total": null,
+   "guia_ubicaciones": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+   "ubicaciones": []
+  },
+  {
+   "grupo": "Historia y tareas",
+   "nombre_original": "Gang Operations",
+   "nombre_es": "Operaciones de bandas",
+   "requisito_100": 39,
+   "total": 39,
+   "guia_ubicaciones": "https://www.powerpyx.com/gta-6-all-illegal-gang-operations-locations/",
+   "ubicaciones": []
+  },
+  {
+   "grupo": "Historia y tareas",
+   "nombre_original": "Bank Jobs",
+   "nombre_es": "Golpes a bancos",
+   "requisito_100": 22,
+   "total": 22,
+   "guia_ubicaciones": "https://www.powerpyx.com/gta-6-all-bank-jobs-locations-bank-vaults/",
+   "ubicaciones": []
+  },
+  {
+   "grupo": "Historia y tareas",
+   "nombre_original": "Payday Loan Jobs",
+   "nombre_es": "Trabajos de préstamos rápidos",
+   "requisito_100": 7,
+   "total": 7,
+   "guia_ubicaciones": "https://www.powerpyx.com/gta-6-all-payday-loans-jobs-locations/",
+   "ubicaciones": []
+  },
+  {
+   "grupo": "Historia y tareas",
+   "nombre_original": "Smash 'N' Grabs",
+   "nombre_es": "Robos relámpago",
+   "requisito_100": 34,
+   "total": 35,
+   "guia_ubicaciones": "https://www.powerpyx.com/gta-6-all-smash-n-grabs-locations/",
+   "ubicaciones": []
+  },
+  {
+   "grupo": "Historia y tareas",
+   "nombre_original": "Stick Ups",
+   "nombre_es": "Atracos a tiendas",
+   "requisito_100": 50,
+   "total": 91,
+   "guia_ubicaciones": "https://www.powerpyx.com/gta-6-all-convenience-stores-locations/",
+   "ubicaciones": []
+  },
+  {
+   "grupo": "Historia y tareas",
+   "nombre_original": "Narcotics Fenced",
+   "nombre_es": "Narcóticos vendidos a peristas",
+   "requisito_100": "100.000 $",
+   "total": null,
+   "guia_ubicaciones": "https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/",
+   "ubicaciones": []
+  },
+  {
+   "grupo": "Historia y tareas",
+   "nombre_original": "Jewelry Fenced",
+   "nombre_es": "Joyas vendidas a peristas",
+   "requisito_100": "100.000 $",
+   "total": null,
+   "guia_ubicaciones": "https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/",
+   "ubicaciones": []
+  },
+  {
+   "grupo": "Historia y tareas",
+   "nombre_original": "Marked Bills Fenced",
+   "nombre_es": "Billetes marcados vendidos",
+   "requisito_100": "250.000 $",
+   "total": null,
+   "guia_ubicaciones": "https://www.powerpyx.com/gta-6-all-fence-locations-how-to-fence-stolen-goods/",
+   "ubicaciones": []
+  },
+  {
+   "grupo": "Historia y tareas",
+   "nombre_original": "Vaults Hit (Large Banks)",
+   "nombre_es": "Cámaras de bancos grandes",
+   "requisito_100": 8,
+   "total": 8,
+   "guia_ubicaciones": "https://www.powerpyx.com/gta-6-all-bank-jobs-locations-bank-vaults/#large-banks",
+   "ubicaciones": []
+  },
+  {
+   "grupo": "Historia y tareas",
+   "nombre_original": "Vehicles Fenced",
+   "nombre_es": "Vehículos vendidos",
+   "requisito_100": "200.000 $",
+   "total": null,
+   "guia_ubicaciones": "https://www.powerpyx.com/gta-6-all-pay-n-spray-locations/",
+   "ubicaciones": []
+  },
+  {
+   "grupo": "Exploración y actividades",
+   "nombre_original": "Kenton Sets",
+   "nombre_es": "Pecios de Kenton",
+   "requisito_100": 5,
+   "total": 7,
+   "guia_ubicaciones": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+   "ubicaciones": [
+    {
+     "n": 1,
+     "nombre": "Nuestra Senora De La Etica Laxa",
+     "ubicacion_texto": null,
+     "tesoros": [
+      "Ancient Snuff Box",
+      "Battered Doubloon",
+      "Ceremonial Spoon",
+      "Golden Chalice",
+      "Golden Pendant"
+     ],
+     "coordenadas": null
+    },
+    {
+     "n": 2,
+     "nombre": "Nuestra Senora De La Noche",
+     "ubicacion_texto": null,
+     "tesoros": [
+      "Antique Candlestick",
+      "Dragon Pipe",
+      "Ivory Saint",
+      "Pewter Gauntlet",
+      "Purple Gemstone",
+      "Serpentine Statue",
+      "Stained Dubloon"
+     ],
+     "coordenadas": null
+    },
+    {
+     "n": 3,
+     "nombre": "Urca De Cinco Torres",
+     "ubicacion_texto": null,
+     "tesoros": [
+      "Ancient Ceremonial Mask",
+      "Ceremonial Plate",
+      "Golden Glove",
+      "Jade-Eye Cup",
+      "Rusty Doubloon",
+      "Sacred Necklace"
+     ],
+     "coordenadas": null
+    },
+    {
+     "n": 4,
+     "nombre": "Nuestra Senora Lujuriosa",
+     "ubicacion_texto": null,
+     "tesoros": [
+      "Ceremonial Bowl",
+      "Ceremonial Knife",
+      "Golden Llama",
+      "Golden Statuette",
+      "Jade-Lobe Tankard",
+      "Shiny Doubloon"
+     ],
+     "coordenadas": null
+    },
+    {
+     "n": 5,
+     "nombre": "Urca De Santa Sierra",
+     "ubicacion_texto": null,
+     "tesoros": [
+      "Brass Spyglass",
+      "Dividing Compass",
+      "Ornate Pocket Watch",
+      "Santa Sierra Bell",
+      "Silver Hip Flask",
+      "Worn Doubloon"
+     ],
+     "coordenadas": null
+    },
+    {
+     "n": 6,
+     "nombre": "Bobcat Dive Site",
+     "ubicacion_texto": "Mariana County, costa oeste (salir en barco desde Watson Bay o Capri)",
+     "tesoros": [
+      "Captain's Whistle",
+      "Pirate's Buckle",
+      "Ivory Sundial",
+      "Astrolabe",
+      "Ceramic Pirate",
+      "Naval Hourglass"
+     ],
+     "coordenadas": null
+    },
+    {
+     "n": 7,
+     "nombre": "Belpoint Strait",
+     "ubicacion_texto": "Belpoint Strait",
+     "tesoros": [
+      "Avian Plate",
+      "Ancient Ingot",
+      "Golden Fish",
+      "Lover's Grail",
+      "Ancient Bracelet"
+     ],
+     "coordenadas": null
+    }
+   ],
+   "pasos_generales": "Se desbloquean tras «Island Dreams» (cap. 1); icono de cofre morado. Ir en barco con equipo de buceo, bajar y usar el detector de metales (rueda de objetos). Progreso: Progreso > Contactos > Kenton Rees > Shipwrecks Cleared. El pecio de la historia no cuenta."
+  },
+  {
+   "grupo": "Exploración y actividades",
+   "nombre_original": "Collectible Card Sets",
+   "nombre_es": "Colecciones de cartas (480 cartas)",
+   "requisito_100": 15,
+   "total": 18,
+   "guia_ubicaciones": "https://www.powerpyx.com/gta-6-all-collectible-card-sets-locations/",
+   "ubicaciones": []
+  },
+  {
+   "grupo": "Exploración y actividades",
+   "nombre_original": "WAiNK Scans",
+   "nombre_es": "Escaneos WAiNK (31 monumentos, 35 curiosidades, 23 esculturas, 4 vallas Peewees, 15 marcas No Flusher)",
+   "requisito_100": 100,
+   "total": 108,
+   "guia_ubicaciones": "https://www.powerpyx.com/gta-6-all-waink-scan-locations/",
+   "ubicaciones": []
+  },
+  {
+   "grupo": "Exploración y actividades",
+   "nombre_original": "Underwater Discoveries",
+   "nombre_es": "Hallazgos submarinos",
+   "requisito_100": 33,
+   "total": 33,
+   "guia_ubicaciones": "https://www.powerpyx.com/gta-6-all-underwater-discoveries-locations/",
+   "ubicaciones": []
+  },
+  {
+   "grupo": "Exploración y actividades",
+   "nombre_original": "Magazines, Books & Comics",
+   "nombre_es": "Revistas, libros y cómics (27 + 7 intercambios de libros)",
+   "requisito_100": 30,
+   "total": 34,
+   "guia_ubicaciones": "https://www.powerpyx.com/gta-6-all-magazines-books-comics-locations/",
+   "ubicaciones": []
+  },
+  {
+   "grupo": "Exploración y actividades",
+   "nombre_original": "Meditation Spots",
+   "nombre_es": "Puntos de meditación (18 en 10 lugares)",
+   "requisito_100": 15,
+   "total": 18,
+   "guia_ubicaciones": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+   "ubicaciones": [
+    {
+     "n": 1,
+     "nombre": "Jason's House Meditation",
+     "ubicacion_texto": "Casa de Jason (solo cap. 1, perdible, no cuenta para 100%/trofeo)",
+     "meditaciones": 1,
+     "coordenadas": null
+    },
+    {
+     "n": 2,
+     "nombre": "Smooth Sand Meditation",
+     "ubicacion_texto": "Mariana County: banco de arena frente a la costa oeste de Capri",
+     "meditaciones": 2,
+     "coordenadas": null
+    },
+    {
+     "n": 3,
+     "nombre": "Swamp Meditation",
+     "ubicacion_texto": "Kelly County > Buckskin Swamp: muelle de madera junto a una torre mirador en mitad del pantano",
+     "meditaciones": 2,
+     "coordenadas": null
+    },
+    {
+     "n": 4,
+     "nombre": "Worn Stone Meditation",
+     "ubicacion_texto": "Kelly County: orilla del Emerald River en Camp Moonflower",
+     "meditaciones": 2,
+     "coordenadas": null
+    },
+    {
+     "n": 5,
+     "nombre": "Red Rocks Meditation",
+     "ubicacion_texto": "Kelly County: donde las vías del tren cruzan la autopista en Manifest Canyon",
+     "meditaciones": 2,
+     "coordenadas": null
+    },
+    {
+     "n": 6,
+     "nombre": "Water Wheel Meditation",
+     "ubicacion_texto": "Lummox County: junto a una noria de agua en una fábrica de papel en ruinas, sur de Moreau",
+     "meditaciones": 2,
+     "coordenadas": null
+    },
+    {
+     "n": 7,
+     "nombre": "Jutting Cliff Meditation",
+     "ubicacion_texto": "Lummox County: junto a una torre sobre una mina en Mount Kalaga National Park",
+     "meditaciones": 2,
+     "coordenadas": null
+    },
+    {
+     "n": 8,
+     "nombre": "Waterfall Meditation",
+     "ubicacion_texto": "Lummox County: al noroeste de Tallaloko, sobre una cascada de un río que fluye al este",
+     "meditaciones": 2,
+     "coordenadas": null
+    },
+    {
+     "n": 9,
+     "nombre": "Seaside Meditation",
+     "ubicacion_texto": "Leonard County: afloramiento rocoso en la playa al este de Waning Sands",
+     "meditaciones": 2,
+     "coordenadas": null
+    },
+    {
+     "n": 10,
+     "nombre": "Ascent Mountain",
+     "ubicacion_texto": "Lummox County: círculo de piedras en la cima del Mount Kalaga (aparece tras completar todas las demás)",
+     "meditaciones": 1,
+     "coordenadas": null
+    }
+   ],
+   "pasos_generales": "Icono morado. Con ambos personajes (tras «Coffee Break») cada punto cuenta doble. Si te saltas la del cap. 1, aparece «Learn to Meditate Together». Trofeo: Positive Mental Attitude. Progreso: Progreso > Colecciones > Exploración > Meditaciones."
+  },
+  {
+   "grupo": "Exploración y actividades",
+   "nombre_original": "Cocaine Flamingos",
+   "nombre_es": "Flamencos de cocaína",
+   "requisito_100": 100,
+   "total": 125,
+   "guia_ubicaciones": "https://www.powerpyx.com/gta-6-all-cocaine-flamingo-locations/",
+   "ubicaciones": []
+  },
+  {
+   "grupo": "Exploración y actividades",
+   "nombre_original": "Unique Playlists",
+   "nombre_es": "Listas de reproducción únicas",
+   "requisito_100": 2,
+   "total": 2,
+   "guia_ubicaciones": "https://www.powerpyx.com/gta-6-all-unique-playlist-collectible-locations/",
+   "ubicaciones": []
+  },
+  {
+   "grupo": "Exploración y actividades",
+   "nombre_original": "Discovered Styles",
+   "nombre_es": "Estilos (13 tatuajes Jason, 15 Lucia, 17 de revista, 34 relojes de lujo)",
+   "requisito_100": 70,
+   "total": 79,
+   "guia_ubicaciones": null,
+   "ubicaciones": []
+  },
+  {
+   "grupo": "Exploración y actividades",
+   "nombre_original": "Unique Races",
+   "nombre_es": "Carreras únicas",
+   "requisito_100": 30,
+   "total": 40,
+   "guia_ubicaciones": "https://www.powerpyx.com/gta-6-all-unique-race-locations-racing-activities/",
+   "ubicaciones": []
+  },
+  {
+   "grupo": "Exploración y actividades",
+   "nombre_original": "Race Challenge Gold Medals",
+   "nombre_es": "Oros en desafíos de carreras",
+   "requisito_100": 10,
+   "total": 13,
+   "guia_ubicaciones": "https://www.powerpyx.com/gta-6-all-race-challenge-locations-gold-medals/",
+   "ubicaciones": []
+  },
+  {
+   "grupo": "Exploración y actividades",
+   "nombre_original": "Shooting Range Gold Medals",
+   "nombre_es": "Oros en galerías de tiro (Griffin, Rodgers Ranch)",
+   "requisito_100": 42,
+   "total": 42,
+   "guia_ubicaciones": "https://www.powerpyx.com/gta-6-all-shooting-range-gold-medal-challenges/",
+   "ubicaciones": []
+  },
+  {
+   "grupo": "Exploración y actividades",
+   "nombre_original": "Video Games",
+   "nombre_es": "Videojuegos",
+   "requisito_100": 4,
+   "total": 4,
+   "guia_ubicaciones": "https://www.powerpyx.com/gta-6-all-video-game-locations/",
+   "ubicaciones": []
+  },
+  {
+   "grupo": "Exploración y actividades",
+   "nombre_original": "Pool Opponents",
+   "nombre_es": "Rivales de billar",
+   "requisito_100": 5,
+   "total": 7,
+   "guia_ubicaciones": "https://www.powerpyx.com/gta-6-all-pool-opponent-locations/",
+   "ubicaciones": []
+  },
+  {
+   "grupo": "Exploración y actividades",
+   "nombre_original": "Mini Golf",
+   "nombre_es": "Minigolf",
+   "requisito_100": 2,
+   "total": 3,
+   "guia_ubicaciones": "https://www.powerpyx.com/gta-6-all-golf-course-locations/",
+   "ubicaciones": []
+  },
+  {
+   "grupo": "Exploración y actividades",
+   "nombre_original": "Basketball Hoops",
+   "nombre_es": "Canastas",
+   "requisito_100": 90,
+   "total": 100,
+   "guia_ubicaciones": "https://www.powerpyx.com/gta-6-all-basketball-hoop-locations/",
+   "ubicaciones": []
+  },
+  {
+   "grupo": "Exploración y actividades",
+   "nombre_original": "Drone Time Trials",
+   "nombre_es": "Contrarrelojes con dron (14 lugares)",
+   "requisito_100": 42,
+   "total": 42,
+   "guia_ubicaciones": "https://www.powerpyx.com/gta-6-all-top-fun-drone-race-time-trial-locations/",
+   "ubicaciones": []
+  },
+  {
+   "grupo": "Exploración y actividades",
+   "nombre_original": "Stunts",
+   "nombre_es": "Acrobacias: 130 saltos, 202 bajo puentes, 40 vuelos en filo, 25 saltos BASE",
+   "requisito_100": 300,
+   "total": 397,
+   "guia_ubicaciones": "https://www.powerpyx.com/gta-6-all-stunt-jump-locations/",
+   "ubicaciones": []
+  },
+  {
+   "grupo": "Exploración y actividades",
+   "nombre_original": "Challenges",
+   "nombre_es": "Desafíos (8 categorías × 10)",
+   "requisito_100": 70,
+   "total": 80,
+   "guia_ubicaciones": "https://www.powerpyx.com/gta-6-all-challenges-guide/",
+   "ubicaciones": []
+  },
+  {
+   "grupo": "Exploración y actividades",
+   "nombre_original": "Bret's Target Decks",
+   "nombre_es": "Barajas de Bret (solo Jason)",
+   "requisito_100": 15,
+   "total": 15,
+   "guia_ubicaciones": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+   "ubicaciones": []
+  },
+  {
+   "grupo": "Descubrimiento",
+   "nombre_original": "Base Model Vehicles",
+   "nombre_es": "Vehículos base escaneados",
+   "requisito_100": 200,
+   "total": 277,
+   "guia_ubicaciones": "https://www.powerpyx.com/gta-6-all-vehicles-cars/",
+   "ubicaciones": []
+  },
+  {
+   "grupo": "Descubrimiento",
+   "nombre_original": "Standard Issue Weapons",
+   "nombre_es": "Armas estándar",
+   "requisito_100": 50,
+   "total": 66,
+   "guia_ubicaciones": "https://www.powerpyx.com/gta-6-all-weapons/",
+   "ubicaciones": []
+  },
+  {
+   "grupo": "Descubrimiento",
+   "nombre_original": "Animals",
+   "nombre_es": "Animales estudiados",
+   "requisito_100": 100,
+   "total": 255,
+   "guia_ubicaciones": "https://www.powerpyx.com/gta-6-all-animals/",
+   "ubicaciones": []
+  }
+ ]
+}

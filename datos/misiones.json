@@ -1,0 +1,4088 @@
+{
+ "_meta": {
+  "descripcion": "Misiones de historia y opcionales de GTA VI, ordenadas según GTABase (109 numeradas + 26 opcionales) y contrastadas con PowerPyx y TheGamer.",
+  "nota_nombres": "nombre_original = nombre en inglés. nombre_es = nombre en castellano tomado de guías españolas (Vandal: prólogo y capítulos 1-2; 3DJuegos Guías: capítulos 1-5). Ninguna de las dos afirma que sean los títulos oficiales del juego, así que nombre_es_oficial sigue vacío hasta comprobarlo en el juego. nombre_es_estado indica el grado de confirmación.",
+  "recuento_por_fuente": {
+   "TheGamer": "91 misiones (22/11/26/25/7)",
+   "GTABase": "109 numeradas + 26 opcionales = 135",
+   "PowerPyx": "~151 entradas incluyendo pasos y opcionales"
+  },
+  "fecha_recopilacion": "2026-11-29",
+  "fuentes_nombres_es": {
+   "vandal": [
+    "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/prologo",
+    "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/capitulo-1",
+    "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/capitulo-2"
+   ],
+   "3djuegosguias": [
+    "https://www.3djuegosguias.com/accion/todas-misiones-principales-gta-6-como-funcionan-capitulos-campana"
+   ]
+  }
+ },
+ "misiones": [
+  {
+   "id": "m001",
+   "capitulo": 0,
+   "orden_gtabase": "P",
+   "tipo": "principal",
+   "nombre_original": "Prologue",
+   "nombre_es_oficial": null,
+   "protagonista": "Lucia",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Lucia se reúne con su orientadora en prisión para hablar de su detención y de una posible salida anticipada.",
+   "ubicacion_texto": "Prisión (Leonida)",
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Prólogo",
+   "nombre_es_fuentes": [
+    "vandal",
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "coinciden Vandal y 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m002",
+   "capitulo": 1,
+   "orden_gtabase": 2,
+   "tipo": "principal",
+   "nombre_original": "Gone Fishing",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Un intento de contrabando se tuerce; Jason entra en territorio de los Kingfishers.",
+   "ubicacion_texto": "Pelican Valley",
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Día de pesca",
+   "nombre_es_fuentes": [
+    "vandal",
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "coinciden Vandal y 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m003",
+   "capitulo": 1,
+   "orden_gtabase": 3,
+   "tipo": "principal",
+   "nombre_original": "Gear Up",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Comprar un arma larga nueva en la Ammu-Nation local.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Equípate",
+   "nombre_es_fuentes": [
+    "vandal",
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "coinciden Vandal y 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m004",
+   "capitulo": 1,
+   "orden_gtabase": 4,
+   "tipo": "principal",
+   "nombre_original": "Unwanted Attention",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Recuperar el pago de Brian del depósito policial.",
+   "ubicacion_texto": "Hamlet",
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Atención no deseada",
+   "nombre_es_fuentes": [
+    "vandal",
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "coinciden Vandal y 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m005",
+   "capitulo": 1,
+   "orden_gtabase": 5,
+   "tipo": "principal",
+   "nombre_original": "Lab Fees",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Cobrar el alquiler de Brian en una tienda de regalos con trastienda.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Costes de laboratorio",
+   "nombre_es_fuentes": [
+    "vandal",
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "coinciden Vandal y 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m006",
+   "capitulo": 1,
+   "orden_gtabase": 6,
+   "tipo": "principal",
+   "nombre_original": "Pipework",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Cobrar el alquiler a la inquilina Mandy y hacer reparaciones en la casa.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Fontanería",
+   "nombre_es_fuentes": [
+    "vandal",
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "coinciden Vandal y 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m007",
+   "capitulo": 1,
+   "orden_gtabase": 7,
+   "tipo": "principal",
+   "nombre_original": "Just a Scratch",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Llevar el Ganado dañado al taller de Joey (Coastal Auto Care).",
+   "ubicacion_texto": "Coastal Auto Care",
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Es solo un rasguño",
+   "nombre_es_fuentes": [
+    "vandal",
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "coinciden Vandal y 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m008",
+   "capitulo": 1,
+   "orden_gtabase": null,
+   "tipo": "opcional",
+   "nombre_original": "Get Shirley's Rum",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": true,
+   "golpe": null,
+   "descripcion": "Comprar ron para la vecina Shirley en la tienda. Exclusiva del capítulo 1.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Consigue el ron de Shirley",
+   "nombre_es_fuentes": [
+    "vandal"
+   ],
+   "nombre_es_estado": "solo Vandal",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m009",
+   "capitulo": 1,
+   "orden_gtabase": null,
+   "tipo": "opcional",
+   "nombre_original": "Steal the Scooter",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": true,
+   "golpe": null,
+   "descripcion": "El plan de Shirley con el patinete eléctrico de un vecino. Exclusiva del capítulo 1.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Roba la scooter",
+   "nombre_es_fuentes": [
+    "vandal"
+   ],
+   "nombre_es_estado": "solo Vandal",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m010",
+   "capitulo": 1,
+   "orden_gtabase": 8,
+   "tipo": "principal",
+   "nombre_original": "Hey Arnold!",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Ayudar a localizar al agente inmobiliario Arnold, que ha dejado de contestar.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "¡Oye, Arnold!",
+   "nombre_es_fuentes": [
+    "vandal",
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "coinciden Vandal y 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m011",
+   "capitulo": 1,
+   "orden_gtabase": 9,
+   "tipo": "principal",
+   "nombre_original": "Island Dreams",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Guiar la inmersión de la despedida de soltero de Kenton hasta un pecio; búsqueda opcional de tesoro. Desbloquea los Kenton Sets.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Island Dreams",
+   "nombre_es_fuentes": [
+    "vandal",
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "coinciden Vandal y 3DJuegos Guías",
+   "nombre_es_nota": "Ambas fuentes lo dejan en inglés."
+  },
+  {
+   "id": "m012",
+   "capitulo": 1,
+   "orden_gtabase": 10,
+   "tipo": "principal",
+   "nombre_original": "Feng Shui",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Reorganizar los muebles antes de que llegue Lucia.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Feng Shui",
+   "nombre_es_fuentes": [
+    "vandal",
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "coinciden Vandal y 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m013",
+   "capitulo": 1,
+   "orden_gtabase": null,
+   "tipo": "opcional",
+   "nombre_original": "Pick Up Groceries",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Comprar comida y llevarla a casa antes de que llegue Lucia.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m014",
+   "capitulo": 1,
+   "orden_gtabase": null,
+   "tipo": "opcional",
+   "nombre_original": "Buy Flowers",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Encargar flores a domicilio para Lucia.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m015",
+   "capitulo": 1,
+   "orden_gtabase": null,
+   "tipo": "opcional",
+   "nombre_original": "Buy Lucia a Necklace",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Comprar un collar en The Siren's Chest.",
+   "ubicacion_texto": "The Siren's Chest",
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m016",
+   "capitulo": 1,
+   "orden_gtabase": null,
+   "tipo": "opcional",
+   "nombre_original": "Get The Chop",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Cortarse el pelo o arreglarse la barba en Barnacle Beauties.",
+   "ubicacion_texto": "Barnacle Beauties",
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m017",
+   "capitulo": 1,
+   "orden_gtabase": null,
+   "tipo": "opcional",
+   "nombre_original": "Get Lucia's Clothes",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Recoger la ropa de Lucia que tiene Andy en el bar Manatee's Rest.",
+   "ubicacion_texto": "Bar Manatee's Rest",
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m018",
+   "capitulo": 1,
+   "orden_gtabase": null,
+   "tipo": "opcional",
+   "nombre_original": "Catch a Bigger Fish",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Apuesta de Cal: pescar un pez loro de más de 2 libras.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m019",
+   "capitulo": 1,
+   "orden_gtabase": 11,
+   "tipo": "principal",
+   "nombre_original": "Coming Home",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Recoger a Lucia en la prisión y llevarla a casa.",
+   "ubicacion_texto": "Prisión de Hamlet",
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "De vuelta a casa",
+   "nombre_es_fuentes": [
+    "vandal",
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "coinciden Vandal y 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m020",
+   "capitulo": 1,
+   "orden_gtabase": 12,
+   "tipo": "principal",
+   "nombre_original": "Clean Up After Donnie",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Recuperar un paquete perdido que emite señal cerca de una zona de pesca.",
+   "ubicacion_texto": "Hamlet",
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Arreglando el entuerto de Donnie",
+   "nombre_es_fuentes": [
+    "vandal",
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "las fuentes discrepan",
+   "nombre_es_nota": "3DJuegos Guías: «Arreglando el entuerto de Donnie». Vandal usa «Entrega de Donnie» en su índice, aunque su página de la misión parece citar también el otro título (sin confirmar).",
+   "nombre_es_alternativas": [
+    "Entrega de Donnie"
+   ]
+  },
+  {
+   "id": "m021",
+   "capitulo": 1,
+   "orden_gtabase": 13,
+   "tipo": "principal",
+   "nombre_original": "Buck Me",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Acompañar a Lucia al banco Fleeca para abrir la cuenta BuckMe de sus servicios comunitarios.",
+   "ubicacion_texto": "Banco Fleeca",
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "BuckMe",
+   "nombre_es_fuentes": [
+    "vandal",
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "coinciden Vandal y 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m022",
+   "capitulo": 1,
+   "orden_gtabase": null,
+   "tipo": "opcional",
+   "nombre_original": "Meditate with Lucia",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": true,
+   "golpe": null,
+   "descripcion": "Meditar con Lucia en casa (Meditación nº 1, solo capítulo 1).",
+   "ubicacion_texto": "Casa de Jason",
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m023",
+   "capitulo": 1,
+   "orden_gtabase": null,
+   "tipo": "opcional",
+   "nombre_original": "Find the Lost Drugs",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Encontrar paquetes de droga perdidos en cuatro zonas del pantano.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Encuentra las drogas perdidas",
+   "nombre_es_fuentes": [
+    "vandal"
+   ],
+   "nombre_es_estado": "solo Vandal",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m024",
+   "capitulo": 1,
+   "orden_gtabase": 14,
+   "tipo": "principal",
+   "nombre_original": "Down to Earth",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Brian envía a Jason y Lucia al puerto deportivo para un trabajo.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Con los pies en la tierra",
+   "nombre_es_fuentes": [
+    "vandal",
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "coinciden Vandal y 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m025",
+   "capitulo": 1,
+   "orden_gtabase": 15,
+   "tipo": "principal",
+   "nombre_original": "Deposit Cash Into BuckMe",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Ingresar efectivo en la cuenta BuckMe en cualquier cajero.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Ingresa dinero en BuckMe",
+   "nombre_es_fuentes": [
+    "vandal"
+   ],
+   "nombre_es_estado": "solo Vandal",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m026",
+   "capitulo": 1,
+   "orden_gtabase": 16,
+   "tipo": "principal",
+   "nombre_original": "Save for the Future",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Seguir ingresando en los Ahorros Familiares para desbloquear ventajas de BuckMe (los ahorros influyen en el final).",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Ahorra para el futuro",
+   "nombre_es_fuentes": [
+    "vandal"
+   ],
+   "nombre_es_estado": "solo Vandal",
+   "nombre_es_nota": "Vandal la sitúa en el capítulo 2, dentro de «Prepárate para Vice City»."
+  },
+  {
+   "id": "m027",
+   "capitulo": 1,
+   "orden_gtabase": 17,
+   "tipo": "principal",
+   "nombre_original": "Day Release",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Día fuera con Kat y Mattia, empezando en el Rusty Anchor.",
+   "ubicacion_texto": "Rusty Anchor",
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Libertad por un día",
+   "nombre_es_fuentes": [
+    "vandal",
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "coinciden Vandal y 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m028",
+   "capitulo": 1,
+   "orden_gtabase": null,
+   "tipo": "opcional",
+   "nombre_original": "Clock Out",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Llevar a Lucia a casa antes de las 16:00 tras salir pronto del trabajo.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Fin de jornada",
+   "nombre_es_fuentes": [
+    "vandal"
+   ],
+   "nombre_es_estado": "solo Vandal",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m029",
+   "capitulo": 1,
+   "orden_gtabase": 18,
+   "tipo": "principal",
+   "nombre_original": "Clear Skies",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Trabajo de Brian para Jason y Donnie.",
+   "ubicacion_texto": "Southwind",
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Cielos despejados",
+   "nombre_es_fuentes": [
+    "vandal",
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "coinciden Vandal y 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m030",
+   "capitulo": 1,
+   "orden_gtabase": 19,
+   "tipo": "principal",
+   "nombre_original": "Building a Life",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Trabajar en la casa nueva; lección de manejo de armas para Lucia.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Construyendo una vida",
+   "nombre_es_fuentes": [
+    "vandal",
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "coinciden Vandal y 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m031",
+   "capitulo": 1,
+   "orden_gtabase": null,
+   "tipo": "opcional",
+   "nombre_original": "Ring the Bell!",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": true,
+   "golpe": null,
+   "descripcion": "Copas en el Rusty Anchor; Jason se asegura de que Cal llegue a casa.",
+   "ubicacion_texto": "Rusty Anchor",
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m032",
+   "capitulo": 1,
+   "orden_gtabase": 20,
+   "tipo": "principal",
+   "nombre_original": "Swamped",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Reunirse con Brian en el puerto deportivo.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Terreno pantanoso",
+   "nombre_es_fuentes": [
+    "vandal",
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "coinciden Vandal y 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m033",
+   "capitulo": 1,
+   "orden_gtabase": 21,
+   "tipo": "principal",
+   "nombre_original": "Don Gone",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Vaciar la caravana de Donnie.",
+   "ubicacion_texto": "Key Lento",
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Don Desaparecido",
+   "nombre_es_fuentes": [
+    "vandal",
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "coinciden Vandal y 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m034",
+   "capitulo": 1,
+   "orden_gtabase": null,
+   "tipo": "opcional",
+   "nombre_original": "Donnie's Lost Drugs",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Recuperar la droga del barco hundido de Donnie.",
+   "ubicacion_texto": "Frente a Corsair Key",
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Las drogas perdidas de Donnie",
+   "nombre_es_fuentes": [
+    "vandal"
+   ],
+   "nombre_es_estado": "solo Vandal",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m035",
+   "capitulo": 1,
+   "orden_gtabase": 22,
+   "tipo": "principal",
+   "nombre_original": "Recalibration",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Jason y Lucia intentan animar a Cal.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Recalibración",
+   "nombre_es_fuentes": [
+    "vandal",
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "coinciden Vandal y 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m036",
+   "capitulo": 1,
+   "orden_gtabase": 23,
+   "tipo": "principal",
+   "nombre_original": "Tourist Trap",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Mattia ofrece un trabajo bien pagado. Punto de no retorno del capítulo 1.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Trampa para turistas",
+   "nombre_es_fuentes": [
+    "vandal",
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "coinciden Vandal y 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m037",
+   "capitulo": 1,
+   "orden_gtabase": 24,
+   "tipo": "principal",
+   "nombre_original": "Home Sweet Home",
+   "nombre_es_oficial": null,
+   "protagonista": "Lucia",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Lucia recoge sus cosas de casa de Jason antes de dejar la ciudad.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Hogar, dulce hogar",
+   "nombre_es_fuentes": [
+    "vandal",
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "coinciden Vandal y 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m038",
+   "capitulo": 1,
+   "orden_gtabase": 25,
+   "tipo": "principal",
+   "nombre_original": "Discharge Time",
+   "nombre_es_oficial": null,
+   "protagonista": "Lucia",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Lucia en el hospital de Vice City; se avecinan problemas.",
+   "ubicacion_texto": "Hospital de Vice City",
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Hora del alta",
+   "nombre_es_fuentes": [
+    "vandal",
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "coinciden Vandal y 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m039",
+   "capitulo": 2,
+   "orden_gtabase": 26,
+   "tipo": "principal",
+   "nombre_original": "What's in the Bag?",
+   "nombre_es_oficial": null,
+   "protagonista": "Lucia",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Lucia despierta en un motel de Port Gellhorn y mira dentro de la bolsa.",
+   "ubicacion_texto": "Port Gellhorn",
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "¿Qué hay en la bolsa?",
+   "nombre_es_fuentes": [
+    "vandal"
+   ],
+   "nombre_es_estado": "solo Vandal",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m040",
+   "capitulo": 2,
+   "orden_gtabase": 27,
+   "tipo": "principal",
+   "nombre_original": "Ambulance Chaser",
+   "nombre_es_oficial": null,
+   "protagonista": "Lucia",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Deshacerse de la ambulancia de la huida del hospital antes de que la encuentre la policía.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Persiguiendo ambulancias",
+   "nombre_es_fuentes": [
+    "vandal",
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "coinciden Vandal y 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m041",
+   "capitulo": 2,
+   "orden_gtabase": 28,
+   "tipo": "principal",
+   "nombre_original": "Play Nurse",
+   "nombre_es_oficial": null,
+   "protagonista": "Lucia",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Visitar a Jason en el motel hasta que se recupere (PowerPyx: «Take Care of Jason»).",
+   "ubicacion_texto": "Motel de Port Gellhorn",
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Jugando a las enfermeras",
+   "nombre_es_fuentes": [
+    "vandal"
+   ],
+   "nombre_es_estado": "solo Vandal",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m042",
+   "capitulo": 2,
+   "orden_gtabase": 29,
+   "tipo": "principal",
+   "nombre_original": "Overnight Charges",
+   "nombre_es_oficial": null,
+   "protagonista": "Lucia",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "En recepción del motel: averiguar la deuda de la habitación (Linda, la encargada).",
+   "ubicacion_texto": "Motel de Port Gellhorn",
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Retraso en los pagos",
+   "nombre_es_fuentes": [
+    "vandal"
+   ],
+   "nombre_es_estado": "solo Vandal",
+   "nombre_es_nota": "Vandal usa el mismo nombre para dos submisiones; emparejado por orden."
+  },
+  {
+   "id": "m043",
+   "capitulo": 2,
+   "orden_gtabase": 30,
+   "tipo": "principal",
+   "nombre_original": "Just Moved In",
+   "nombre_es_oficial": null,
+   "protagonista": "Lucia",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Comprar provisiones en la tienda Alpha cercana al motel.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Recién mudados",
+   "nombre_es_fuentes": [
+    "vandal",
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "coinciden Vandal y 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m044",
+   "capitulo": 2,
+   "orden_gtabase": 31,
+   "tipo": "principal",
+   "nombre_original": "Girls' Trip",
+   "nombre_es_oficial": null,
+   "protagonista": "Lucia",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Preguntar por el motel por analgésicos para Jason.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": "PowerPyx escribe «Girl's Trip»; TheGamer y GTABase «Girls' Trip»",
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Viaje de chicas",
+   "nombre_es_fuentes": [
+    "vandal",
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "coinciden Vandal y 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m045",
+   "capitulo": 2,
+   "orden_gtabase": null,
+   "tipo": "opcional",
+   "nombre_original": "Pick Up a Gun",
+   "nombre_es_oficial": null,
+   "protagonista": "Lucia",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Comprar un arma en Gellhorn Outfitters o sacarla de la taquilla.",
+   "ubicacion_texto": "Gellhorn Outfitters",
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Hazte con un arma",
+   "nombre_es_fuentes": [
+    "vandal"
+   ],
+   "nombre_es_estado": "solo Vandal",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m046",
+   "capitulo": 2,
+   "orden_gtabase": 32,
+   "tipo": "principal",
+   "nombre_original": "Moses",
+   "nombre_es_oficial": null,
+   "protagonista": "Lucia",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Taller del mecánico Moses: conseguir vehículo para Lucia.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Moses",
+   "nombre_es_fuentes": [
+    "vandal",
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "coinciden Vandal y 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m047",
+   "capitulo": 2,
+   "orden_gtabase": 33,
+   "tipo": "principal",
+   "nombre_original": "New Look",
+   "nombre_es_oficial": null,
+   "protagonista": "Lucia",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Peluquería Pearl House para un nuevo peinado.",
+   "ubicacion_texto": "Pearl House",
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Cambio de imagen",
+   "nombre_es_fuentes": [
+    "vandal"
+   ],
+   "nombre_es_estado": "solo Vandal",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m048",
+   "capitulo": 2,
+   "orden_gtabase": 34,
+   "tipo": "principal",
+   "nombre_original": "How Do I Look?",
+   "nombre_es_oficial": null,
+   "protagonista": "Lucia",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Comprar ropa nueva para Lucia (o barata en Bargain World).",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "¿Qué tal estoy?",
+   "nombre_es_fuentes": [
+    "vandal"
+   ],
+   "nombre_es_estado": "solo Vandal",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m049",
+   "capitulo": 2,
+   "orden_gtabase": 35,
+   "tipo": "principal",
+   "nombre_original": "Got Pills?",
+   "nombre_es_oficial": null,
+   "protagonista": "Lucia",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Esperar la llamada de Dunk con una pista sobre analgésicos (PowerPyx: «Painkiller Supplier»).",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m050",
+   "capitulo": 2,
+   "orden_gtabase": 36,
+   "tipo": "principal",
+   "nombre_original": "Daily Driver",
+   "nombre_es_oficial": null,
+   "protagonista": "Lucia",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Recuperar un '82 Canis Crawler de unos clientes morosos para Moses.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Vehículo de diario",
+   "nombre_es_fuentes": [
+    "vandal",
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "coinciden Vandal y 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m051",
+   "capitulo": 2,
+   "orden_gtabase": 37,
+   "tipo": "principal",
+   "nombre_original": "Behind on Payments",
+   "nombre_es_oficial": null,
+   "protagonista": "Lucia",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Linda retiene el collar hasta que se paguen los 900 $ de deuda del motel.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Retraso en los pagos",
+   "nombre_es_fuentes": [
+    "vandal"
+   ],
+   "nombre_es_estado": "solo Vandal",
+   "nombre_es_nota": "Vandal la llama «Retraso en los pagos (2)»."
+  },
+  {
+   "id": "m052",
+   "capitulo": 2,
+   "orden_gtabase": 38,
+   "tipo": "principal",
+   "nombre_original": "Slam Dunk",
+   "nombre_es_oficial": null,
+   "protagonista": "Lucia",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Visitar la caravana de Dunk para conocer su plan para conseguir analgésicos más fuertes.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Donde las Dunk, las toman",
+   "nombre_es_fuentes": [
+    "vandal",
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "coinciden Vandal y 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m053",
+   "capitulo": 2,
+   "orden_gtabase": 39,
+   "tipo": "principal",
+   "nombre_original": "Breakfast Run",
+   "nombre_es_oficial": null,
+   "protagonista": "Lucia",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Volver al motel a ver cómo está Jason.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Desayuno turbulento",
+   "nombre_es_fuentes": [
+    "vandal"
+   ],
+   "nombre_es_estado": "solo Vandal",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m054",
+   "capitulo": 2,
+   "orden_gtabase": 40,
+   "tipo": "principal",
+   "nombre_original": "Coffee Break",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Tras la racha de robos, café para planear el siguiente paso. A partir de aquí se puede alternar entre ambos protagonistas.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Pausa para el café",
+   "nombre_es_fuentes": [
+    "vandal",
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "coinciden Vandal y 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m055",
+   "capitulo": 2,
+   "orden_gtabase": null,
+   "tipo": "opcional",
+   "nombre_original": "Thrillbillies",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Thrillbilly Mud Club: premios en efectivo (Billy, misión 1).",
+   "ubicacion_texto": "Thrillbilly Mud Club",
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Paletos sobre ruedas",
+   "nombre_es_fuentes": [
+    "vandal"
+   ],
+   "nombre_es_estado": "solo Vandal",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m056",
+   "capitulo": 2,
+   "orden_gtabase": null,
+   "tipo": "opcional",
+   "nombre_original": "Twist Wrist, Smash, Grab",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Billy prepara un golpe y necesita otro piloto (Billy, misión 2).",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Acelera, ataca y atraca",
+   "nombre_es_fuentes": [
+    "vandal"
+   ],
+   "nombre_es_estado": "solo Vandal",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m057",
+   "capitulo": 2,
+   "orden_gtabase": null,
+   "tipo": "opcional",
+   "nombre_original": "Hit Avery Pawn",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Casa de empeños llena de objetos de valor.",
+   "ubicacion_texto": "Port Gellhorn",
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Atraca empeños Avery",
+   "nombre_es_fuentes": [
+    "vandal"
+   ],
+   "nombre_es_estado": "solo Vandal",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m058",
+   "capitulo": 2,
+   "orden_gtabase": null,
+   "tipo": "opcional",
+   "nombre_original": "Hit Kingpin Bowling",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Bolera comprada por Kolt & Associates; objetivo futuro.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Atraca la bolera Kingpin",
+   "nombre_es_fuentes": [
+    "vandal"
+   ],
+   "nombre_es_estado": "solo Vandal",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m059",
+   "capitulo": 2,
+   "orden_gtabase": null,
+   "tipo": "opcional",
+   "nombre_original": "Impounded Vehicle",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Recuperar el coche embargado de Lucia.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Recupera el coche de Lucía",
+   "nombre_es_fuentes": [
+    "vandal"
+   ],
+   "nombre_es_estado": "solo Vandal",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m060",
+   "capitulo": 2,
+   "orden_gtabase": 41,
+   "tipo": "principal",
+   "nombre_original": "Prepare for Vice City",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Ganar al menos 15.000 $ mientras Dre'Quan busca alojamiento en Vice City.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Prepárate para Vice City",
+   "nombre_es_fuentes": [
+    "vandal"
+   ],
+   "nombre_es_estado": "solo Vandal",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m061",
+   "capitulo": 2,
+   "orden_gtabase": 42,
+   "tipo": "principal",
+   "nombre_original": "Afternoon Delight",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Vicki quiere robar a su jefe en Delights y repartir el dinero.",
+   "ubicacion_texto": "Delights",
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Delicias vespertinas",
+   "nombre_es_fuentes": [
+    "vandal",
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "coinciden Vandal y 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m062",
+   "capitulo": 2,
+   "orden_gtabase": 43,
+   "tipo": "principal",
+   "nombre_original": "Checking Out",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Dejar el motel e ir a Vice City a ver a Dre'Quan. Punto de no retorno del capítulo 2.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Hora de salida",
+   "nombre_es_fuentes": [
+    "vandal",
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "coinciden Vandal y 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m063",
+   "capitulo": 3,
+   "orden_gtabase": 44,
+   "tipo": "principal",
+   "nombre_original": "Welcome to Vice City",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Llegada a Vice City; buscar a Dre'Quan.",
+   "ubicacion_texto": "Vice City",
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Bienvenidos a Vice City",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": "3DJuegos Guías la pone al final del capítulo 2."
+  },
+  {
+   "id": "m064",
+   "capitulo": 3,
+   "orden_gtabase": 45,
+   "tipo": "principal",
+   "nombre_original": "Dealer's Choice",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Boobie envía a Jason a un negocio de droga con Dre'Quan.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": "PowerPyx y GTABase coinciden: solo Jason",
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "A elección del repartidor",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m065",
+   "capitulo": 3,
+   "orden_gtabase": 46,
+   "tipo": "principal",
+   "nombre_original": "Meet the Heders",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Cita doble con Brian y Lori Heder.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "De cena con los Heath",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "emparejado por orden, sin confirmar",
+   "nombre_es_nota": "El apellido no coincide (Heders/Heath)."
+  },
+  {
+   "id": "m066",
+   "capitulo": 3,
+   "orden_gtabase": 47,
+   "tipo": "principal",
+   "nombre_original": "Dubious Provenance",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Llevar la estatua a una tienda de antigüedades para saber qué es.",
+   "ubicacion_texto": "Capri",
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "De dudosa procedencia",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m067",
+   "capitulo": 3,
+   "orden_gtabase": 48,
+   "tipo": "principal",
+   "nombre_original": "Mami Knows Best",
+   "nombre_es_oficial": null,
+   "protagonista": "Lucia",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Reencuentro con Mia, que acaba de abrir un negocio inmobiliario.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Sabiduría materna",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m068",
+   "capitulo": 3,
+   "orden_gtabase": null,
+   "tipo": "opcional",
+   "nombre_original": "Get Your Wheels",
+   "nombre_es_oficial": null,
+   "protagonista": null,
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Conseguir coche en Vice City.",
+   "ubicacion_texto": "Vice City",
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m069",
+   "capitulo": 3,
+   "orden_gtabase": 49,
+   "tipo": "principal",
+   "nombre_original": "Tyrone",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Jason visita a Tyrone por negocios.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Tyrone",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m070",
+   "capitulo": 3,
+   "orden_gtabase": 50,
+   "tipo": "principal",
+   "nombre_original": "Here, Kitty Kitty",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Localizar a Charles para averiguar de dónde sale la arena para gatos (Kitty Litter).",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Ven, gatito, gatito",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m071",
+   "capitulo": 3,
+   "orden_gtabase": 51,
+   "tipo": "principal",
+   "nombre_original": "Send Money to Lorena",
+   "nombre_es_oficial": null,
+   "protagonista": null,
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Enviar dinero a Lorena.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m072",
+   "capitulo": 3,
+   "orden_gtabase": 52,
+   "tipo": "principal",
+   "nombre_original": "Car Service",
+   "nombre_es_oficial": null,
+   "protagonista": "Lucia",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Lucia roba un coche para Raúl (TheGamer: «Car Services»).",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": "TheGamer: «Car Services»",
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Servicio de vehículos",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m073",
+   "capitulo": 3,
+   "orden_gtabase": 53,
+   "tipo": "principal",
+   "nombre_original": "Send More Money to Lorena",
+   "nombre_es_oficial": null,
+   "protagonista": null,
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Enviar otro pago a Lorena.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m074",
+   "capitulo": 3,
+   "orden_gtabase": 54,
+   "tipo": "principal",
+   "nombre_original": "Top Billing",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Jason, Lucia y Dre'Quan van al concierto de Real Dimez.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Artista principal",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m075",
+   "capitulo": 3,
+   "orden_gtabase": 55,
+   "tipo": "principal",
+   "nombre_original": "Boobie Time",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Jason lleva a Boobie por Vice City.",
+   "ubicacion_texto": "Vice City",
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Intimando con Bobby",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "emparejado por orden, sin confirmar",
+   "nombre_es_nota": "Emparejado por orden; el nombre del personaje no coincide."
+  },
+  {
+   "id": "m076",
+   "capitulo": 3,
+   "orden_gtabase": 56,
+   "tipo": "principal",
+   "nombre_original": "Yasmani's Jewelry Jobs",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Golpear joyerías (Richardson Jewelry, Donovan Banks & Co, Casa de Empeño) y vender el botín a Yasmani.",
+   "ubicacion_texto": "Vice City",
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m077",
+   "capitulo": 3,
+   "orden_gtabase": 57,
+   "tipo": "principal",
+   "nombre_original": "First Impressions",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Primera reunión con Raúl.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Primeras impresiones",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m078",
+   "capitulo": 3,
+   "orden_gtabase": 58,
+   "tipo": "principal",
+   "nombre_original": "Caught Slipping",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Detener un robo.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m079",
+   "capitulo": 3,
+   "orden_gtabase": 59,
+   "tipo": "principal",
+   "nombre_original": "Crosstown Traffic",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Lucia sigue a un pandillero para Raúl; Jason se reúne con Karim.",
+   "ubicacion_texto": "Crosstown",
+   "coordenadas": null,
+   "conflicto_fuentes": "PowerPyx: Lucia (Meet Raul) / Jason (Meet Karim), dos variantes",
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Tráfico en Crosstown",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m080",
+   "capitulo": 3,
+   "orden_gtabase": 60,
+   "tipo": "principal",
+   "nombre_original": "Credit Check",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Raúl los invita a su base para conocer al equipo.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Comprobación de crédito",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m081",
+   "capitulo": 3,
+   "orden_gtabase": 61,
+   "tipo": "principal",
+   "nombre_original": "Clonin' Keys, Makin' Gs",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Robar un Granforma Zorrusso de alta gama para Randy (TheGamer: «Steal the Zorruso for Randy»).",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": "PowerPyx: «Clonin' Keys, Makin' GS»; TheGamer: «Steal the Zorruso for Randy» (y escribe Zorruso)",
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m082",
+   "capitulo": 3,
+   "orden_gtabase": null,
+   "tipo": "opcional",
+   "nombre_original": "Race Against Yago",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": true,
+   "golpe": null,
+   "descripcion": "Carrera cronometrada contra Yago (sensible al tiempo).",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m083",
+   "capitulo": 3,
+   "orden_gtabase": 62,
+   "tipo": "principal",
+   "nombre_original": "Sinfrontera National Bank",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": "The Cartel Heist",
+   "descripcion": "Inspeccionar el banco: empiezan los preparativos del golpe.",
+   "ubicacion_texto": "Sinfrontera National Bank",
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Sin Fronteras National Bank",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": "Grafía de 3DJuegos Guías; las guías inglesas escriben «Sinfrontera»."
+  },
+  {
+   "id": "m084",
+   "capitulo": 3,
+   "orden_gtabase": 63,
+   "tipo": "principal",
+   "nombre_original": "Security Expert",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": "The Cartel Heist",
+   "descripcion": "Reunirse con un experto en seguridad para el golpe.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Especialista en seguridad",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m085",
+   "capitulo": 3,
+   "orden_gtabase": 64,
+   "tipo": "principal",
+   "nombre_original": "Heist Planning",
+   "nombre_es_oficial": null,
+   "protagonista": null,
+   "perdible": false,
+   "golpe": "The Cartel Heist",
+   "descripcion": "Raúl reúne al equipo para el golpe al Sinfrontera; trabajos de preparación.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m086",
+   "capitulo": 3,
+   "orden_gtabase": 65,
+   "tipo": "principal",
+   "nombre_original": "Ride or Die",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Jason ayuda a Dre'Quan.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Correr o morir",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m087",
+   "capitulo": 3,
+   "orden_gtabase": 66,
+   "tipo": "principal",
+   "nombre_original": "Company Property",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": "The Cartel Heist",
+   "descripcion": "Ver a Brian; ayudar con un cargamento de armas.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Propiedad de la empresa",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m088",
+   "capitulo": 3,
+   "orden_gtabase": 67,
+   "tipo": "principal",
+   "nombre_original": "The Missing Link",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": "The Cartel Heist",
+   "descripcion": "Lucia conoce a Andrea; pista que lleva a una pelea de gallos.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": "PowerPyx: solo Lucia; GTABase: L+J",
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "El eslabón perdido",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m089",
+   "capitulo": 3,
+   "orden_gtabase": 68,
+   "tipo": "principal",
+   "nombre_original": "Safe Word",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": "The Cartel Heist",
+   "descripcion": "Lucia roba una caja fuerte de prácticas y aprende una habilidad nueva.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Palabra de seguridad",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m090",
+   "capitulo": 3,
+   "orden_gtabase": 69,
+   "tipo": "principal",
+   "nombre_original": "Cooties",
+   "nombre_es_oficial": null,
+   "protagonista": "Lucia",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Lucia ayuda a rodar un videoclip.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Cutis",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m091",
+   "capitulo": 3,
+   "orden_gtabase": 70,
+   "tipo": "principal",
+   "nombre_original": "South Leonida Real Estate",
+   "nombre_es_oficial": null,
+   "protagonista": "Lucia",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Lucia vuelve a ver a Mia; choque con la banda M7 (TheGamer: «South Leonida Estate»).",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": "TheGamer: «South Leonida Estate»",
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "La vivienda en Leónida Sur",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m092",
+   "capitulo": 3,
+   "orden_gtabase": null,
+   "tipo": "opcional",
+   "nombre_original": "Pick Up Shayna",
+   "nombre_es_oficial": null,
+   "protagonista": "Lucia",
+   "perdible": true,
+   "golpe": null,
+   "descripcion": "Recogida urgente; se puede saltar (PowerPyx: «This is a Free Call From…», capítulo 4).",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": "GTABase la sitúa en cap. 3; PowerPyx en cap. 4",
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m093",
+   "capitulo": 3,
+   "orden_gtabase": 71,
+   "tipo": "principal",
+   "nombre_original": "Hidden Charges",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": "The Cartel Heist",
+   "descripcion": "Preparar los explosivos para el golpe.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Costes explosivos",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "emparejado por orden, sin confirmar",
+   "nombre_es_nota": "Emparejado por orden y sentido (charges = cargas explosivas)."
+  },
+  {
+   "id": "m094",
+   "capitulo": 3,
+   "orden_gtabase": 72,
+   "tipo": "principal",
+   "nombre_original": "Bricked Up",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Trabajo para Boobie.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Fardo a fardo",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "emparejado por orden, sin confirmar",
+   "nombre_es_nota": "Emparejado por orden."
+  },
+  {
+   "id": "m095",
+   "capitulo": 3,
+   "orden_gtabase": 73,
+   "tipo": "principal",
+   "nombre_original": "The Cartel Heist",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": "The Cartel Heist",
+   "descripcion": "El plan está listo: hora de ir al banco.",
+   "ubicacion_texto": "Sinfrontera National Bank",
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "El golpe del cártel",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m096",
+   "capitulo": 4,
+   "orden_gtabase": 74,
+   "tipo": "principal",
+   "nombre_original": "Ocean Beach",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Jason y Lucia abren un negocio en Ocean Beach.",
+   "ubicacion_texto": "Ocean Beach",
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Ocean Beach",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m097",
+   "capitulo": 4,
+   "orden_gtabase": 75,
+   "tipo": "principal",
+   "nombre_original": "Another Life",
+   "nombre_es_oficial": null,
+   "protagonista": "Lucia",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Lucia recuerda su pasado.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Otra vida",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m098",
+   "capitulo": 4,
+   "orden_gtabase": 76,
+   "tipo": "principal",
+   "nombre_original": "Pool Day",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Día de piscina.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m099",
+   "capitulo": 4,
+   "orden_gtabase": null,
+   "tipo": "opcional",
+   "nombre_original": "Attend Eddie Acosta's Party",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Invitación a la fiesta de Eddie Acosta (PowerPyx: solo en solitario).",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m100",
+   "capitulo": 4,
+   "orden_gtabase": 77,
+   "tipo": "principal",
+   "nombre_original": "Company Cars",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Comprar un coche nuevo (hablar con el conserje).",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Coches de empresa",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m101",
+   "capitulo": 4,
+   "orden_gtabase": 78,
+   "tipo": "principal",
+   "nombre_original": "Lawyer Up",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Reunión con el abogado Abe González.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Asesoramiento jurídico",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m102",
+   "capitulo": 4,
+   "orden_gtabase": 79,
+   "tipo": "principal",
+   "nombre_original": "Party Hard",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Escoltas personales de una celebridad.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Juerga de cristal",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "emparejado por orden, sin confirmar",
+   "nombre_es_nota": "Emparejado por orden."
+  },
+  {
+   "id": "m103",
+   "capitulo": 4,
+   "orden_gtabase": 80,
+   "tipo": "principal",
+   "nombre_original": "Heavy Lifting",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Hacer una entrega (llevar el disco duro a Raúl).",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Pesos pesados",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m104",
+   "capitulo": 4,
+   "orden_gtabase": null,
+   "tipo": "opcional",
+   "nombre_original": "It's a Date!",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Cita romántica.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m105",
+   "capitulo": 4,
+   "orden_gtabase": 81,
+   "tipo": "principal",
+   "nombre_original": "Photo/Shoot",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Rodaje de un vídeo promocional con Dre'Quan.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Dispara la cámara",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m106",
+   "capitulo": 4,
+   "orden_gtabase": null,
+   "tipo": "opcional",
+   "nombre_original": "Bad Driver!",
+   "nombre_es_oficial": null,
+   "protagonista": null,
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Localizar a Felipe.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m107",
+   "capitulo": 4,
+   "orden_gtabase": 82,
+   "tipo": "principal",
+   "nombre_original": "Making Gainz",
+   "nombre_es_oficial": null,
+   "protagonista": "Lucia",
+   "perdible": false,
+   "golpe": "VCIA Takedown",
+   "descripcion": "Plan de Raúl: Lucia va al gimnasio a conocer a alguien.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Se va notando",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "emparejado por orden, sin confirmar",
+   "nombre_es_nota": "Emparejado por orden."
+  },
+  {
+   "id": "m108",
+   "capitulo": 4,
+   "orden_gtabase": 83,
+   "tipo": "principal",
+   "nombre_original": "Too Much Baggage",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": "VCIA Takedown",
+   "descripcion": "Inspeccionar el aeropuerto; gestionar el equipaje.",
+   "ubicacion_texto": "Aeropuerto (VCIA)",
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Exceso de equipaje",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m109",
+   "capitulo": 4,
+   "orden_gtabase": 84,
+   "tipo": "principal",
+   "nombre_original": "Watch It",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Jason y Dre'Quan se reúnen con el dueño de un club.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "La hora de la verdad",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "emparejado por orden, sin confirmar",
+   "nombre_es_nota": "Emparejado por orden."
+  },
+  {
+   "id": "m110",
+   "capitulo": 4,
+   "orden_gtabase": 85,
+   "tipo": "principal",
+   "nombre_original": "Cash Injections",
+   "nombre_es_oficial": null,
+   "protagonista": "Lucia",
+   "perdible": false,
+   "golpe": "VCIA Takedown",
+   "descripcion": "Lucia pasa tiempo con Nate; ayuda a un compañero.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Inyección de capital",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m111",
+   "capitulo": 4,
+   "orden_gtabase": 86,
+   "tipo": "principal",
+   "nombre_original": "Amateur Hour",
+   "nombre_es_oficial": null,
+   "protagonista": "Lucia",
+   "perdible": false,
+   "golpe": "VCIA Takedown",
+   "descripcion": "Lucia ayuda a Cisco a enfrentarse a un director.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Solo amateurs",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m112",
+   "capitulo": 4,
+   "orden_gtabase": 87,
+   "tipo": "principal",
+   "nombre_original": "Dirty Work",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": "VCIA Takedown",
+   "descripcion": "Ocuparse de Raina.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Trabajo sucio",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m113",
+   "capitulo": 4,
+   "orden_gtabase": 88,
+   "tipo": "principal",
+   "nombre_original": "Adventures in Babysitting",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Seguridad en una discoteca para Andrés.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Aventuras de canguro",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m114",
+   "capitulo": 4,
+   "orden_gtabase": 89,
+   "tipo": "principal",
+   "nombre_original": "Fresh Evidence",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Jason y Dre'Quan reúnen material para un chantaje.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Pruebas dantescas",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "emparejado por orden, sin confirmar",
+   "nombre_es_nota": "Emparejado por orden."
+  },
+  {
+   "id": "m115",
+   "capitulo": 4,
+   "orden_gtabase": 90,
+   "tipo": "principal",
+   "nombre_original": "Power Play",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": "VCIA Takedown",
+   "descripcion": "Ayudar al equipo de Kordell; recabar información.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": "PowerPyx: solo Lucia; GTABase: L+J",
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Despliegue ofensivo",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "emparejado por orden, sin confirmar",
+   "nombre_es_nota": "Emparejado por orden."
+  },
+  {
+   "id": "m116",
+   "capitulo": 4,
+   "orden_gtabase": 91,
+   "tipo": "principal",
+   "nombre_original": "Child's Play",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Problema con Rafa: rescatarlo de sus secuestradores.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Cosas de críos",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m117",
+   "capitulo": 4,
+   "orden_gtabase": 92,
+   "tipo": "principal",
+   "nombre_original": "Headliners",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Las Dimez actúan en VYB; ayudar con la fiesta de lanzamiento.",
+   "ubicacion_texto": "VYB",
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Cabezas de cartel",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m118",
+   "capitulo": 4,
+   "orden_gtabase": 93,
+   "tipo": "principal",
+   "nombre_original": "Close Surveillance",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": "VCIA Takedown",
+   "descripcion": "Espiar con dron a los culturistas.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Monitoreo",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m119",
+   "capitulo": 4,
+   "orden_gtabase": 94,
+   "tipo": "principal",
+   "nombre_original": "Delivery Method",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": "VCIA Takedown",
+   "descripcion": "Infiltrarse para ayudar a Andrea.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Método de entrega",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m120",
+   "capitulo": 4,
+   "orden_gtabase": 95,
+   "tipo": "principal",
+   "nombre_original": "Team Building",
+   "nombre_es_oficial": null,
+   "protagonista": "Lucia",
+   "perdible": false,
+   "golpe": "VCIA Takedown",
+   "descripcion": "Lucia conoce a Kordell y debe demostrar su valía.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Espíritu de equipo",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m121",
+   "capitulo": 4,
+   "orden_gtabase": 96,
+   "tipo": "principal",
+   "nombre_original": "Fully Catered",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": "VCIA Takedown",
+   "descripcion": "Robar un camión de catering.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "A pedir de boca",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m122",
+   "capitulo": 4,
+   "orden_gtabase": 97,
+   "tipo": "principal",
+   "nombre_original": "VCIA Takedown",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": "VCIA Takedown",
+   "descripcion": "Golpe al aeropuerto en marcha.",
+   "ubicacion_texto": "Aeropuerto internacional de Vice City (VCIA)",
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Robo en el aire",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "emparejado por orden, sin confirmar",
+   "nombre_es_nota": "Emparejado por orden; podría ser «Tie Up Loose Ends»."
+  },
+  {
+   "id": "m123",
+   "capitulo": 4,
+   "orden_gtabase": 98,
+   "tipo": "principal",
+   "nombre_original": "Tie Up Loose Ends",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Tras el golpe, esperar noticias de Raúl sobre el disco duro.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m124",
+   "capitulo": 4,
+   "orden_gtabase": null,
+   "tipo": "opcional",
+   "nombre_original": "That's Where the Money Is…",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Soplo de Yasmani sobre un furgón blindado que lleva a la cámara de un banco.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m125",
+   "capitulo": 4,
+   "orden_gtabase": 99,
+   "tipo": "principal",
+   "nombre_original": "Sunset",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Punto de no retorno del capítulo 4; buscar respuestas.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Ocaso",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m126",
+   "capitulo": 4,
+   "orden_gtabase": 100,
+   "tipo": "principal",
+   "nombre_original": "Starting From Zero",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Última misión del capítulo 4.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Empezar de cero",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m127",
+   "capitulo": 5,
+   "orden_gtabase": 101,
+   "tipo": "principal",
+   "nombre_original": "Bird in the Hand",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Coche nuevo.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Pájaro en mano",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m128",
+   "capitulo": 5,
+   "orden_gtabase": 102,
+   "tipo": "principal",
+   "nombre_original": "Taking Liberties",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Se prepara un nuevo plan.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Demasiadas libertades",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m129",
+   "capitulo": 5,
+   "orden_gtabase": 103,
+   "tipo": "principal",
+   "nombre_original": "Doggie Bag",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Reunirse con Vinny; caza de contrabando.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "A cara de perro",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "emparejado por orden, sin confirmar",
+   "nombre_es_nota": "Emparejado por sentido; 3DJuegos Guías la pone después de «Yo nací en VC»."
+  },
+  {
+   "id": "m130",
+   "capitulo": 5,
+   "orden_gtabase": 104,
+   "tipo": "principal",
+   "nombre_original": "VC Baby",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Mattia llama y pide ayuda.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Yo nací en VC",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m131",
+   "capitulo": 5,
+   "orden_gtabase": 105,
+   "tipo": "principal",
+   "nombre_original": "Operation Savage Glory",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Recuperar un cargamento valioso.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Operación Bestia Gloriosa",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m132",
+   "capitulo": 5,
+   "orden_gtabase": 106,
+   "tipo": "principal",
+   "nombre_original": "Honest Abe",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Negociar un trato con Abe.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m133",
+   "capitulo": 5,
+   "orden_gtabase": 107,
+   "tipo": "principal",
+   "nombre_original": "Unfinished Business",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Punto de no retorno del capítulo 5: atar cabos o aceptar la oferta de Abe.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m134",
+   "capitulo": 5,
+   "orden_gtabase": 108,
+   "tipo": "principal",
+   "nombre_original": "Protective Custody",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Contiene la decisión clave: disparar a Méndez (ruta Puente) o aceptar su trato (ruta Ático).",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "Custodia preventiva",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "m135",
+   "capitulo": 5,
+   "orden_gtabase": 109,
+   "tipo": "principal",
+   "nombre_original": "The End of the Road",
+   "nombre_es_oficial": null,
+   "protagonista": "Ambos",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Última misión de la historia; final según perfil criminal, relación y ahorros.",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": null,
+   "fuentes": [
+    "gtabase-es-misiones",
+    "powerpyx-walkthrough",
+    "thegamer-mision-list"
+   ],
+   "estado": "confirmado-guias",
+   "nombre_es": "El final del camino",
+   "nombre_es_fuentes": [
+    "3djuegosguias"
+   ],
+   "nombre_es_estado": "solo 3DJuegos Guías",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "pp01",
+   "capitulo": 3,
+   "orden_gtabase": null,
+   "tipo": "paso_o_opcional_solo_powerpyx",
+   "nombre_original": "Encrypted Hard Drive",
+   "nombre_es_oficial": null,
+   "protagonista": null,
+   "perdible": false,
+   "golpe": null,
+   "descripcion": null,
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": "Solo listada por PowerPyx (puede ser un paso intermedio que otras guías no cuentan)",
+   "fuentes": [
+    "powerpyx-walkthrough"
+   ],
+   "estado": "una-fuente",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "pp02",
+   "capitulo": 3,
+   "orden_gtabase": null,
+   "tipo": "paso_o_opcional_solo_powerpyx",
+   "nombre_original": "Raul's Next Job",
+   "nombre_es_oficial": null,
+   "protagonista": null,
+   "perdible": false,
+   "golpe": null,
+   "descripcion": null,
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": "Solo listada por PowerPyx (puede ser un paso intermedio que otras guías no cuentan)",
+   "fuentes": [
+    "powerpyx-walkthrough"
+   ],
+   "estado": "una-fuente",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "pp03",
+   "capitulo": 3,
+   "orden_gtabase": null,
+   "tipo": "paso_o_opcional_solo_powerpyx",
+   "nombre_original": "Optional – Join a Street Race (Yago 1)",
+   "nombre_es_oficial": null,
+   "protagonista": null,
+   "perdible": false,
+   "golpe": null,
+   "descripcion": null,
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": "Solo listada por PowerPyx (puede ser un paso intermedio que otras guías no cuentan)",
+   "fuentes": [
+    "powerpyx-walkthrough"
+   ],
+   "estado": "una-fuente",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "pp04",
+   "capitulo": 3,
+   "orden_gtabase": null,
+   "tipo": "paso_o_opcional_solo_powerpyx",
+   "nombre_original": "Optional – Buddy? (Check on Kyle)",
+   "nombre_es_oficial": null,
+   "protagonista": null,
+   "perdible": false,
+   "golpe": null,
+   "descripcion": null,
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": "Solo listada por PowerPyx (puede ser un paso intermedio que otras guías no cuentan)",
+   "fuentes": [
+    "powerpyx-walkthrough"
+   ],
+   "estado": "una-fuente",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "pp05",
+   "capitulo": 3,
+   "orden_gtabase": null,
+   "tipo": "paso_o_opcional_solo_powerpyx",
+   "nombre_original": "Optional – Bumper to Bumper (Mentor Yago)",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": null,
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": "Solo listada por PowerPyx (puede ser un paso intermedio que otras guías no cuentan)",
+   "fuentes": [
+    "powerpyx-walkthrough"
+   ],
+   "estado": "una-fuente",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "pp06",
+   "capitulo": 3,
+   "orden_gtabase": null,
+   "tipo": "paso_o_opcional_solo_powerpyx",
+   "nombre_original": "Optional – Mall Rats (Join Billy on a Job)",
+   "nombre_es_oficial": null,
+   "protagonista": null,
+   "perdible": false,
+   "golpe": null,
+   "descripcion": "Billy 3; solo en solitario",
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": "Solo listada por PowerPyx (puede ser un paso intermedio que otras guías no cuentan)",
+   "fuentes": [
+    "powerpyx-walkthrough"
+   ],
+   "estado": "una-fuente",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "pp07",
+   "capitulo": 3,
+   "orden_gtabase": null,
+   "tipo": "paso_o_opcional_solo_powerpyx",
+   "nombre_original": "Optional – Brother To Brother (Back up Yago)",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": null,
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": "Solo listada por PowerPyx (puede ser un paso intermedio que otras guías no cuentan)",
+   "fuentes": [
+    "powerpyx-walkthrough"
+   ],
+   "estado": "una-fuente",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "pp08",
+   "capitulo": 4,
+   "orden_gtabase": null,
+   "tipo": "paso_o_opcional_solo_powerpyx",
+   "nombre_original": "Pay Abe's Fee",
+   "nombre_es_oficial": null,
+   "protagonista": null,
+   "perdible": false,
+   "golpe": null,
+   "descripcion": null,
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": "Solo listada por PowerPyx (puede ser un paso intermedio que otras guías no cuentan)",
+   "fuentes": [
+    "powerpyx-walkthrough"
+   ],
+   "estado": "una-fuente",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "pp09",
+   "capitulo": 4,
+   "orden_gtabase": null,
+   "tipo": "paso_o_opcional_solo_powerpyx",
+   "nombre_original": "Optional – Dre'Quan's Gift",
+   "nombre_es_oficial": null,
+   "protagonista": null,
+   "perdible": false,
+   "golpe": null,
+   "descripcion": null,
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": "Solo listada por PowerPyx (puede ser un paso intermedio que otras guías no cuentan)",
+   "fuentes": [
+    "powerpyx-walkthrough"
+   ],
+   "estado": "una-fuente",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "pp10",
+   "capitulo": 4,
+   "orden_gtabase": null,
+   "tipo": "paso_o_opcional_solo_powerpyx",
+   "nombre_original": "Blood Sweat and Gear (Work Out)",
+   "nombre_es_oficial": null,
+   "protagonista": "Lucia",
+   "perdible": false,
+   "golpe": "VCIA Takedown",
+   "descripcion": null,
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": "Solo listada por PowerPyx (puede ser un paso intermedio que otras guías no cuentan)",
+   "fuentes": [
+    "powerpyx-walkthrough"
+   ],
+   "estado": "una-fuente",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "pp11",
+   "capitulo": 4,
+   "orden_gtabase": null,
+   "tipo": "paso_o_opcional_solo_powerpyx",
+   "nombre_original": "Call Nate",
+   "nombre_es_oficial": null,
+   "protagonista": "Lucia",
+   "perdible": false,
+   "golpe": "VCIA Takedown",
+   "descripcion": null,
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": "Solo listada por PowerPyx (puede ser un paso intermedio que otras guías no cuentan)",
+   "fuentes": [
+    "powerpyx-walkthrough"
+   ],
+   "estado": "una-fuente",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "pp12",
+   "capitulo": 4,
+   "orden_gtabase": null,
+   "tipo": "paso_o_opcional_solo_powerpyx",
+   "nombre_original": "Nate Will Be in Touch (Help Kordell's Crew)",
+   "nombre_es_oficial": null,
+   "protagonista": null,
+   "perdible": false,
+   "golpe": "VCIA Takedown",
+   "descripcion": null,
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": "Solo listada por PowerPyx (puede ser un paso intermedio que otras guías no cuentan)",
+   "fuentes": [
+    "powerpyx-walkthrough"
+   ],
+   "estado": "una-fuente",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "pp13",
+   "capitulo": 4,
+   "orden_gtabase": null,
+   "tipo": "paso_o_opcional_solo_powerpyx",
+   "nombre_original": "Rafa's Kidnapping",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": null,
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": "Solo listada por PowerPyx (puede ser un paso intermedio que otras guías no cuentan)",
+   "fuentes": [
+    "powerpyx-walkthrough"
+   ],
+   "estado": "una-fuente",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "pp14",
+   "capitulo": 4,
+   "orden_gtabase": null,
+   "tipo": "paso_o_opcional_solo_powerpyx",
+   "nombre_original": "Heist Plans in Place",
+   "nombre_es_oficial": null,
+   "protagonista": null,
+   "perdible": false,
+   "golpe": "VCIA Takedown",
+   "descripcion": null,
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": "Solo listada por PowerPyx (puede ser un paso intermedio que otras guías no cuentan)",
+   "fuentes": [
+    "powerpyx-walkthrough"
+   ],
+   "estado": "una-fuente",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "pp15",
+   "capitulo": 4,
+   "orden_gtabase": null,
+   "tipo": "paso_o_opcional_solo_powerpyx",
+   "nombre_original": "Call Valentina Back",
+   "nombre_es_oficial": null,
+   "protagonista": null,
+   "perdible": false,
+   "golpe": null,
+   "descripcion": null,
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": "Solo listada por PowerPyx (puede ser un paso intermedio que otras guías no cuentan)",
+   "fuentes": [
+    "powerpyx-walkthrough"
+   ],
+   "estado": "una-fuente",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "pp16",
+   "capitulo": 5,
+   "orden_gtabase": null,
+   "tipo": "paso_o_opcional_solo_powerpyx",
+   "nombre_original": "Pay Abe's Fee (2ª)",
+   "nombre_es_oficial": null,
+   "protagonista": null,
+   "perdible": false,
+   "golpe": null,
+   "descripcion": null,
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": "Solo listada por PowerPyx (puede ser un paso intermedio que otras guías no cuentan)",
+   "fuentes": [
+    "powerpyx-walkthrough"
+   ],
+   "estado": "una-fuente",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "pp17",
+   "capitulo": 5,
+   "orden_gtabase": null,
+   "tipo": "paso_o_opcional_solo_powerpyx",
+   "nombre_original": "Endings (página de finales)",
+   "nombre_es_oficial": null,
+   "protagonista": null,
+   "perdible": false,
+   "golpe": null,
+   "descripcion": null,
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": "Solo listada por PowerPyx (puede ser un paso intermedio que otras guías no cuentan)",
+   "fuentes": [
+    "powerpyx-walkthrough"
+   ],
+   "estado": "una-fuente",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "pp18",
+   "capitulo": 2,
+   "orden_gtabase": null,
+   "tipo": "paso_o_opcional_solo_powerpyx",
+   "nombre_original": "Optional – Check Out McKittrick Farm (Kyle 1)",
+   "nombre_es_oficial": null,
+   "protagonista": null,
+   "perdible": false,
+   "golpe": null,
+   "descripcion": null,
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": "Solo listada por PowerPyx (puede ser un paso intermedio que otras guías no cuentan)",
+   "fuentes": [
+    "powerpyx-walkthrough"
+   ],
+   "estado": "una-fuente",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  },
+  {
+   "id": "pp19",
+   "capitulo": 2,
+   "orden_gtabase": null,
+   "tipo": "paso_o_opcional_solo_powerpyx",
+   "nombre_original": "Optional – Collect Chemicals for Kyle (Kyle 2)",
+   "nombre_es_oficial": null,
+   "protagonista": null,
+   "perdible": false,
+   "golpe": null,
+   "descripcion": null,
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": "Solo listada por PowerPyx (puede ser un paso intermedio que otras guías no cuentan)",
+   "fuentes": [
+    "powerpyx-walkthrough"
+   ],
+   "estado": "una-fuente",
+   "nombre_es": "Materiales peligrosos",
+   "nombre_es_fuentes": [
+    "vandal"
+   ],
+   "nombre_es_estado": "emparejado por orden, sin confirmar",
+   "nombre_es_nota": "Vandal la lista como opcional del capítulo 2; el emparejamiento es probable, no seguro."
+  },
+  {
+   "id": "pp20",
+   "capitulo": 2,
+   "orden_gtabase": null,
+   "tipo": "paso_o_opcional_solo_powerpyx",
+   "nombre_original": "Optional – Veteran Hunted (Meet Bret)",
+   "nombre_es_oficial": null,
+   "protagonista": "Jason",
+   "perdible": false,
+   "golpe": null,
+   "descripcion": null,
+   "ubicacion_texto": null,
+   "coordenadas": null,
+   "conflicto_fuentes": "Solo listada por PowerPyx (puede ser un paso intermedio que otras guías no cuentan)",
+   "fuentes": [
+    "powerpyx-walkthrough"
+   ],
+   "estado": "una-fuente",
+   "nombre_es": null,
+   "nombre_es_fuentes": [],
+   "nombre_es_estado": "sin nombre en castellano en las fuentes",
+   "nombre_es_nota": null
+  }
+ ]
+}

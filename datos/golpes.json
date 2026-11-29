@@ -1,0 +1,55 @@
+{
+ "_meta": {
+  "nota": "Golpes de historia según etiquetas de PowerPyx; los golpes menores (bancos, joyerías, atracos) están en actividades.json.",
+  "fecha": "2026-11-29"
+ },
+ "golpes": [
+  {
+   "nombre": "The Cartel Heist",
+   "capitulo": 3,
+   "objetivo": "Sinfrontera National Bank",
+   "organiza": "Raúl",
+   "misiones": [
+    "Sinfrontera National Bank",
+    "Security Expert",
+    "Heist Planning",
+    "Company Property",
+    "Safe Word",
+    "The Missing Link",
+    "Hidden Charges",
+    "The Cartel Heist"
+   ],
+   "fuentes": [
+    "powerpyx-walkthrough",
+    "gtabase-es-misiones",
+    "thegamer-mision-list"
+   ]
+  },
+  {
+   "nombre": "VCIA Takedown",
+   "capitulo": 4,
+   "objetivo": "Aeropuerto internacional de Vice City (VCIA)",
+   "organiza": "Raúl (plan presentado en Making Gainz)",
+   "misiones": [
+    "Making Gainz",
+    "Blood Sweat and Gear",
+    "Too Much Baggage",
+    "Amateur Hour",
+    "Call Nate",
+    "Cash Injections",
+    "Dirty Work",
+    "Nate Will Be in Touch",
+    "Power Play",
+    "Close Surveillance",
+    "Delivery Method",
+    "Team Building",
+    "Fully Catered",
+    "Heist Plans in Place",
+    "VCIA Takedown"
+   ],
+   "fuentes": [
+    "powerpyx-walkthrough"
+   ]
+  }
+ ]
+}

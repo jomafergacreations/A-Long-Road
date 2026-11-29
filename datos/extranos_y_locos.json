@@ -1,0 +1,606 @@
+{
+ "_meta": {
+  "descripcion": "Líneas de misiones secundarias 'Strangers & Freaks' según PowerPyx.",
+  "trofeo": "Strangers & Freaks (plata): completar 8 líneas que cuentan (true). null = la fuente no indica si cuenta.",
+  "nota": "Salvo las marcadas perdibles, siguen disponibles tras la historia. PowerPyx no da punto de inicio en esta página; está en cada walkthrough individual.",
+  "fecha": "2026-11-29"
+ },
+ "lineas": [
+  {
+   "contacto": "Dr. Merle (No Flushers)",
+   "capitulo_desbloqueo": "cualquiera",
+   "cuenta_trofeo_strangers_freaks": true,
+   "protagonista": null,
+   "misiones": [
+    {
+     "nombre_original": "The Final Flush (Meet at Frank's Waffles)",
+     "nombre_es_oficial": null
+    }
+   ],
+   "ubicacion_inicio": null,
+   "coordenadas": null,
+   "fuentes": [
+    "powerpyx-strangers-freaks"
+   ]
+  },
+  {
+   "contacto": "Freddie",
+   "capitulo_desbloqueo": "cualquiera",
+   "cuenta_trofeo_strangers_freaks": true,
+   "protagonista": null,
+   "misiones": [
+    {
+     "nombre_original": "Retest Freddie's Defenses",
+     "nombre_es_oficial": null
+    }
+   ],
+   "ubicacion_inicio": null,
+   "coordenadas": null,
+   "fuentes": [
+    "powerpyx-strangers-freaks"
+   ]
+  },
+  {
+   "contacto": "Dodos Rising (manifestantes)",
+   "capitulo_desbloqueo": "cualquiera",
+   "cuenta_trofeo_strangers_freaks": null,
+   "protagonista": null,
+   "misiones": [
+    {
+     "nombre_original": "Bring Out the Chimp (Help Save the Chimps)",
+     "nombre_es_oficial": null
+    },
+    {
+     "nombre_original": "Sisters of the Sea (Help Free the Orca)",
+     "nombre_es_oficial": null
+    },
+    {
+     "nombre_original": "Twin Flames (Shut Down the Fracking Site)",
+     "nombre_es_oficial": null
+    },
+    {
+     "nombre_original": "Dodo Rise (Meet with the Dodos Contact)",
+     "nombre_es_oficial": null
+    }
+   ],
+   "ubicacion_inicio": null,
+   "coordenadas": null,
+   "fuentes": [
+    "powerpyx-strangers-freaks"
+   ]
+  },
+  {
+   "contacto": "Scarlet",
+   "capitulo_desbloqueo": "cualquiera",
+   "cuenta_trofeo_strangers_freaks": null,
+   "protagonista": null,
+   "misiones": [
+    {
+     "nombre_original": "Scarlet Sun (Return to Scarlet)",
+     "nombre_es_oficial": null
+    }
+   ],
+   "ubicacion_inicio": null,
+   "coordenadas": null,
+   "fuentes": [
+    "powerpyx-strangers-freaks"
+   ]
+  },
+  {
+   "contacto": "Shirley",
+   "capitulo_desbloqueo": 1,
+   "cuenta_trofeo_strangers_freaks": false,
+   "protagonista": null,
+   "misiones": [
+    {
+     "nombre_original": "Get Shirley's Rum",
+     "nombre_es_oficial": null,
+     "perdible": true,
+     "exclusiva_cap1": true
+    },
+    {
+     "nombre_original": "Steal the Scooter",
+     "nombre_es_oficial": null,
+     "perdible": true,
+     "exclusiva_cap1": true
+    }
+   ],
+   "ubicacion_inicio": null,
+   "coordenadas": null,
+   "fuentes": [
+    "powerpyx-strangers-freaks"
+   ]
+  },
+  {
+   "contacto": "Kenton Rees",
+   "capitulo_desbloqueo": 1,
+   "cuenta_trofeo_strangers_freaks": null,
+   "protagonista": null,
+   "misiones": [
+    {
+     "nombre_original": "Search the Dive Sites (Kenton Sets / Shipwrecks)",
+     "nombre_es_oficial": null
+    },
+    {
+     "nombre_original": "Check in with Kenton",
+     "nombre_es_oficial": null
+    },
+    {
+     "nombre_original": "Maritime Dispute (Stop by Kenton's Shop)",
+     "nombre_es_oficial": null,
+     "capitulo": 3,
+     "trofeo": "This Was No Boat Accident (bronce)"
+    }
+   ],
+   "ubicacion_inicio": null,
+   "coordenadas": null,
+   "fuentes": [
+    "powerpyx-strangers-freaks"
+   ]
+  },
+  {
+   "contacto": "Cal",
+   "capitulo_desbloqueo": 1,
+   "cuenta_trofeo_strangers_freaks": false,
+   "protagonista": null,
+   "misiones": [
+    {
+     "nombre_original": "Catch a Bigger Fish",
+     "nombre_es_oficial": null
+    }
+   ],
+   "ubicacion_inicio": null,
+   "coordenadas": null,
+   "fuentes": [
+    "powerpyx-strangers-freaks"
+   ]
+  },
+  {
+   "contacto": "Kirk (Skunk Ape / Mr. Mangrove)",
+   "capitulo_desbloqueo": 1,
+   "cuenta_trofeo_strangers_freaks": true,
+   "protagonista": null,
+   "misiones": [
+    {
+     "nombre_original": "Search for the Skunk Ape (Skunk Apeology 101)",
+     "nombre_es_oficial": null,
+     "solo_noche": true
+    },
+    {
+     "nombre_original": "Search for Tree Effigies",
+     "nombre_es_oficial": null
+    },
+    {
+     "nombre_original": "Help Kirk Find Mr. Mangrove (Advanced Skunk Apeonomics)",
+     "nombre_es_oficial": null,
+     "solo_noche": true,
+     "protagonista": "Lucia (según walkthrough PowerPyx)"
+    }
+   ],
+   "ubicacion_inicio": null,
+   "coordenadas": null,
+   "fuentes": [
+    "powerpyx-strangers-freaks"
+   ]
+  },
+  {
+   "contacto": "Kyle McKittrick",
+   "capitulo_desbloqueo": 2,
+   "cuenta_trofeo_strangers_freaks": true,
+   "protagonista": null,
+   "misiones": [
+    {
+     "nombre_original": "Check Out McKittrick Farm",
+     "nombre_es_oficial": null
+    },
+    {
+     "nombre_original": "Collect Chemicals for Kyle",
+     "nombre_es_oficial": null
+    },
+    {
+     "nombre_original": "Buddy? (Check on Kyle)",
+     "nombre_es_oficial": null,
+     "capitulo": 3
+    }
+   ],
+   "ubicacion_inicio": null,
+   "coordenadas": null,
+   "fuentes": [
+    "powerpyx-strangers-freaks"
+   ]
+  },
+  {
+   "contacto": "Alvan",
+   "capitulo_desbloqueo": 2,
+   "cuenta_trofeo_strangers_freaks": true,
+   "protagonista": null,
+   "misiones": [
+    {
+     "nombre_original": "Gellhorn's Missing Tourists",
+     "nombre_es_oficial": null
+    },
+    {
+     "nombre_original": "Missing Person (Return to the Trophy Room)",
+     "nombre_es_oficial": null
+    }
+   ],
+   "ubicacion_inicio": null,
+   "coordenadas": null,
+   "fuentes": [
+    "powerpyx-strangers-freaks"
+   ]
+  },
+  {
+   "contacto": "Moses Watkins",
+   "capitulo_desbloqueo": 2,
+   "cuenta_trofeo_strangers_freaks": false,
+   "protagonista": null,
+   "misiones": [
+    {
+     "nombre_original": "Steal Vehicles for Moses",
+     "nombre_es_oficial": null
+    },
+    {
+     "nombre_original": "Collect Moses' Gift",
+     "nombre_es_oficial": null
+    }
+   ],
+   "ubicacion_inicio": null,
+   "coordenadas": null,
+   "fuentes": [
+    "powerpyx-strangers-freaks"
+   ]
+  },
+  {
+   "contacto": "Bret Vogel",
+   "capitulo_desbloqueo": 2,
+   "cuenta_trofeo_strangers_freaks": null,
+   "protagonista": null,
+   "misiones": [
+    {
+     "nombre_original": "Veteran Hunted (Meet Bret)",
+     "nombre_es_oficial": null,
+     "protagonista": "Jason"
+    },
+    {
+     "nombre_original": "Bret's Target Decks",
+     "nombre_es_oficial": null,
+     "nota": "15 barajas; requisito 100% (15/15)"
+    }
+   ],
+   "ubicacion_inicio": null,
+   "coordenadas": null,
+   "fuentes": [
+    "powerpyx-strangers-freaks"
+   ]
+  },
+  {
+   "contacto": "Billy",
+   "capitulo_desbloqueo": 2,
+   "cuenta_trofeo_strangers_freaks": false,
+   "protagonista": null,
+   "misiones": [
+    {
+     "nombre_original": "Thrillbillies (Check Out the Mud Club)",
+     "nombre_es_oficial": null
+    },
+    {
+     "nombre_original": "Twist Wrist, Smash, Grab (Join Billy on a Job)",
+     "nombre_es_oficial": null
+    },
+    {
+     "nombre_original": "Mall Rats (Join Billy on a Job)",
+     "nombre_es_oficial": null,
+     "capitulo": 3,
+     "nota": "solo en solitario"
+    },
+    {
+     "nombre_original": "The Impaler (Steal the Impaler)",
+     "nombre_es_oficial": null
+    },
+    {
+     "nombre_original": "Hometown Heroes (Join Billy on a Job)",
+     "nombre_es_oficial": null,
+     "trofeo": "The Lone Rider (bronce)"
+    }
+   ],
+   "ubicacion_inicio": null,
+   "coordenadas": null,
+   "fuentes": [
+    "powerpyx-strangers-freaks"
+   ]
+  },
+  {
+   "contacto": "Yago",
+   "capitulo_desbloqueo": 3,
+   "cuenta_trofeo_strangers_freaks": true,
+   "protagonista": null,
+   "misiones": [
+    {
+     "nombre_original": "Join a Street Race",
+     "nombre_es_oficial": null
+    },
+    {
+     "nombre_original": "Bumper to Bumper (Mentor Yago)",
+     "nombre_es_oficial": null,
+     "protagonista": "Jason"
+    },
+    {
+     "nombre_original": "Race Against Yago",
+     "nombre_es_oficial": null,
+     "perdible": true,
+     "sensible_tiempo": true
+    },
+    {
+     "nombre_original": "Brother to Brother (Back Up Yago)",
+     "nombre_es_oficial": null,
+     "protagonista": "Jason"
+    }
+   ],
+   "ubicacion_inicio": null,
+   "coordenadas": null,
+   "fuentes": [
+    "powerpyx-strangers-freaks"
+   ]
+  },
+  {
+   "contacto": "Andy (Cellerica)",
+   "capitulo_desbloqueo": 3,
+   "cuenta_trofeo_strangers_freaks": false,
+   "protagonista": "Lucia",
+   "misiones": [
+    {
+     "nombre_original": "Climbing the Cellerichain (Part 1-3)",
+     "nombre_es_oficial": null
+    },
+    {
+     "nombre_original": "Pay the Cellerica Fee",
+     "nombre_es_oficial": null
+    },
+    {
+     "nombre_original": "Peach! (Join the Cellerica Initiation)",
+     "nombre_es_oficial": null
+    },
+    {
+     "nombre_original": "Read the Label (Retrieve the Cellerica Van)",
+     "nombre_es_oficial": null
+    },
+    {
+     "nombre_original": "Puff Puff Pass (Meet at the Warehouse)",
+     "nombre_es_oficial": null,
+     "trofeo": "Road to Rehabilitation (bronce)"
+    }
+   ],
+   "ubicacion_inicio": null,
+   "coordenadas": null,
+   "fuentes": [
+    "powerpyx-strangers-freaks"
+   ]
+  },
+  {
+   "contacto": "Yasmani Cabrera",
+   "capitulo_desbloqueo": 3,
+   "cuenta_trofeo_strangers_freaks": false,
+   "protagonista": null,
+   "misiones": [
+    {
+     "nombre_original": "Yasmani's Jewelry Jobs",
+     "nombre_es_oficial": null
+    },
+    {
+     "nombre_original": "Yasmani's ATM Jobs",
+     "nombre_es_oficial": null,
+     "saltable": true
+    },
+    {
+     "nombre_original": "Yasmani's Payday Loan Jobs",
+     "nombre_es_oficial": null
+    },
+    {
+     "nombre_original": "Steal the Gold Blammer",
+     "nombre_es_oficial": null,
+     "saltable": true
+    },
+    {
+     "nombre_original": "Yasmani's Bank Jobs",
+     "nombre_es_oficial": null,
+     "saltable": true
+    },
+    {
+     "nombre_original": "That's Where the Money Is…",
+     "nombre_es_oficial": null
+    },
+    {
+     "nombre_original": "Tail the Security Van",
+     "nombre_es_oficial": null
+    }
+   ],
+   "ubicacion_inicio": null,
+   "coordenadas": null,
+   "fuentes": [
+    "powerpyx-strangers-freaks"
+   ]
+  },
+  {
+   "contacto": "Randy Kozlov",
+   "capitulo_desbloqueo": 3,
+   "cuenta_trofeo_strangers_freaks": null,
+   "protagonista": null,
+   "misiones": [
+    {
+     "nombre_original": "Randy's Wish List",
+     "nombre_es_oficial": null
+    },
+    {
+     "nombre_original": "Dale Mamba (Steal the Declasse Mamba GT)",
+     "nombre_es_oficial": null
+    },
+    {
+     "nombre_original": "Mansion Thrax (Steal the Truffade Thrax)",
+     "nombre_es_oficial": null
+    },
+    {
+     "nombre_original": "Delivery Day (Meet Randy)",
+     "nombre_es_oficial": null,
+     "trofeo": "Supply & Demand (bronce)"
+    },
+    {
+     "nombre_original": "Collect the Tempesta",
+     "nombre_es_oficial": null
+    }
+   ],
+   "ubicacion_inicio": null,
+   "coordenadas": null,
+   "fuentes": [
+    "powerpyx-strangers-freaks"
+   ]
+  },
+  {
+   "contacto": "Tyrone Russo",
+   "capitulo_desbloqueo": 3,
+   "cuenta_trofeo_strangers_freaks": false,
+   "protagonista": null,
+   "misiones": [
+    {
+     "nombre_original": "Take Out Kitty Litter (Kitty Litter Labs)",
+     "nombre_es_oficial": null
+    },
+    {
+     "nombre_original": "Spin On This (Shut Down the Labs)",
+     "nombre_es_oficial": null,
+     "trofeo": "Spin On This! (bronce)"
+    }
+   ],
+   "ubicacion_inicio": null,
+   "coordenadas": null,
+   "fuentes": [
+    "powerpyx-strangers-freaks"
+   ]
+  },
+  {
+   "contacto": "Dunk Porter",
+   "capitulo_desbloqueo": 3,
+   "cuenta_trofeo_strangers_freaks": null,
+   "protagonista": null,
+   "misiones": [
+    {
+     "nombre_original": "Dunk's Robbery Tips",
+     "nombre_es_oficial": null,
+     "nota": "sin detalle en la fuente"
+    }
+   ],
+   "ubicacion_inicio": null,
+   "coordenadas": null,
+   "fuentes": [
+    "powerpyx-strangers-freaks"
+   ]
+  },
+  {
+   "contacto": "Papa Audacity (Unknown Stuntman)",
+   "capitulo_desbloqueo": 3,
+   "cuenta_trofeo_strangers_freaks": true,
+   "protagonista": null,
+   "misiones": [
+    {
+     "nombre_original": "The Unknown Stuntman",
+     "nombre_es_oficial": null
+    },
+    {
+     "nombre_original": "Trial by Tire (Meet the AudaCity Engineer)",
+     "nombre_es_oficial": null
+    },
+    {
+     "nombre_original": "Quit Your Job, Sell Your House (Help Papa Audacity)",
+     "nombre_es_oficial": null
+    },
+    {
+     "nombre_original": "AudaCity Stunts",
+     "nombre_es_oficial": null
+    },
+    {
+     "nombre_original": "Catching a Whale (Help Papa Audacity)",
+     "nombre_es_oficial": null
+    },
+    {
+     "nombre_original": "The Audacity (Attend the Launch Party)",
+     "nombre_es_oficial": null
+    }
+   ],
+   "ubicacion_inicio": null,
+   "coordenadas": null,
+   "fuentes": [
+    "powerpyx-strangers-freaks"
+   ]
+  },
+  {
+   "contacto": "Eddie Acosta",
+   "capitulo_desbloqueo": 4,
+   "cuenta_trofeo_strangers_freaks": false,
+   "protagonista": null,
+   "misiones": [
+    {
+     "nombre_original": "Attend Eddie Acosta's Party",
+     "nombre_es_oficial": null,
+     "nota": "solo en solitario"
+    }
+   ],
+   "ubicacion_inicio": null,
+   "coordenadas": null,
+   "fuentes": [
+    "powerpyx-strangers-freaks"
+   ]
+  },
+  {
+   "contacto": "Pete Wozniak (Pilot Pete)",
+   "capitulo_desbloqueo": 4,
+   "cuenta_trofeo_strangers_freaks": true,
+   "protagonista": "Jason",
+   "misiones": [
+    {
+     "nombre_original": "The Last Mile: Passing the Torch (Recover Pete's Plane)",
+     "nombre_es_oficial": null
+    },
+    {
+     "nombre_original": "The Last Mile: Backseat Pilot (Deliver Packages)",
+     "nombre_es_oficial": null
+    },
+    {
+     "nombre_original": "Pete's Deliveries: Southpoint Airfield",
+     "nombre_es_oficial": null
+    },
+    {
+     "nombre_original": "Pete's Deliveries: Avery Allen & Co.",
+     "nombre_es_oficial": null
+    },
+    {
+     "nombre_original": "Deliver Packages",
+     "nombre_es_oficial": null
+    }
+   ],
+   "ubicacion_inicio": null,
+   "coordenadas": null,
+   "fuentes": [
+    "powerpyx-strangers-freaks"
+   ]
+  },
+  {
+   "contacto": "Shayna",
+   "capitulo_desbloqueo": 4,
+   "cuenta_trofeo_strangers_freaks": false,
+   "protagonista": "Lucia",
+   "misiones": [
+    {
+     "nombre_original": "This is a Free Call From… (Pick up Shayna)",
+     "nombre_es_oficial": null,
+     "perdible": true,
+     "sensible_tiempo": true
+    }
+   ],
+   "ubicacion_inicio": null,
+   "coordenadas": null,
+   "fuentes": [
+    "powerpyx-strangers-freaks"
+   ]
+  }
+ ]
+}

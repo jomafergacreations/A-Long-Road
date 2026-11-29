@@ -1,0 +1,120 @@
+{
+ "fuentes": [
+  {
+   "id": "thegamer-mision-list",
+   "url": "https://www.thegamer.com/grand-theft-auto-all-story-missions-list-guide/",
+   "nota": "TheGamer, 25/11/2026"
+  },
+  {
+   "id": "powerpyx-walkthrough",
+   "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+   "nota": "PowerPyx, 18/11/2026 (act. 27/11)"
+  },
+  {
+   "id": "powerpyx-strangers-freaks",
+   "url": "https://www.powerpyx.com/gta-6-all-strangers-freaks-side-missions/",
+   "nota": "PowerPyx (act. 28/11/2026)"
+  },
+  {
+   "id": "powerpyx-finales",
+   "url": "https://www.powerpyx.com/gta-6-all-endings-guide/",
+   "nota": "PowerPyx, 24/11/2026"
+  },
+  {
+   "id": "powerpyx-100",
+   "url": "https://www.powerpyx.com/gta-6-100-completion-checklist-guide/",
+   "nota": "PowerPyx (act. 27/11/2026)"
+  },
+  {
+   "id": "powerpyx-mapa",
+   "url": "https://www.powerpyx.com/gta-6-full-world-map-revealed/",
+   "nota": "PowerPyx (act. 26/11/2026)"
+  },
+  {
+   "id": "powerpyx-armas",
+   "url": "https://www.powerpyx.com/gta-6-all-weapons/",
+   "nota": "PowerPyx, 26/11/2026"
+  },
+  {
+   "id": "powerpyx-vehiculos",
+   "url": "https://www.powerpyx.com/gta-6-all-vehicles-cars/",
+   "nota": "PowerPyx + 18 subpáginas por clase"
+  },
+  {
+   "id": "powerpyx-personajes",
+   "url": "https://www.powerpyx.com/gta-6-all-characters/",
+   "nota": "PowerPyx"
+  },
+  {
+   "id": "powerpyx-kenton",
+   "url": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+   "nota": "PowerPyx, 26/11/2026"
+  },
+  {
+   "id": "powerpyx-meditacion",
+   "url": "https://www.powerpyx.com/gta-6-all-meditation-spot-locations/",
+   "nota": "PowerPyx (act. 25/11/2026)"
+  },
+  {
+   "id": "gtabase-es-misiones",
+   "url": "https://www.gtabase.com/es/gta-6/misiones/",
+   "nota": "GTABase (ES)"
+  },
+  {
+   "id": "gamertagmythras-eventos",
+   "url": "https://gamertagmythras.com/blog/gta-6/gta-6-random-events-guide",
+   "nota": "Mythras, 24/11/2026 (agregador)"
+  },
+  {
+   "id": "vandal-secundarias",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/tareas-secundarias",
+   "nota": "Vandal, 31/8/2026 (prelanzamiento)"
+  },
+  {
+   "id": "vandal-idiomas",
+   "url": "https://vandal.elespanol.com/noticia/1350791241/sin-doblaje-espanol-gta-6-confirma-que-mantiene-la-tradicion-y-solo-llegara-con-voces-en-ingles/",
+   "nota": "Vandal: voces solo en inglés, textos en español"
+  },
+  {
+   "id": "rockstar-media",
+   "url": "https://www.rockstargames.com/VI/media",
+   "nota": "Rockstar (oficial)"
+  },
+  {
+   "id": "rockstar-newswire-lanzamiento",
+   "url": "https://www.rockstargames.com/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available",
+   "nota": "Rockstar (oficial)"
+  },
+  {
+   "id": "rockstar-politica",
+   "url": "https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz/policy-on-posting-copyrighted-material",
+   "nota": "Rockstar Support (oficial)"
+  },
+  {
+   "id": "leonidaverse-mapa",
+   "url": "https://leonidaverse.com/en/news/gta-6-official-leonida-map-printable-rockstar",
+   "nota": "Leonidaverse, 19/11/2026"
+  },
+  {
+   "id": "keengamer-mapa",
+   "url": "https://www.keengamer.com/articles/news/gta-6-official-map-is-now-available-to-download-for-free/",
+   "nota": "KeenGamer, 19/11/2026"
+  },
+  {
+   "id": "gtadb",
+   "url": "https://github.com/rolux/gtadb.org",
+   "nota": "gtadb.org (CC BY 4.0)"
+  },
+  {
+   "id": "leonida-atlas",
+   "url": "https://raw.githubusercontent.com/navanem/gta6-leonida-atlas/main/THIRD_PARTY_LICENSES.md",
+   "nota": "Leonida Atlas"
+  }
+ ],
+ "no_accesibles": [
+  "https://game8.co/games/GTA-6/archives/638071 (bloqueada)",
+  "https://gtavioffair.com (error)",
+  "https://anavem.com/news/leonida-atlas-open-source-gta-6-map (error)",
+  "Mapas interactivos con JavaScript (gtabase /map, theleonida.com) sin datos en texto"
+ ]
+}

@@ -1,0 +1,285 @@
+{
+ "_meta": {
+  "fuente": "powerpyx-mapa (mapa del juego)",
+  "tamano": "175 km² (16 km alto × 10,9 km ancho) según PowerPyx; ~35 % agua / 65 % tierra",
+  "discrepancias": [
+   "Leonidaverse cita «Ambrosia» en el mapa oficial de Rockstar; PowerPyx no la lista. Ambrosia aparecía en material promocional de Rockstar. POR VERIFICAR sobre el mapa oficial.",
+   "«Cottomouth Lake» se transcribe tal cual (posible errata de «Cottonmouth»). Verificar.",
+   "«Emerland Springs» junto a «Emerald River»: posible errata. Verificar."
+  ],
+  "iconos_mapa_powerpyx": {
+   "Gang operations": 39,
+   "Bank jobs": 22,
+   "Ammu-Nation": 24,
+   "Estaciones de tren": 25,
+   "Bares": 122
+  },
+  "fecha": "2026-11-29"
+ },
+ "condados": [
+  {
+   "condado": "Mariana County",
+   "posicion": "sur",
+   "regiones": [
+    {
+     "region": "Mile Zero Air Station",
+     "lugares": [],
+     "coordenadas": null
+    },
+    {
+     "region": "Southwind",
+     "lugares": [
+      "Riquezas Keys",
+      "Permit Keys",
+      "Maroon Key",
+      "Abismo Key",
+      "Leonida Bay"
+     ],
+     "coordenadas": null
+    },
+    {
+     "region": "Key Lento",
+     "lugares": [
+      "Gambit Bay",
+      "Shoeless Keys",
+      "Corsair Key",
+      "Peregrine Bay",
+      "Leonida Straits"
+     ],
+     "coordenadas": null
+    },
+    {
+     "region": "Pelican Valley (pantanos)",
+     "lugares": [
+      "Cottomouth Lake",
+      "Wetman Bay",
+      "Gullet Marsh",
+      "Pelican River"
+     ],
+     "coordenadas": null
+    },
+    {
+     "region": "Watson Bay",
+     "lugares": [
+      "Bobcat Key",
+      "Bobcat Bight"
+     ],
+     "coordenadas": null
+    },
+    {
+     "region": "Grassrivers",
+     "lugares": [
+      "Tola Bay"
+     ],
+     "coordenadas": null
+    },
+    {
+     "region": "Capri",
+     "lugares": [
+      "Tortoise Lake",
+      "Capri Sound",
+      "Belpoint",
+      "Gulf of Leonida"
+     ],
+     "coordenadas": null
+    },
+    {
+     "region": "North Mariana County",
+     "lugares": [
+      "Nehrling River"
+     ],
+     "coordenadas": null
+    }
+   ]
+  },
+  {
+   "condado": "Vice-Dale County",
+   "posicion": "ciudad principal",
+   "regiones": [
+    {
+     "region": "Hamlet",
+     "lugares": [],
+     "coordenadas": null
+    },
+    {
+     "region": "South Vice-Dale County",
+     "lugares": [],
+     "coordenadas": null
+    },
+    {
+     "region": "VCIA (aeropuerto)",
+     "lugares": [],
+     "coordenadas": null
+    },
+    {
+     "region": "Vice City",
+     "lugares": [
+      "Southside",
+      "Peacock Bay",
+      "Tequesta",
+      "Tequesta Retreat",
+      "Downtown",
+      "Little Cuba",
+      "Salton",
+      "Rockridge",
+      "Crosstown",
+      "Bayside",
+      "La Perle",
+      "Balsero",
+      "Stockyard",
+      "Decor District",
+      "Leaf Links",
+      "Rialto Islands",
+      "Starfish Island",
+      "Waxman Island",
+      "Port Vice City",
+      "Catalan Bay",
+      "Catalan Key",
+      "Gloriana Key",
+      "Dalton Island"
+     ],
+     "coordenadas": null
+    },
+    {
+     "region": "West Vice-Dale County",
+     "lugares": [],
+     "coordenadas": null
+    },
+    {
+     "region": "Vice Beach",
+     "lugares": [
+      "Ocean Beach",
+      "Washington Beach",
+      "Atlantic Ocean"
+     ],
+     "coordenadas": null
+    }
+   ]
+  },
+  {
+   "condado": "Kelly County",
+   "posicion": "noroeste",
+   "regiones": [
+    {
+     "region": "South Kelly County",
+     "lugares": [
+      "Buckskin Swamp",
+      "Emerald River",
+      "Emerland Springs",
+      "Gellhorn"
+     ],
+     "coordenadas": null
+    },
+    {
+     "region": "Port Gellhorn",
+     "lugares": [
+      "Wild Hog Point",
+      "Borrachero Sound",
+      "Crude Islands",
+      "Sandbars"
+     ],
+     "coordenadas": null
+    },
+    {
+     "region": "Draper Island",
+     "lugares": [
+      "Draper Bay"
+     ],
+     "coordenadas": null
+    },
+    {
+     "region": "North Kelly County",
+     "lugares": [
+      "Frogswater",
+      "Manifest Canyon"
+     ],
+     "coordenadas": null
+    }
+   ]
+  },
+  {
+   "condado": "Leonard County",
+   "posicion": "noreste",
+   "regiones": [
+    {
+     "region": "South Leonard County",
+     "lugares": [],
+     "coordenadas": null
+    },
+    {
+     "region": "Belville",
+     "lugares": [],
+     "coordenadas": null
+    },
+    {
+     "region": "Waning Sands",
+     "lugares": [
+      "Leith River"
+     ],
+     "coordenadas": null
+    },
+    {
+     "region": "North Leonard County",
+     "lugares": [
+      "Lake Leonida",
+      "Richard Barebone State Park",
+      "Little Hardin Island"
+     ],
+     "coordenadas": null
+    }
+   ]
+  },
+  {
+   "condado": "Lummox County",
+   "posicion": "norte",
+   "regiones": [
+    {
+     "region": "South West Lummox County",
+     "lugares": [
+      "Zephyr Islands",
+      "Mount Kalaga National Park"
+     ],
+     "coordenadas": null
+    },
+    {
+     "region": "Grayson",
+     "lugares": [
+      "San Malo Bay",
+      "Featherstone Islands"
+     ],
+     "coordenadas": null
+    },
+    {
+     "region": "Bonanza",
+     "lugares": [
+      "Okchioha Bay",
+      "Moreau",
+      "MacAlister Gold Mine",
+      "Saint Attaway Islands",
+      "Hyde Island",
+      "Moreau River"
+     ],
+     "coordenadas": null
+    },
+    {
+     "region": "East Lummox County",
+     "lugares": [
+      "Partridge Bay",
+      "Frampton Islands",
+      "Lake Tallaloko",
+      "Kalaga Reservoir",
+      "Dawson Dam"
+     ],
+     "coordenadas": null
+    },
+    {
+     "region": "Millport",
+     "lugares": [
+      "Millport Basin"
+     ],
+     "coordenadas": null
+    }
+   ]
+  }
+ ]
+}

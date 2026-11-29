@@ -1,0 +1,948 @@
+{
+ "_meta": {
+  "fuente": "powerpyx-personajes + datos de misiones",
+  "nota": "~133 personajes. Roles deducidos solo de descripciones de misiones citadas; no se han inventado parentescos. Actores de voz y fichas completas: pendientes (una página por personaje en PowerPyx).",
+  "spoilers": true,
+  "fecha": "2026-11-29"
+ },
+ "personajes": [
+  {
+   "orden_aparicion": 1,
+   "nombre": "Lucia Caminos",
+   "nombre_completo": "Lucia Maria Rivera Caminos",
+   "rol": "Protagonista jugable. Sale de prisión al inicio de la historia.",
+   "verificado": "texto literal de PowerPyx"
+  },
+  {
+   "orden_aparicion": 2,
+   "nombre": "Jason Duval",
+   "nombre_completo": null,
+   "rol": "Protagonista jugable. Pareja de Lucia; la relación entre ambos influye en el final.",
+   "verificado": "texto literal de PowerPyx"
+  },
+  {
+   "orden_aparicion": 3,
+   "nombre": "Tommy (Tomás)",
+   "nombre_completo": null,
+   "rol": "Aparece en los epílogos de varios finales junto a Lucia. Rol exacto: POR VERIFICAR.",
+   "verificado": "texto literal de PowerPyx"
+  },
+  {
+   "orden_aparicion": 4,
+   "nombre": "Stefanie Gates",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "texto literal de PowerPyx"
+  },
+  {
+   "orden_aparicion": 5,
+   "nombre": "Cal",
+   "nombre_completo": null,
+   "rol": "Amigo de Jason (Catch a Bigger Fish, Feng Shui, Recalibration).",
+   "verificado": "texto literal de PowerPyx"
+  },
+  {
+   "orden_aparicion": 6,
+   "nombre": "Donnie Carter",
+   "nombre_completo": null,
+   "rol": "Socio de Jason en trabajos de Brian; su caravana está en Key Lento.",
+   "verificado": "texto literal de PowerPyx"
+  },
+  {
+   "orden_aparicion": 7,
+   "nombre": "Brian Heder",
+   "nombre_completo": null,
+   "rol": "Casero y contacto criminal de Jason (cobro de alquileres, trabajos).",
+   "verificado": "texto literal de PowerPyx"
+  },
+  {
+   "orden_aparicion": 8,
+   "nombre": "Andrew (Chuck's Gun Shop)",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "texto literal de PowerPyx"
+  },
+  {
+   "orden_aparicion": 9,
+   "nombre": "Joey",
+   "nombre_completo": null,
+   "rol": "Mecánico de Coastal Auto Care.",
+   "verificado": "texto literal de PowerPyx"
+  },
+  {
+   "orden_aparicion": 10,
+   "nombre": "Shirley",
+   "nombre_completo": null,
+   "rol": "Vecina de Jason (misiones perdibles del cap. 1).",
+   "verificado": "texto literal de PowerPyx"
+  },
+  {
+   "orden_aparicion": 11,
+   "nombre": "Mandy",
+   "nombre_completo": null,
+   "rol": "Inquilina de Brian.",
+   "verificado": "texto literal de PowerPyx"
+  },
+  {
+   "orden_aparicion": 12,
+   "nombre": "Arnold",
+   "nombre_completo": null,
+   "rol": "Agente inmobiliario.",
+   "verificado": "texto literal de PowerPyx"
+  },
+  {
+   "orden_aparicion": 13,
+   "nombre": "Lori Heder",
+   "nombre_completo": null,
+   "rol": "Pareja de Brian Heder.",
+   "verificado": "texto literal de PowerPyx"
+  },
+  {
+   "orden_aparicion": 14,
+   "nombre": "Kenton Rees",
+   "nombre_completo": null,
+   "rol": "Tienda de buceo; Kenton Sets y pecios.",
+   "verificado": "texto literal de PowerPyx"
+  },
+  {
+   "orden_aparicion": 15,
+   "nombre": "Todd",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "texto literal de PowerPyx"
+  },
+  {
+   "orden_aparicion": 16,
+   "nombre": "Andy",
+   "nombre_completo": null,
+   "rol": "Línea Cellerica (solo Lucia); en el cap. 1 guarda ropa de Lucia en el Manatee's Rest.",
+   "verificado": "texto literal de PowerPyx"
+  },
+  {
+   "orden_aparicion": 17,
+   "nombre": "Kat",
+   "nombre_completo": null,
+   "rol": "Day Release.",
+   "verificado": "texto literal de PowerPyx"
+  },
+  {
+   "orden_aparicion": 18,
+   "nombre": "Mattia Tauro",
+   "nombre_completo": null,
+   "rol": "Ofrece el trabajo de Tourist Trap; vuelve en VC Baby.",
+   "verificado": "texto literal de PowerPyx"
+  },
+  {
+   "orden_aparicion": 19,
+   "nombre": "Burim",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "texto literal de PowerPyx"
+  },
+  {
+   "orden_aparicion": 20,
+   "nombre": "Galecki",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "texto literal de PowerPyx"
+  },
+  {
+   "orden_aparicion": 21,
+   "nombre": "Méndez",
+   "nombre_completo": null,
+   "rol": "Antagonista de la decisión final (Protective Custody). SPOILER.",
+   "verificado": "texto literal de PowerPyx"
+  },
+  {
+   "orden_aparicion": 22,
+   "nombre": "Linda",
+   "nombre_completo": null,
+   "rol": "Encargada del motel de Port Gellhorn.",
+   "verificado": "texto literal de PowerPyx"
+  },
+  {
+   "orden_aparicion": 23,
+   "nombre": "Zach",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "texto literal de PowerPyx"
+  },
+  {
+   "orden_aparicion": 24,
+   "nombre": "Vicki",
+   "nombre_completo": null,
+   "rol": "Propone robar a su jefe en Delights (Afternoon Delight).",
+   "verificado": "texto literal de PowerPyx"
+  },
+  {
+   "orden_aparicion": 25,
+   "nombre": "Frankie Delight",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "texto literal de PowerPyx"
+  },
+  {
+   "orden_aparicion": 26,
+   "nombre": "Dunk Porter",
+   "nombre_completo": null,
+   "rol": "Proveedor de analgésicos en Port Gellhorn; «Dunk's Robbery Tips».",
+   "verificado": "texto literal de PowerPyx"
+  },
+  {
+   "orden_aparicion": 27,
+   "nombre": "Moses Watkins",
+   "nombre_completo": null,
+   "rol": "Mecánico; robos de vehículos.",
+   "verificado": "texto literal de PowerPyx"
+  },
+  {
+   "orden_aparicion": 28,
+   "nombre": "Kyle McKittrick",
+   "nombre_completo": null,
+   "rol": "Granja McKittrick; línea Strangers & Freaks.",
+   "verificado": "texto literal de PowerPyx"
+  },
+  {
+   "orden_aparicion": 29,
+   "nombre": "Wyman",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "texto literal de PowerPyx"
+  },
+  {
+   "orden_aparicion": 30,
+   "nombre": "Dr. Bill",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "texto literal de PowerPyx"
+  },
+  {
+   "orden_aparicion": 31,
+   "nombre": "Dre'Quan",
+   "nombre_completo": null,
+   "rol": "Contacto en Vice City; les busca alojamiento; trabaja con Jason (Dealer's Choice, Ride or Die, Watch It…).",
+   "verificado": "texto literal de PowerPyx"
+  },
+  {
+   "orden_aparicion": 32,
+   "nombre": "Billy",
+   "nombre_completo": null,
+   "rol": "Mud Club y golpes en moto.",
+   "verificado": "texto literal de PowerPyx"
+  },
+  {
+   "orden_aparicion": 33,
+   "nombre": "Ricardo (Ricky)",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 34,
+   "nombre": "Brittney",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 35,
+   "nombre": "Bret Vogel",
+   "nombre_completo": null,
+   "rol": "Cazador; Bret's Target Decks (solo Jason).",
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 36,
+   "nombre": "Ian",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 37,
+   "nombre": "Mario",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 38,
+   "nombre": "Lucky",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 39,
+   "nombre": "Martin",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 40,
+   "nombre": "Boobie (Mr. Ike)",
+   "nombre_completo": null,
+   "rol": "Contacto de Jason en Vice City.",
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 41,
+   "nombre": "Jaylah",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 42,
+   "nombre": "Marv",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 43,
+   "nombre": "Roscoe",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 44,
+   "nombre": "Dook",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 45,
+   "nombre": "Tyrone Russo",
+   "nombre_completo": null,
+   "rol": "Laboratorios Kitty Litter.",
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 46,
+   "nombre": "Manuel",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 47,
+   "nombre": "Benedict Halifax",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 48,
+   "nombre": "Evelyn",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 49,
+   "nombre": "Mia",
+   "nombre_completo": null,
+   "rol": "Madre de Lucia según GTABase (Mami Knows Best); agencia inmobiliaria.",
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 50,
+   "nombre": "Pedro",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 51,
+   "nombre": "Viper (M7 Gang)",
+   "nombre_completo": null,
+   "rol": "Banda M7 (South Leonida Real Estate).",
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 52,
+   "nombre": "Lorena Caminos",
+   "nombre_completo": null,
+   "rol": "Lucia le envía dinero (Send Money to Lorena); en un final Abe le entrega el dinero. Parentesco: POR VERIFICAR.",
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 53,
+   "nombre": "Yago",
+   "nombre_completo": null,
+   "rol": "Carreras callejeras.",
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 54,
+   "nombre": "Santiago",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 55,
+   "nombre": "Charles",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 56,
+   "nombre": "Big Mike",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 57,
+   "nombre": "Yasmani Cabrera",
+   "nombre_completo": null,
+   "rol": "Perista; trabajos de joyerías, cajeros, préstamos y bancos.",
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 58,
+   "nombre": "Raul",
+   "nombre_completo": null,
+   "rol": "Organizador de los golpes (Cartel Heist, VCIA Takedown).",
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 59,
+   "nombre": "Nico (Vape & Smoke Shop)",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 60,
+   "nombre": "Vanessa",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 61,
+   "nombre": "Randy Kozlov",
+   "nombre_completo": null,
+   "rol": "Encargos de coches (Randy's Wish List).",
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 62,
+   "nombre": "Bae-Luxe, Roxy (Dimez)",
+   "nombre_completo": null,
+   "rol": "Real Dimez, dúo musical (Top Billing, Headliners).",
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 63,
+   "nombre": "Pooch",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 64,
+   "nombre": "Levi",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 65,
+   "nombre": "DWNPLY",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 66,
+   "nombre": "Bush",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 67,
+   "nombre": "Jackie",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 68,
+   "nombre": "Kamal",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 69,
+   "nombre": "Karim",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 70,
+   "nombre": "Andrea",
+   "nombre_completo": null,
+   "rol": "The Missing Link, Delivery Method.",
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 71,
+   "nombre": "Bailey",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 72,
+   "nombre": "Jenna",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 73,
+   "nombre": "Felipe",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 74,
+   "nombre": "Valentina",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 75,
+   "nombre": "Nicole Park",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 76,
+   "nombre": "Pete Wozniak (Pilot Pete)",
+   "nombre_completo": null,
+   "rol": "Línea de misiones aéreas (solo Jason).",
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 77,
+   "nombre": "Gil Reynolds",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 78,
+   "nombre": "Monty (Monterossa)",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 79,
+   "nombre": "Raymond",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 80,
+   "nombre": "Ernesto",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 81,
+   "nombre": "Terro",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 82,
+   "nombre": "Bones",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 83,
+   "nombre": "Santino (Santi)",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 84,
+   "nombre": "Eddie Acosta",
+   "nombre_completo": null,
+   "rol": "Fiesta opcional del cap. 4.",
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 85,
+   "nombre": "Abraham Gonzalez (Abe Gonzalez)",
+   "nombre_completo": null,
+   "rol": "Abogado (Lawyer Up, Honest Abe, Protective Custody).",
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 86,
+   "nombre": "Rob",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 87,
+   "nombre": "Sandy",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 88,
+   "nombre": "Kordell Grant",
+   "nombre_completo": null,
+   "rol": "Equipo del golpe VCIA.",
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 89,
+   "nombre": "Raina Koleva",
+   "nombre_completo": null,
+   "rol": "Dirty Work.",
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 90,
+   "nombre": "Francisco Delgado",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 91,
+   "nombre": "Nate Bozer",
+   "nombre_completo": null,
+   "rol": "Contacto de Lucia en VCIA Takedown.",
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 92,
+   "nombre": "J-Wang (Jalen)",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 93,
+   "nombre": "Andrés de Léon",
+   "nombre_completo": null,
+   "rol": "Adventures in Babysitting.",
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 94,
+   "nombre": "Elonzo",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 95,
+   "nombre": "Petra",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 96,
+   "nombre": "César",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 97,
+   "nombre": "Gustavo (Herrera)",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 98,
+   "nombre": "Omar Dawoud",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 99,
+   "nombre": "Royce Jones",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 100,
+   "nombre": "Briana",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 101,
+   "nombre": "Judd Beavan",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 102,
+   "nombre": "Celine",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 103,
+   "nombre": "Paulo",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 104,
+   "nombre": "Rafa",
+   "nombre_completo": null,
+   "rol": "Secuestrado (Child's Play).",
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 105,
+   "nombre": "Emelda",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 106,
+   "nombre": "Donatello",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 107,
+   "nombre": "Hector",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 108,
+   "nombre": "Marti",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 109,
+   "nombre": "Rocco",
+   "nombre_completo": null,
+   "rol": "Perro que acompaña a Jason en uno de los finales.",
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 110,
+   "nombre": "DJ Tip Dollaz'",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 111,
+   "nombre": "Shayna",
+   "nombre_completo": null,
+   "rol": "Recogida desde prisión (solo Lucia).",
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 112,
+   "nombre": "Raph",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 113,
+   "nombre": "Camila Fuentes",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 114,
+   "nombre": "Arlo",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 115,
+   "nombre": "Dice",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 116,
+   "nombre": "Maleek",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 117,
+   "nombre": "Stevie J",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 118,
+   "nombre": "Sexyy Red",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 119,
+   "nombre": "LeVaughn",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 120,
+   "nombre": "Janice",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 121,
+   "nombre": "Giorgio Gallo",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 122,
+   "nombre": "Dardan",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 123,
+   "nombre": "Alexi",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 124,
+   "nombre": "Liz",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 125,
+   "nombre": "Vinny",
+   "nombre_completo": null,
+   "rol": "Doggie Bag.",
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 126,
+   "nombre": "Kevin Crumbles",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 127,
+   "nombre": "Niko Bellic",
+   "nombre_completo": null,
+   "rol": "Protagonista de GTA IV; aparición confirmada por la lista de PowerPyx (resumen no verificado). VERIFICAR.",
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 128,
+   "nombre": "Bledar",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 129,
+   "nombre": "Fitzroy",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 130,
+   "nombre": "Jackson",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 131,
+   "nombre": "Dumpster Man / Dumpster Lawyer",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 132,
+   "nombre": "Cecilia",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 133,
+   "nombre": "Kirk",
+   "nombre_completo": null,
+   "rol": "Skunk Ape / Mr. Mangrove.",
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  },
+  {
+   "orden_aparicion": 134,
+   "nombre": "Felix",
+   "nombre_completo": null,
+   "rol": null,
+   "verificado": "resumen automático de PowerPyx (orden y nombre sin verificar)"
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "_meta": {
+  "fuente": "powerpyx-finales",
+  "decision_clave": "En «Protective Custody» (cap. 5), tras derrotar a Méndez en su camión blindado: DISPARAR (ruta Puente, al sur de Key Lento) o esperar a «TAKE DEAL» (ruta Ático).",
+  "factores": [
+   "Perfil criminal (Psicópata/Curtido/Profesional…)",
+   "Estado de la relación Jason–Lucia",
+   "Ahorros familiares ≥ 2.000.000 $",
+   "Disparar a Méndez o aceptar su trato"
+  ],
+  "aviso": "PowerPyx habla de «13+» finales pero describe 12; umbrales no contrastados con otra fuente. SPOILERS.",
+  "postpartida": "Tras los créditos el juego te devuelve a antes de las dos últimas misiones para rejugar otros finales. Se desbloquean la lista 100% y los trucos.",
+  "fecha": "2026-11-29"
+ },
+ "finales": [
+  {
+   "ruta": "puente",
+   "n": 1,
+   "nombre_original": "Bridge – Psycho & Swim for It",
+   "requisitos": "Psicópata/Irredimible, juntos, <2M $",
+   "eleccion_final": "SWIM FOR IT",
+   "resultado": "Mueren ambos"
+  },
+  {
+   "ruta": "puente",
+   "n": 2,
+   "nombre_original": "Bridge – Rich Psycho & Swim for It",
+   "requisitos": "Psicópata, juntos, 2M $",
+   "eleccion_final": "SWIM FOR IT",
+   "resultado": "Mueren ambos; en créditos Abe entrega el dinero a Lorena"
+  },
+  {
+   "ruta": "puente",
+   "n": 3,
+   "nombre_original": "Bridge – Poor Hardened Criminal",
+   "requisitos": "Curtido, relación al máximo (4/4), <2M $",
+   "eleccion_final": "SWIM FOR IT",
+   "resultado": "Jason engaña a Lucia para que salte y se entrega; Lucia acepta el trato de Abe y queda libre"
+  },
+  {
+   "ruta": "puente",
+   "n": 4,
+   "nombre_original": "Bridge – Rich Professional («mejor final»)",
+   "requisitos": "Profesional, relación al máximo, 2M $",
+   "eleccion_final": "SWIM FOR IT",
+   "resultado": "Como el 3, pero Jason sale después y se reúne con Lucia y Tommy"
+  },
+  {
+   "ruta": "puente",
+   "n": 5,
+   "nombre_original": "Bridge – No Surrender",
+   "requisitos": "Cualquier perfil, juntos, <2M $",
+   "eleccion_final": "NO SURRENDER",
+   "resultado": "Mueren ambos en tiroteo con la policía"
+  },
+  {
+   "ruta": "puente",
+   "n": 6,
+   "nombre_original": "Bridge – No Surrender, 2M $ y Profesional",
+   "requisitos": "Profesional, juntos, 2M $",
+   "eleccion_final": "NO SURRENDER",
+   "resultado": "Mueren ambos; solo cambian los créditos"
+  },
+  {
+   "ruta": "atico",
+   "n": 7,
+   "nombre_original": "Penthouse – Broken Up Psychos (Lucia se queda quieta)",
+   "requisitos": "Ambos psicópatas, separados, 2M $",
+   "eleccion_final": "STAY DOWN",
+   "resultado": "Muere Jason; Lucia vive, queda libre y deja a Tommy"
+  },
+  {
+   "ruta": "atico",
+   "n": 8,
+   "nombre_original": "Penthouse – Broken Up Psychos (Lucia defiende a Jason)",
+   "requisitos": "Ambos psicópatas, separados, 2M $",
+   "eleccion_final": "DEFEND JASON",
+   "resultado": "Mueren ambos"
+  },
+  {
+   "ruta": "atico",
+   "n": 9,
+   "nombre_original": "Penthouse – Poor Non-Psychos",
+   "requisitos": "Curtido, separados, <2M $",
+   "eleccion_final": "STAY DOWN",
+   "resultado": "Muere Jason; Lucia vive con culpa"
+  },
+  {
+   "ruta": "atico",
+   "n": 10,
+   "nombre_original": "Penthouse – Jason huye con Rocco",
+   "requisitos": "Ambos profesionales, separados, 500K–1M $",
+   "eleccion_final": "(se separan en el ascensor)",
+   "resultado": "Ambos viven: Lucia libre trabajando de camarera; Jason huido con el perro Rocco"
+  },
+  {
+   "ruta": "especial",
+   "n": 11,
+   "nombre_original": "Broken Up Professionals",
+   "requisitos": "Ambos profesionales, separados, 2M $, Méndez muerto",
+   "eleccion_final": "(se separan en el ascensor en The End of the Road)",
+   "resultado": "Ambos viven y libres"
+  },
+  {
+   "ruta": "especial",
+   "n": 12,
+   "nombre_original": "Final del pantano (sin título en la fuente)",
+   "requisitos": "Perdonar a Méndez y aceptar su trato; requisitos sin confirmar",
+   "eleccion_final": "—",
+   "resultado": "Méndez los lleva al pantano y los ejecuta"
+  }
+ ]
+}

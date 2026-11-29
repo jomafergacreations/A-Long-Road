@@ -1,0 +1,22 @@
+{
+ "titulo_oficial": "Leonida Map & Cover Art Poster",
+ "titulo_en_mapa": "The Great State of Leonida (según Leonidaverse)",
+ "pagina_oficial": "https://www.rockstargames.com/VI/media (pestaña Artwork → «View Options»)",
+ "descripcion_oficial": "«Get print-ready formats of the official game map and cover art poster.»",
+ "publicado": "2026-11-19 (día de lanzamiento)",
+ "formatos": "Versión para pantalla y versión imprimible (KeenGamer). Imprimible: 5.775 × 7.900 px, 300 ppp, ~45 MB (Leonidaverse; formato de archivo sin confirmar)",
+ "contenido": "5 condados, Vice City, VCIA, Port Gellhorn, Ambrosia, Grassrivers, Vice Beach, Mount Kalaga NP, los Cayos hasta Key Lento, red de carreteras numerada, cuadrícula de referencia A–M × 1–9 (Leonidaverse). Idioma de etiquetas: inglés (nombres propios).",
+ "coordenadas": "El mapa no trae coordenadas del juego; solo la cuadrícula A–M/1–9.",
+ "poster_fisico": "Póster de doble cara 0,99 $ en Rockstar Store o gratis con cualquier compra (sin fecha exacta).",
+ "zip_relacionado": "https://media-rockstargames-com.akamaized.net/VI/downloads/artwork_wallpapers/GTAVI_Artwork_Wallpapers.zip (28 ilustraciones y fondos; no consta que incluya el mapa)",
+ "terminos": {
+  "licencia_explicita_del_mapa": null,
+  "politica_rockstar": "https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz/policy-on-posting-copyrighted-material (act. 10/01/2025): Take-Two no se opone en general al uso no comercial por fans; prohíbe spoilers aislados, piratería, trampas, mods no autorizados. No menciona mapas ni apps. Usos comerciales o publicaciones requieren licencia (copyright@take2games.com).",
+  "conclusion": "Uso personal y privado de la app con el mapa oficial: encaja en el uso no comercial tolerado. No redistribuir el archivo del mapa ni publicar la app con fines comerciales sin licencia. © Rockstar Games/Take-Two."
+ },
+ "datos_abiertos_alternativos": {
+  "gtadb.org": "https://github.com/rolux/gtadb.org — datos CC BY 4.0 (código MIT); mapa de monumentos de GTA VI y sus equivalentes reales; teselas propias. Atribución: «GTA VI Landmarks Data (CC BY 4.0) — https://map.gtadb.org». Sistema de coordenadas y si es posterior al lanzamiento: SIN CONFIRMAR.",
+  "Leonida Atlas": "https://github.com/navanem/gta6-leonida-atlas — AGPL-3.0, reutiliza gtadb.org. Fan project."
+ },
+ "propuesta_para_app": "Usar la imagen oficial como capa base en Leaflet con CRS.Simple (coordenadas en píxeles de la imagen). Guardar cada punto como {x,y} en píxeles del mapa oficial + referencia de cuadrícula (p. ej. «F6»). Marcar puntos a mano a partir de las capturas de las guías, o calibrar una transformación afín si se importan datos con coordenadas del juego."
+}

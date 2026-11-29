@@ -1,0 +1,80 @@
+{
+ "_meta": {
+  "fuente": "gamertagmythras (agregador de Game Rant, Sportskeeda, Dexerto, Kotaku, ComingSoon, FandomWire, Bloomberg)",
+  "fiabilidad": "MEDIA: fuente secundaria, varias discrepancias entre medios",
+  "recuento": "Desconocido. Rockstar no publica lista. Los mapas web dan cifras incompatibles (37, 108/130, 129, 281, 433, 511 puntos), así que NO hay recuento fiable todavía. Los eventos aleatorios no figuran en la lista 100% de PowerPyx.",
+  "fecha": "2026-11-29"
+ },
+ "eventos": [
+  {
+   "id": "ev1",
+   "nombre": "Gene, el hombre desnudo",
+   "ubicacion_texto": "Cerca de Ocean Beach (Vice City)",
+   "requisitos": "Cap. 3 o 4, por la tarde-noche (Game Rant)",
+   "pasos": "Llevarlo a casa, despistar a las mujeres que lo persiguen (Game Rant: disparar a sus neumáticos); en casa, encubrirlo ante su mujer o decir la verdad.",
+   "recompensa": "Reloj Novak Lauret Haute Grandeur solo si lo encubres",
+   "coordenadas": null,
+   "estado": "reportado por medios"
+  },
+  {
+   "id": "ev2",
+   "nombre": "Chase, el hombre disfrazado de zorro",
+   "ubicacion_texto": "Enfrentamiento policial nocturno; Game Rant: Mirimar Drive, Crosstown, 21:00–04:00",
+   "requisitos": "Ninguna indicada",
+   "pasos": "Subirlo al coche, sacarlo de la zona policial y llevar al grupo a su refugio. Si la policía lo mata, se pierde.",
+   "recompensa": "Elegir dinero (12.500 $ Game Rant / 15.000 $ Dexerto) o subfusil personalizado (Furry DW-9)",
+   "coordenadas": null,
+   "estado": "reportado por medios"
+  },
+  {
+   "id": "ev3",
+   "nombre": "La esposa desaparecida de Alan",
+   "ubicacion_texto": "Key Lento (bares La Medusa y Cheeky Mutineer; Janet en el norte de Key Lento)",
+   "requisitos": "Tras avanzar en la historia (Sportskeeda)",
+   "pasos": "Llevar a Alan a los bares, seguir la pista de la camioneta roja y encontrar a Janet. Sportskeeda: apuntar sin disparar al hombre de gafas de sol. La violencia anula la recompensa.",
+   "recompensa": "300 $ (fuentes discrepan en cómo llega)",
+   "coordenadas": null,
+   "estado": "reportado por medios"
+  },
+  {
+   "id": "ev4",
+   "nombre": "Accidente del camión de Sahara",
+   "ubicacion_texto": "Carretera (sin ubicación fija)",
+   "requisitos": "—",
+   "pasos": "Sacar al conductor atrapado del coche en llamas; luego te pide que testifiques en su demanda contra Sahara: testificar o chantajear.",
+   "recompensa": "«Unos miles de dólares» vía BuckMe si testificas",
+   "coordenadas": null,
+   "estado": "reportado por medios"
+  },
+  {
+   "id": "ev5",
+   "nombre": "El pasajero («Collateral»)",
+   "ubicacion_texto": "Vice City; destino un parque en Vice Beach (ComingSoon) / Harborside Park (FandomWire); detonante fiable: el aparcamiento detrás de la tienda de Yasmani (Game Rant)",
+   "requisitos": "Solo visto con Jason (FandomWire)",
+   "pasos": "Un desconocido de traje sube y te indica el destino; saltarse un semáforo; al llegar dispara: atacar al pistolero abre un almacén de banda. Coger el botín da 2 estrellas.",
+   "recompensa": "Botín del alijo (efectivo y bolsa de contrabando)",
+   "coordenadas": null,
+   "estado": "reportado por medios"
+  },
+  {
+   "id": "ev6",
+   "nombre": "El oso polar fugado",
+   "ubicacion_texto": "Autopistas de Vice City",
+   "requisitos": "—",
+   "pasos": "Unos manifestantes bloquean un camión que lleva un oso polar al zoo: «Open the Doors» (el oso ataca y huye) o «Run Them Over» (el oso sigue dentro).",
+   "recompensa": "Sin consenso (Kotaku: un cazador compra el oso muerto)",
+   "coordenadas": null,
+   "estado": "reportado por medios"
+  },
+  {
+   "id": "ev7",
+   "nombre": "Repartidor de Sahara averiado",
+   "ubicacion_texto": "Sin ubicación fija",
+   "requisitos": "Cap. 3",
+   "pasos": "Entregar tres paquetes.",
+   "recompensa": "438 $ en BuckMe, impulso de Focus y mejor Perfil criminal",
+   "coordenadas": null,
+   "estado": "reportado por medios"
+  }
+ ]
+}

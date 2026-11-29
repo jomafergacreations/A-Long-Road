@@ -1,0 +1,878 @@
+{
+ "_meta": {
+  "fuente": "GTABase, mapa interactivo de GTA 6 (https://www.gtabase.com/gta-6/map/), extraído el 29/11/2026 para uso privado. © GTABase. No redistribuir.",
+  "calibracion": "Coordenadas del juego → píxeles del mapa oficial de Rockstar (2805×3840) mediante transformación afín ajustada por registro de máscaras de tierra (ECC 0,85).",
+  "transformacion": [
+   [
+    0.18343746662139893,
+    0.000803682254627347,
+    2065.3007502555847
+   ],
+   [
+    -0.00030435671214945614,
+    -0.18130864202976227,
+    2065.8977305293083
+   ]
+  ],
+  "total": 6509
+ },
+ "grupos": [
+  {
+   "id": "properties",
+   "nombre": "Personal",
+   "color": "#00897b"
+  },
+  {
+   "id": "robberies",
+   "nombre": "Robos",
+   "color": "#2e7d32"
+  },
+  {
+   "id": "activities",
+   "nombre": "Actividades",
+   "color": "#7b1fa2"
+  },
+  {
+   "id": "collectibles",
+   "nombre": "Coleccionables",
+   "color": "#ffd600"
+  },
+  {
+   "id": "collectible-cards",
+   "nombre": "Cartas coleccionables",
+   "color": "#ff5fa2"
+  },
+  {
+   "id": "vehicles",
+   "nombre": "Vehículos",
+   "color": "#1565c0"
+  },
+  {
+   "id": "weapons",
+   "nombre": "Armas y objetos",
+   "color": "#546e7a"
+  },
+  {
+   "id": "style",
+   "nombre": "Estilo",
+   "color": "#ad1457"
+  },
+  {
+   "id": "food-drink",
+   "nombre": "Comida y bebida",
+   "color": "#795548"
+  },
+  {
+   "id": "local-places",
+   "nombre": "Lugares",
+   "color": "#ef6c00"
+  }
+ ],
+ "categorias": [
+  {
+   "id": "bank",
+   "nombre": "Bancos",
+   "nombre_gb": "Banks",
+   "grupo": "robberies",
+   "spoiler": false
+  },
+  {
+   "id": "fence",
+   "nombre": "Peristas",
+   "nombre_gb": "Fences",
+   "grupo": "robberies",
+   "spoiler": false
+  },
+  {
+   "id": "gang-operation",
+   "nombre": "Operaciones ilegales",
+   "nombre_gb": "Illegal Operations",
+   "grupo": "robberies",
+   "spoiler": false
+  },
+  {
+   "id": "kitty-litter-lab",
+   "nombre": "Laboratorios Kitty Litter",
+   "nombre_gb": "Kitty Litter Labs",
+   "grupo": "robberies",
+   "spoiler": false
+  },
+  {
+   "id": "payday-loan",
+   "nombre": "Préstamos rápidos",
+   "nombre_gb": "Payday Loans",
+   "grupo": "robberies",
+   "spoiler": false
+  },
+  {
+   "id": "safe",
+   "nombre": "Cajas fuertes",
+   "nombre_gb": "Safes",
+   "grupo": "robberies",
+   "spoiler": false
+  },
+  {
+   "id": "smash-n-grab",
+   "nombre": "Robos relámpago",
+   "nombre_gb": "Smash 'n' Grabs",
+   "grupo": "robberies",
+   "spoiler": false
+  },
+  {
+   "id": "towable-atm",
+   "nombre": "Cajeros remolcables",
+   "nombre_gb": "Towable ATMs",
+   "grupo": "robberies",
+   "spoiler": false
+  },
+  {
+   "id": "mural",
+   "nombre": "Murales 1010",
+   "nombre_gb": "1010 Murals",
+   "grupo": "collectibles",
+   "spoiler": false
+  },
+  {
+   "id": "ahol-street-art",
+   "nombre": "Arte urbano Ahol",
+   "nombre_gb": "Ahol Street Art",
+   "grupo": "collectibles",
+   "spoiler": false
+  },
+  {
+   "id": "base-jump",
+   "nombre": "Saltos BASE",
+   "nombre_gb": "BASE Jumps",
+   "grupo": "activities",
+   "spoiler": false
+  },
+  {
+   "id": "book-swap",
+   "nombre": "Intercambio de libros",
+   "nombre_gb": "Book Swaps",
+   "grupo": "collectibles",
+   "spoiler": false
+  },
+  {
+   "id": "cocaine-flamingo",
+   "nombre": "Flamencos de cocaína",
+   "nombre_gb": "Cocaine Flamingos",
+   "grupo": "collectibles",
+   "spoiler": false
+  },
+  {
+   "id": "comics",
+   "nombre": "Cómics",
+   "nombre_gb": "Comics",
+   "grupo": "collectibles",
+   "spoiler": false
+  },
+  {
+   "id": "hidden-package",
+   "nombre": "Paquetes ocultos",
+   "nombre_gb": "Hidden Package",
+   "grupo": "collectibles",
+   "spoiler": false
+  },
+  {
+   "id": "easter-egg",
+   "nombre": "Easter eggs y secretos",
+   "nombre_gb": "Easter Eggs",
+   "grupo": "local-places",
+   "spoiler": true
+  },
+  {
+   "id": "knife-flight",
+   "nombre": "Vuelos en filo",
+   "nombre_gb": "Knife Flights",
+   "grupo": "activities",
+   "spoiler": false
+  },
+  {
+   "id": "luxury-watch",
+   "nombre": "Relojes de lujo",
+   "nombre_gb": "Luxury Watches",
+   "grupo": "collectibles",
+   "spoiler": false
+  },
+  {
+   "id": "magazine",
+   "nombre": "Revistas y libros",
+   "nombre_gb": "Magazines & Books",
+   "grupo": "collectibles",
+   "spoiler": false
+  },
+  {
+   "id": "style-magazine",
+   "nombre": "Revistas de estilo",
+   "nombre_gb": "Style Magazines",
+   "grupo": "collectibles",
+   "spoiler": false
+  },
+  {
+   "id": "meditation",
+   "nombre": "Meditaciones",
+   "nombre_gb": "Meditations",
+   "grupo": "activities",
+   "spoiler": false
+  },
+  {
+   "id": "message-bottle",
+   "nombre": "Mensajes en botella",
+   "nombre_gb": "Messages in a Bottle",
+   "grupo": "collectibles",
+   "spoiler": false
+  },
+  {
+   "id": "meteorite",
+   "nombre": "Meteoritos",
+   "nombre_gb": "Meteorites",
+   "grupo": "collectibles",
+   "spoiler": false
+  },
+  {
+   "id": "stunt-jump",
+   "nombre": "Saltos acrobáticos",
+   "nombre_gb": "Stunt Jumps",
+   "grupo": "activities",
+   "spoiler": false
+  },
+  {
+   "id": "treasure",
+   "nombre": "Tesoros",
+   "nombre_gb": "Treasures",
+   "grupo": "collectibles",
+   "spoiler": false
+  },
+  {
+   "id": "shipwreck",
+   "nombre": "Pecios",
+   "nombre_gb": "Shipwrecks",
+   "grupo": "collectibles",
+   "spoiler": false
+  },
+  {
+   "id": "underwater",
+   "nombre": "Hallazgos submarinos",
+   "nombre_gb": "Underwater Discoveries",
+   "grupo": "collectibles",
+   "spoiler": false
+  },
+  {
+   "id": "under-the-bridge",
+   "nombre": "Bajo el puente",
+   "nombre_gb": "Under the Bridge",
+   "grupo": "activities",
+   "spoiler": false
+  },
+  {
+   "id": "playlist",
+   "nombre": "Listas de reproducción únicas",
+   "nombre_gb": "Unique Playlists",
+   "grupo": "collectibles",
+   "spoiler": false
+  },
+  {
+   "id": "waink-curiosity",
+   "nombre": "WAiNK: curiosidades",
+   "nombre_gb": "Waink: Curiosities",
+   "grupo": "collectibles",
+   "spoiler": false
+  },
+  {
+   "id": "waink-landmark",
+   "nombre": "WAiNK: monumentos",
+   "nombre_gb": "Waink: Landmarks",
+   "grupo": "collectibles",
+   "spoiler": false
+  },
+  {
+   "id": "waink-sculpture",
+   "nombre": "WAiNK: esculturas",
+   "nombre_gb": "Waink: Sculptures",
+   "grupo": "collectibles",
+   "spoiler": false
+  },
+  {
+   "id": "waink-peewee",
+   "nombre": "WAiNK: vallas Peewees",
+   "nombre_gb": "Waink: Peewees Billboards",
+   "grupo": "collectibles",
+   "spoiler": false
+  },
+  {
+   "id": "waink-noflusher",
+   "nombre": "WAiNK: marcas No Flusher",
+   "nombre_gb": "Waink: No Flusher Tags",
+   "grupo": "collectibles",
+   "spoiler": false
+  },
+  {
+   "id": "yellow-loot-box",
+   "nombre": "Cajas de botín amarillas",
+   "nombre_gb": "Yellow Loot Boxes",
+   "grupo": "collectibles",
+   "spoiler": false
+  },
+  {
+   "id": "scoop-container",
+   "nombre": "Contenedores SCOOP",
+   "nombre_gb": "SCOOP Containers",
+   "grupo": "collectibles",
+   "spoiler": false
+  },
+  {
+   "id": "card-americas-next-top-hooker",
+   "nombre": "America's Next Top Hooker",
+   "nombre_gb": "America's Next Top Hooker",
+   "grupo": "collectible-cards",
+   "spoiler": false
+  },
+  {
+   "id": "card-backyard-wrestling",
+   "nombre": "Backyard Wrestling",
+   "nombre_gb": "Backyard Wrestling",
+   "grupo": "collectible-cards",
+   "spoiler": false
+  },
+  {
+   "id": "card-delights",
+   "nombre": "Delights Dancers",
+   "nombre_gb": "Delights Dancers",
+   "grupo": "collectible-cards",
+   "spoiler": false
+  },
+  {
+   "id": "card-ed-comics",
+   "nombre": "Ed Comics Universe",
+   "nombre_gb": "Ed Comics Universe",
+   "grupo": "collectible-cards",
+   "spoiler": false
+  },
+  {
+   "id": "card-jack-of-hearts",
+   "nombre": "Jack of Hearts Dancers",
+   "nombre_gb": "Jack of Hearts Dancers",
+   "grupo": "collectible-cards",
+   "spoiler": false
+  },
+  {
+   "id": "card-liberty-city-penetrators",
+   "nombre": "Liberty City Penetrators",
+   "nombre_gb": "Liberty City Penetrators",
+   "grupo": "collectible-cards",
+   "spoiler": false
+  },
+  {
+   "id": "card-liberty-city-swingers",
+   "nombre": "Liberty City Swingers",
+   "nombre_gb": "Liberty City Swingers",
+   "grupo": "collectible-cards",
+   "spoiler": false
+  },
+  {
+   "id": "card-liberty-city-wrath",
+   "nombre": "Liberty City Wrath",
+   "nombre_gb": "Liberty City Wrath",
+   "grupo": "collectible-cards",
+   "spoiler": false
+  },
+  {
+   "id": "card-los-santos-corkers",
+   "nombre": "Los Santos Corkers",
+   "nombre_gb": "Los Santos Corkers",
+   "grupo": "collectible-cards",
+   "spoiler": false
+  },
+  {
+   "id": "card-los-santos-panic",
+   "nombre": "Los Santos Panic",
+   "nombre_gb": "Los Santos Panic",
+   "grupo": "collectible-cards",
+   "spoiler": false
+  },
+  {
+   "id": "card-los-santos-pounders",
+   "nombre": "Los Santos Pounders",
+   "nombre_gb": "Los Santos Pounders",
+   "grupo": "collectible-cards",
+   "spoiler": false
+  },
+  {
+   "id": "card-nine1nine",
+   "nombre": "Nine1Nine Dancers",
+   "nombre_gb": "Nine1Nine Dancers",
+   "grupo": "collectible-cards",
+   "spoiler": false
+  },
+  {
+   "id": "card-right-wing",
+   "nombre": "Right Wing: America's Hero",
+   "nombre_gb": "Right Wing: America's Hero",
+   "grupo": "collectible-cards",
+   "spoiler": false
+  },
+  {
+   "id": "card-legends-of-ratface",
+   "nombre": "The Legends of Ratface",
+   "nombre_gb": "The Legends of Ratface",
+   "grupo": "collectible-cards",
+   "spoiler": false
+  },
+  {
+   "id": "card-vice-city-club-de-futbol",
+   "nombre": "Vice City Club De Fútbol",
+   "nombre_gb": "Vice City Club De Fútbol",
+   "grupo": "collectible-cards",
+   "spoiler": false
+  },
+  {
+   "id": "card-vice-city-flamingos",
+   "nombre": "Vice City Flamingos",
+   "nombre_gb": "Vice City Flamingos",
+   "grupo": "collectible-cards",
+   "spoiler": false
+  },
+  {
+   "id": "card-vice-city-manatees",
+   "nombre": "Vice City Manatees",
+   "nombre_gb": "Vice City Manatees",
+   "grupo": "collectible-cards",
+   "spoiler": false
+  },
+  {
+   "id": "card-vice-city-narcos",
+   "nombre": "Vice City Narcos",
+   "nombre_gb": "Vice City Narcos",
+   "grupo": "collectible-cards",
+   "spoiler": false
+  },
+  {
+   "id": "arcade",
+   "nombre": "Máquinas recreativas",
+   "nombre_gb": "Arcade Machines",
+   "grupo": "activities",
+   "spoiler": false
+  },
+  {
+   "id": "basketball",
+   "nombre": "Canastas",
+   "nombre_gb": "Basketball",
+   "grupo": "activities",
+   "spoiler": false
+  },
+  {
+   "id": "car-meet",
+   "nombre": "Quedadas de coches",
+   "nombre_gb": "Car Meet",
+   "grupo": "activities",
+   "spoiler": false
+  },
+  {
+   "id": "drone-race",
+   "nombre": "Carreras de drones",
+   "nombre_gb": "Drone Races",
+   "grupo": "activities",
+   "spoiler": false
+  },
+  {
+   "id": "fishing",
+   "nombre": "Zonas de pesca",
+   "nombre_gb": "Fishing Spots",
+   "grupo": "activities",
+   "spoiler": false
+  },
+  {
+   "id": "gang-compound",
+   "nombre": "Complejos de bandas",
+   "nombre_gb": "Gang Compound",
+   "grupo": "activities",
+   "spoiler": false
+  },
+  {
+   "id": "golf",
+   "nombre": "Golf",
+   "nombre_gb": "Golf",
+   "grupo": "activities",
+   "spoiler": false
+  },
+  {
+   "id": "gym",
+   "nombre": "Gimnasios",
+   "nombre_gb": "Gym",
+   "grupo": "activities",
+   "spoiler": false
+  },
+  {
+   "id": "hunting",
+   "nombre": "Zonas de caza",
+   "nombre_gb": "Hunting Spots",
+   "grupo": "activities",
+   "spoiler": false
+  },
+  {
+   "id": "mini-golf",
+   "nombre": "Minigolf",
+   "nombre_gb": "Mini Golf",
+   "grupo": "activities",
+   "spoiler": false
+  },
+  {
+   "id": "parachuting",
+   "nombre": "Paracaídas",
+   "nombre_gb": "Parachute Pickups",
+   "grupo": "weapons",
+   "spoiler": false
+  },
+  {
+   "id": "pool",
+   "nombre": "Billar",
+   "nombre_gb": "Pool",
+   "grupo": "activities",
+   "spoiler": false
+  },
+  {
+   "id": "race",
+   "nombre": "Carreras",
+   "nombre_gb": "Races",
+   "grupo": "activities",
+   "spoiler": false
+  },
+  {
+   "id": "race-challenge",
+   "nombre": "Desafíos de carreras",
+   "nombre_gb": "Race Challenges",
+   "grupo": "activities",
+   "spoiler": false
+  },
+  {
+   "id": "random-event",
+   "nombre": "Eventos aleatorios",
+   "nombre_gb": "Random Events",
+   "grupo": "activities",
+   "spoiler": true
+  },
+  {
+   "id": "shooting-range",
+   "nombre": "Galerías de tiro",
+   "nombre_gb": "Shooting Range",
+   "grupo": "activities",
+   "spoiler": false
+  },
+  {
+   "id": "garage",
+   "nombre": "Garajes",
+   "nombre_gb": "Garages",
+   "grupo": "properties",
+   "spoiler": false
+  },
+  {
+   "id": "helipad",
+   "nombre": "Helipuertos",
+   "nombre_gb": "Helipads",
+   "grupo": "vehicles",
+   "spoiler": false
+  },
+  {
+   "id": "safehouse",
+   "nombre": "Pisos francos",
+   "nombre_gb": "Safehouses",
+   "grupo": "properties",
+   "spoiler": false
+  },
+  {
+   "id": "bus-stop",
+   "nombre": "Paradas de autobús",
+   "nombre_gb": "Bus Stops",
+   "grupo": "vehicles",
+   "spoiler": false
+  },
+  {
+   "id": "car-wash",
+   "nombre": "Lavaderos",
+   "nombre_gb": "Car Washes",
+   "grupo": "vehicles",
+   "spoiler": false
+  },
+  {
+   "id": "ev-charger",
+   "nombre": "Cargadores eléctricos",
+   "nombre_gb": "Electric Chargers",
+   "grupo": "vehicles",
+   "spoiler": false
+  },
+  {
+   "id": "gas-station",
+   "nombre": "Gasolineras",
+   "nombre_gb": "Gas Stations",
+   "grupo": "vehicles",
+   "spoiler": false
+  },
+  {
+   "id": "vehicle-mod-shop",
+   "nombre": "Talleres de tuneo",
+   "nombre_gb": "Mod Shops",
+   "grupo": "vehicles",
+   "spoiler": false
+  },
+  {
+   "id": "pay-n-spray",
+   "nombre": "Pay 'n' Spray",
+   "nombre_gb": "Pay 'n' Sprays",
+   "grupo": "vehicles",
+   "spoiler": false
+  },
+  {
+   "id": "public-transport",
+   "nombre": "Estaciones de tren y metro",
+   "nombre_gb": "Train & Metro Stations",
+   "grupo": "vehicles",
+   "spoiler": false
+  },
+  {
+   "id": "airport",
+   "nombre": "Aeropuertos y aeródromos",
+   "nombre_gb": "Airports & Airfields",
+   "grupo": "vehicles",
+   "spoiler": false
+  },
+  {
+   "id": "ferry",
+   "nombre": "Ferris",
+   "nombre_gb": "Ferry Terminals",
+   "grupo": "vehicles",
+   "spoiler": false
+  },
+  {
+   "id": "standout-vehicle",
+   "nombre": "Vehículos Standout",
+   "nombre_gb": "Standout Vehicles",
+   "grupo": "vehicles",
+   "spoiler": false
+  },
+  {
+   "id": "vehicle-rental",
+   "nombre": "Alquiler de vehículos",
+   "nombre_gb": "Vehicle Rentals",
+   "grupo": "vehicles",
+   "spoiler": false
+  },
+  {
+   "id": "vehicle-request",
+   "nombre": "Encargos de vehículos",
+   "nombre_gb": "Vehicle Requests",
+   "grupo": "vehicles",
+   "spoiler": false
+  },
+  {
+   "id": "vehicle-spawn",
+   "nombre": "Apariciones de vehículos",
+   "nombre_gb": "Vehicle Spawns",
+   "grupo": "vehicles",
+   "spoiler": false
+  },
+  {
+   "id": "wyman-car",
+   "nombre": "Clásicos de Wyman",
+   "nombre_gb": "Wyman's Classic Cars",
+   "grupo": "vehicles",
+   "spoiler": false
+  },
+  {
+   "id": "ammu-nation",
+   "nombre": "Ammu-Nation",
+   "nombre_gb": "Ammu-Nations",
+   "grupo": "weapons",
+   "spoiler": false
+  },
+  {
+   "id": "weapon-spawn",
+   "nombre": "Armas para recoger",
+   "nombre_gb": "Weapon Pickups",
+   "grupo": "weapons",
+   "spoiler": false
+  },
+  {
+   "id": "unique-weapon",
+   "nombre": "Armas únicas",
+   "nombre_gb": "Unique Weapons",
+   "grupo": "weapons",
+   "spoiler": false
+  },
+  {
+   "id": "clothing",
+   "nombre": "Ropa urbana",
+   "nombre_gb": "Casual & Streetwear",
+   "grupo": "style",
+   "spoiler": false
+  },
+  {
+   "id": "clothing-sportswear",
+   "nombre": "Ropa deportiva",
+   "nombre_gb": "Sportswear",
+   "grupo": "style",
+   "spoiler": false
+  },
+  {
+   "id": "clothing-formal",
+   "nombre": "Ropa formal",
+   "nombre_gb": "Formal Wear",
+   "grupo": "style",
+   "spoiler": false
+  },
+  {
+   "id": "clothing-souvenir",
+   "nombre": "Recuerdos y bañadores",
+   "nombre_gb": "Souvenirs & Swimwear",
+   "grupo": "style",
+   "spoiler": false
+  },
+  {
+   "id": "clothing-thrift",
+   "nombre": "Tiendas de segunda mano",
+   "nombre_gb": "Thrift Stores",
+   "grupo": "style",
+   "spoiler": false
+  },
+  {
+   "id": "clothing-pickups",
+   "nombre": "Conjuntos para recoger",
+   "nombre_gb": "Outfit Pickups",
+   "grupo": "style",
+   "spoiler": false
+  },
+  {
+   "id": "electronics",
+   "nombre": "Electrónica",
+   "nombre_gb": "Electronics",
+   "grupo": "style",
+   "spoiler": false
+  },
+  {
+   "id": "footwear",
+   "nombre": "Calzado",
+   "nombre_gb": "Footwear",
+   "grupo": "style",
+   "spoiler": false
+  },
+  {
+   "id": "haircut",
+   "nombre": "Peluquerías",
+   "nombre_gb": "Hair & Beauty",
+   "grupo": "style",
+   "spoiler": false
+  },
+  {
+   "id": "phone-store",
+   "nombre": "Tienda de móviles",
+   "nombre_gb": "Phone Store",
+   "grupo": "style",
+   "spoiler": false
+  },
+  {
+   "id": "tattoo",
+   "nombre": "Tatuajes",
+   "nombre_gb": "Tattoos",
+   "grupo": "style",
+   "spoiler": false
+  },
+  {
+   "id": "bar",
+   "nombre": "Bares",
+   "nombre_gb": "Bars",
+   "grupo": "food-drink",
+   "spoiler": false
+  },
+  {
+   "id": "cafe-takeout",
+   "nombre": "Cafeterías",
+   "nombre_gb": "Cafes & Takeout",
+   "grupo": "food-drink",
+   "spoiler": false
+  },
+  {
+   "id": "convenience-store",
+   "nombre": "Tiendas 24 h",
+   "nombre_gb": "Convenience Stores",
+   "grupo": "food-drink",
+   "spoiler": false
+  },
+  {
+   "id": "food-and-drink",
+   "nombre": "Comida rápida",
+   "nombre_gb": "Fast Food",
+   "grupo": "food-drink",
+   "spoiler": false
+  },
+  {
+   "id": "liquor-store",
+   "nombre": "Licorerías",
+   "nombre_gb": "Liquor Stores",
+   "grupo": "food-drink",
+   "spoiler": false
+  },
+  {
+   "id": "street-food",
+   "nombre": "Comida callejera",
+   "nombre_gb": "Street Food",
+   "grupo": "food-drink",
+   "spoiler": false
+  },
+  {
+   "id": "atm",
+   "nombre": "Cajeros",
+   "nombre_gb": "ATMs",
+   "grupo": "local-places",
+   "spoiler": false
+  },
+  {
+   "id": "city-town",
+   "nombre": "Ciudades y pueblos",
+   "nombre_gb": "Cities & Towns",
+   "grupo": "local-places",
+   "spoiler": false
+  },
+  {
+   "id": "fire-station",
+   "nombre": "Parques de bomberos",
+   "nombre_gb": "Fire Stations",
+   "grupo": "local-places",
+   "spoiler": false
+  },
+  {
+   "id": "hospital",
+   "nombre": "Hospitales",
+   "nombre_gb": "Hospitals",
+   "grupo": "local-places",
+   "spoiler": false
+  },
+  {
+   "id": "landmark",
+   "nombre": "Lugares emblemáticos",
+   "nombre_gb": "Landmarks",
+   "grupo": "local-places",
+   "spoiler": false
+  },
+  {
+   "id": "marina",
+   "nombre": "Puertos deportivos",
+   "nombre_gb": "Marinas",
+   "grupo": "vehicles",
+   "spoiler": false
+  },
+  {
+   "id": "nightclub",
+   "nombre": "Discotecas",
+   "nombre_gb": "Nightclub",
+   "grupo": "food-drink",
+   "spoiler": false
+  },
+  {
+   "id": "police-station",
+   "nombre": "Comisarías",
+   "nombre_gb": "Police Stations",
+   "grupo": "local-places",
+   "spoiler": false
+  }
+ ]
+}

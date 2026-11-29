@@ -1,0 +1,897 @@
+{
+ "_meta": {
+  "nota": "Pasos por misión redactados en castellano a partir de las guías citadas (parafraseados, no copiados). Clave = nombre_original de misiones.json.",
+  "fecha": "2026-11-29"
+ },
+ "pasos": {
+  "Afternoon Delight": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/delicias-vespertinas",
+   "pasos": [
+    "Se desbloquea al reunir los 15.000 $ de «Prepárate para Vice City» (da igual si luego los gastas).",
+    "Ve al club Delights, donde baila Vicki. Jason se queda en la puerta y Lucía entra sola.",
+    "Salta la valla del final de la fachada para colarte en los camerinos.",
+    "Durante el espectáculo, con Lucía, mantén a Jason metido en la actuación.",
+    "Para el robo, pasa por detrás de Vicki hasta la cocina y sube al despacho de Frankie. Coge el dinero y abre la caja fuerte con la combinación 2008 que te dio Vicki.",
+    "Cambia a Jason, recoge a Lucía y huye de los moteros hasta que termine la persecución.",
+    "Reúnete con Vicki en el marcador final. Tras unos mensajes te paga y, después de un mensaje de Cal, empieza «Hora de salida»."
+   ],
+   "consejos": [
+    "La ropa de Jason no es la más discreta para las calles de Port Gellhorn."
+   ],
+   "decisiones": [
+    "Ayudar o no en el espectáculo: solo cambia quién roba la caja fuerte. La guía recomienda ayudar.",
+    "Que Jason baile o no: si baila, Lucía va sola a la caja fuerte, hay menos moteros en la huida y vais directos a comprar ropa; si no, Jason la acompaña al robo. La guía recomienda bailar."
+   ],
+   "recompensas": [
+    "10.000 $ de Vicki."
+   ]
+  },
+  "Welcome to Vice City": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-welcome-to-vice-city-walkthrough/",
+   "pasos": [
+    "Empieza sola al entrar en Vice City después de «Hora de salida»: Dre'Quan te cita en el Jack of Hearts.",
+    "Habla con el portero en la puerta principal y rodea el edificio hasta la entrada trasera.",
+    "Sigue a Dre'Quan hasta las escaleras. Te ofrece dinero para lanzárselo a las bailarinas: puedes aceptarlo o no.",
+    "Si aceptas, lánzalo a una bailarina hasta que se acabe.",
+    "Vuelve con Dre'Quan y sube con él a conocer a Boobie.",
+    "Ve al apartamento de Bayside: aparca en la zona cubierta y entra por la puerta principal (segunda planta, primera puerta)."
+   ],
+   "recompensas": [
+    "Apartamento 201 de Bayside (vivienda del capítulo 3).",
+    "Se habilitan comprar y registrar vehículos en Pay 'n' Spray (te lo avisa Moses por mensaje).",
+    "Trofeo/logro de bronce."
+   ]
+  },
+  "Dealer's Choice": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-dealers-choice-go-see-drequan-walkthrough/",
+   "pasos": [
+    "Con Jason, ve al Jack of Hearts (Crosstown), sube las escaleras hasta el estudio y busca a Dre'Quan en la cabina de grabación.",
+    "Contesta lo que quieras a su pregunta sobre el estribillo y sube a hablar con Boobie.",
+    "Conduce con Dre'Quan a un piso cercano y sube a la segunda planta a por el producto.",
+    "Elige producto cortado o puro.",
+    "Vuelve al coche y conduce al punto de entrega, cerca del Jack of Hearts.",
+    "Entrega la bolsa, espera a que lo prueben y recoge la mochila con el dinero.",
+    "Un tipo reclama la bolsa y acaba atacándote: noquéalo cuerpo a cuerpo y sube al coche.",
+    "Lleva a Dre'Quan a una tienda de Southside; la misión termina con una escena por el camino."
+   ],
+   "decisiones": [
+    "Cortado o puro: con el cortado puedes ofrecerlo a mitad de precio. Según PowerPyx, la elección no afecta a misiones posteriores."
+   ],
+   "consejos": [
+    "Resolverlo sin violencia da una bonificación de «profesional» al cobrar."
+   ],
+   "recompensas": [
+    "PowerPyx se contradice sobre el pago (habla de 1.500 $ por el producto puro y también de que no se gana nada): compruébalo en el juego."
+   ]
+  },
+  "Dubious Provenance": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-dubious-provenance-visit-the-antique-store-walkthrough/",
+   "pasos": [
+    "Parte 1 (obligatoria): coge la bolsa del armario del apartamento de Bayside y conduce hasta Capri, al oeste (puedes usar RideMe).",
+    "Entra en la tienda de antigüedades, sube y decide si dejas que Halifax tase la estatua. Si aceptas, te deja su reloj como garantía.",
+    "Opcional: pasea por Capri con Lucia (se cancela si entras en una tienda o sales del pueblo).",
+    "Parte 2 (tras entregar la estatua): vuelve a la tienda cuando Evelyn se vaya. Entra forzando la puerta o por la ventana trasera desde el tejado bajo.",
+    "Abre la puerta a Jason, registra el cajón del escritorio de la esquina norte y apunta la dirección del motel de al lado.",
+    "En el motel, busca a Halifax en la planta de arriba, lado oeste, y decide si te fías de él (fiarte abre la parte 3).",
+    "Parte 3 (cuando llama Evelyn): ve a casa de Maryam, en el noroeste de la ciudad.",
+    "Persigue a Halifax en moto acuática, salta a su barco, nada a la orilla y síguelo a pie y en bici. Con Lucia, dispárale en la pierna.",
+    "Llama a Jason con el móvil de Lucia y decide si lo matas o lo perdonas.",
+    "Saquea el trastero: joyas y dinero."
+   ],
+   "decisiones": [
+    "Entregar o no la estatua a Halifax.",
+    "Fiarte o no de Halifax en el motel.",
+    "Matar o perdonar a Halifax al final."
+   ],
+   "recompensas": [
+    "Parte 1: reloj Crowex Octane «Bobby Ambrose» si le das la estatua.",
+    "Parte 3: unos 2.500 $ en joyas y dinero y un '32 Hustler que puedes quedarte o vender.",
+    "PERDIBLE: si rechazas lo de la estatua, la llamada opcional desaparece al acabar el capítulo 3 y pierdes las partes 2 y 3."
+   ]
+  },
+  "Mami Knows Best": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-mami-knows-best-catch-up-with-mia-walkthrough/",
+   "pasos": [
+    "Solo Lucia. Empieza en Peacock Bay, cuando va a ver a su madre.",
+    "Sube al coche de Mia y conduce al barrio marcado de Hamlet.",
+    "Sigue a Mia dentro y recorre las habitaciones mientras ella revisa la casa.",
+    "Vuelve a la entrada y ayuda a Mia a levantarse.",
+    "Recoge la basura del césped y échala al contenedor azul mientras Mia habla por teléfono.",
+    "En el patio, ayuda a sacar el colchón de la piscina y dispara al caimán que le agarra la pierna.",
+    "Cuando se vayan los pandilleros, sube a la excavadora de enfrente y destroza la casa y los coches de la entrada (cerrando la pinza puedes agarrarlos).",
+    "Vuelve al coche de Mia y llévala a su oficina en la ciudad."
+   ],
+   "consejos": [
+    "El destrozo lo decides tú; basta con hacer lo suficiente para poder irte."
+   ]
+  },
+  "Get Your Wheels": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-get-your-wheels-walkthrough/",
+   "pasos": [
+    "Aparece en la lista de historia del mapa al llegar al apartamento de Bayside; no tiene marcador.",
+    "Objetivo: registrar un vehículo en un Pay 'n' Spray o recuperar tu coche embargado.",
+    "Opción A: recupéralo desde la app «Scooter Bros» pagando unos 700–900 $.",
+    "Opción B: registra otro vehículo en un Pay 'n' Spray (si ya tienes el máximo, puede que necesites otro garaje).",
+    "Basta con recuperar el coche de uno de los dos."
+   ],
+   "recompensas": [
+    "Vehículo personal para el capítulo 3."
+   ]
+  },
+  "Gone Fishing": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/dia-de-pesca",
+   "pasos": [
+    "Con Jason; empieza sola al terminar el Prólogo.",
+    "Sigue en barca la brújula rosa hasta el fardo flotante y usa «Concentrarte» (tiempo lento) para que Donnie lo coja. Se repite un par de veces más.",
+    "Ve al punto de aterrizaje de la avioneta y mira el lugar de la cita con los prismáticos.",
+    "En el muelle empieza el tutorial de sigilo: neutraliza al hombre de delante (puedes quedarte su arma, gafas y gorra) y avanza agachado hacia el aerogenerador.",
+    "Busca la caseta donde retienen a Donnie. Espera a que se muevan los enemigos; si hay pelea, no mates.",
+    "Tras el tutorial de curación y el tiroteo, sube al hidroavión y gana toda la altura que puedas.",
+    "Vuela al marcador del puerto deportivo de Brian y desciende despacio cerca del agua.",
+    "Lleva a Cal a su casa y luego ve a la tuya.",
+    "En casa: arregla el tejado desde la escalera de la pasarela exterior, los escalones, coloca los paneles y pinta las paredes con los cubos.",
+    "Antes de irte, coge el dinero del buzón junto a la valla."
+   ],
+   "consejos": [
+    "Apunta a las extremidades para no matar; según Vandal así tu nivel de peligrosidad sube menos.",
+    "Merece la pena volver a casa y hacer sus actividades cada vez."
+   ],
+   "recompensas": [
+    "Dinero del buzón.",
+    "PERDIBLE: la bolsa de dinero del remolque durante el tiroteo; si sigues sin cogerla, tendrás que reiniciar la misión."
+   ]
+  },
+  "Gear Up": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/equipate",
+   "pasos": [
+    "Con Jason, después de «Día de pesca». Marca en el mapa el objetivo de la armería.",
+    "Habla con Andrew y compra un arma larga: Fortune & Son Moreland 850 o Hawk & Little Mediator.",
+    "No compres mejoras ni extras: no puedes gastar más de 1.000 $.",
+    "Al salir te atacan los Kingfishers (paletos). No dispares a matar: tumbalos a golpes y saquéalos."
+   ],
+   "decisiones": [
+    "Qué arma larga compras; Vandal no menciona consecuencias."
+   ],
+   "recompensas": [
+    "El arma larga y el botín de los atacantes."
+   ]
+  },
+  "Lab Fees": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/costes-de-laboratorio",
+   "pasos": [
+    "Con Jason. El marcador está cerca de donde acaba «Es solo un rasguño».",
+    "En la puerta, llama a Brian desde el móvil (Contactos > Brian > Llamar) para recibir instrucciones. Entra y habla con el dependiente del alquiler.",
+    "Cobra el alquiler eligiendo «Apaciguar» o «Amenazar».",
+    "Con «Apaciguar», coge el bate de béisbol: el dependiente te da la combinación de la caja fuerte de la trastienda.",
+    "Introduce en el teclado del laboratorio el código 0420.",
+    "Dentro, coge las bolsas de ácido, abre la caja fuerte y llama a Brian.",
+    "Marca como objetivo el escondite de Brian, introduce el código 7700 en la puerta y deja el ácido en la caja fuerte."
+   ],
+   "decisiones": [
+    "Apaciguar o amenazar: amenazar (y matar) sube tu criminalidad; Vandal recomienda apaciguar."
+   ],
+   "recompensas": [
+    "Desbloquea «Fontanería»."
+   ]
+  },
+  "Pipework": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/fontaneria",
+   "pasos": [
+    "Con Jason. Brian llama al salir del laboratorio y aparece el marcador de casa de Mandy.",
+    "Cobra el alquiler a Mandy.",
+    "Síguela y pide un desatascador; está en el baño.",
+    "Usa el fregadero y supera el breve QTE para arreglarlo.",
+    "Si Mandy coquetea, contesta lo que quieras: Jason la rechaza siempre.",
+    "La misión acaba al salir de la casa."
+   ],
+   "decisiones": [
+    "Las respuestas a Mandy no cambian el resultado."
+   ]
+  },
+  "Coming Home": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/de-vuelta-a-casa",
+   "pasos": [
+    "Con Jason; empieza sola tras «Feng Shui».",
+    "Tienes unas 24 horas de juego para cuatro encargos opcionales: compra (unos 50 $; guárdala en el maletero y ciérralo), flores (25 $), un collar para Lucia (475 $) y peluquería (30–60 $).",
+    "Vuelve a casa con la compra en el maletero.",
+    "Andy llama: ve a Manatee's Rest a por la ropa de Lucia.",
+    "Al día siguiente, recoge a Lucia en la prisión de Hamlet. Lleva la bolsa de ropa del coche hasta la garita de la entrada.",
+    "Siguen escenas de baile, una borracha que te acosa, una pelea y una huida de la policía."
+   ],
+   "consejos": [
+    "Guarda dinero para el collar.",
+    "Haz antes las reparaciones de la casa y los encargos de Lucia: la escena final es mejor."
+   ],
+   "decisiones": [
+    "Bailar con Lucia y rechazar a la borracha (recomendado por Vandal; sin consecuencias directas)."
+   ],
+   "recompensas": [
+    "Mejora la relación con Lucia.",
+    "PERDIBLE: los cuatro encargos caducan pasado más o menos un día."
+   ]
+  },
+  "Clean Up After Donnie": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/entrega-de-donnie",
+   "pasos": [
+    "Con Jason; empieza sola tras «De vuelta a casa». No puedes cambiar a Lucia.",
+    "Donnie te llama: ve al suroeste de Hamlet cruzando el puente.",
+    "Al salir te escribe Lucia: es la primera ocasión de contestar con cariño. Responde siempre.",
+    "Al llegar, usa «Concentración» para localizar el paquete (o lo que queda de él).",
+    "El del muelle te manda a una caseta al sur donde unos paletos pescan con dinamita. Acércate sin hacer ruido; si entras, te verán igualmente.",
+    "No mates: daño no letal y nada de tiros a la cabeza.",
+    "Coge la cocaína y huye en el hidrodeslizador aparcado detrás de la caseta antes de que lleguen los refuerzos.",
+    "Entrega la droga. La siguiente misión es «BuckMe»."
+   ],
+   "consejos": [
+    "El hidrodeslizador es más rápido que un coche para la huida."
+   ]
+  },
+  "Optional – Join a Street Race (Yago 1)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-join-a-street-race-walkthrough/",
+   "pasos": [
+    "Solo Jason. Empieza en Salton (Vice City) por un mensaje de Manuel, unos minutos después de «A elección del repartidor».",
+    "Alquila uno de los tres coches disponibles (600–900 $).",
+    "Termina la carrera; al empezar conoces a Yago."
+   ],
+   "consejos": [
+    "El coche más caro tiene las mejores prestaciones y facilita la carrera."
+   ],
+   "recompensas": [
+    "3.000 $ por la primera posición (menos por las demás).",
+    "Abre las misiones de Yago: «Bumper to Bumper», «Race Against Yago» (por tiempo, PERDIBLE) y «Brother to Brother». Cuentan para el trofeo de Extraños y locos."
+   ]
+  },
+  "Here, Kitty Kitty": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-here-kitty-kitty-speak-with-tyrone-walkthrough/",
+   "pasos": [
+    "Solo Jason. Habla con Tyrone en su bloque de La Perle (requiere la parte 1 de «De dudosa procedencia»).",
+    "Ve al piso de Charles en Rockridge.",
+    "Averigua dónde está: soborna con 20 $ al de la puerta o entra en el piso vacío. En el dormitorio, mira el recibo de Aline's Thrift Store y Tyrone te da la dirección.",
+    "Ve al campamento de vagabundos del extremo noroeste de La Perle y rompe la puerta de la planta baja.",
+    "Persigue a Charles escaleras arriba apartando a los vagabundos a golpes.",
+    "Síguelo hasta el muro de la última planta, donde salta.",
+    "Baja y registra el cuerpo: llevas una bolsa de Kitty Litter."
+   ],
+   "decisiones": [
+    "Sobornar o entrar a la fuerza da el mismo resultado."
+   ],
+   "recompensas": [
+    "Tyrone pasa a ser punto de entrega de mercancía."
+   ]
+  },
+  "Send Money to Lorena": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-send-money-to-lorena-walkthrough/",
+   "pasos": [
+    "Solo Lucia. Lorena llama después de «Sabiduría materna»; no tiene marcador, solo aparece en la lista de historia.",
+    "Abre BuckMe en el móvil y envía 5.000 $ a Lorena desde tu cuenta corriente."
+   ]
+  },
+  "Encrypted Hard Drive": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-encrypted-hard-drive-walkthrough/",
+   "pasos": [
+    "Solo Jason. Cal pasa por el apartamento de Bayside después de «A elección del repartidor» o «De dudosa procedencia».",
+    "Es una misión de espera: llama Cal y, más o menos un día de juego después, Brian.",
+    "Sigue con otras misiones; al llegar la llamada de Brian se completa y empieza «De cena con los Heath»."
+   ]
+  },
+  "Boobie Time": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-boobie-time-talk-to-boobie-walkthrough/",
+   "pasos": [
+    "Solo Jason. Habla con Boobie en el Jack of Hearts (Crosstown).",
+    "Síguelo fuera y conduce su coche.",
+    "Primera recogida, unas calles al sur: espera a que hable con los del aparcamiento.",
+    "Segunda recogida, al suroeste: toca el claxon y espera a que termine con el de la escalera.",
+    "Conduce al centro y aparca junto al edificio que da al río.",
+    "Tras la escena, persigue en moto acuática río abajo a los que han robado la bolsa y dispárales cuando se queden sin salida.",
+    "Pasa por encima de la bolsa y recógela.",
+    "Vuelve río arriba al coche de Boobie y ve a la tienda de vapeo al otro lado del río, donde conoces a Yasmani."
+   ],
+   "recompensas": [
+    "Yasmani pasa a ser punto de entrega; paga más que nadie por joyas y billetes marcados."
+   ]
+  },
+  "Buck Me": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/buckme",
+   "pasos": [
+    "Con Jason; Lucia llama después de «Entrega de Donnie». El marcador está al suroeste de Cayo Lento.",
+    "Ve al banco con Lucia, pregunta en el mostrador por abrir una cuenta y habla con el encargado.",
+    "Cuando te pregunten, menciona los ahorros que tienes.",
+    "Aprende a usar BuckMe para meter dinero en la cuenta de ahorros familiar.",
+    "Al día siguiente, pasa tiempo con Lucia (por ejemplo, en la terraza).",
+    "Al salir de casa, ingresa dinero en la cuenta corriente desde un cajero.",
+    "Cuando Lucia se va a trabajar, un mensaje de Brian abre «Con los pies en la tierra»."
+   ],
+   "consejos": [
+    "Ingresa el efectivo siempre que puedas: si mueres en un tiroteo, lo pierdes.",
+    "El juego no te recuerda que ingreses en la cuenta de ahorros familiar."
+   ],
+   "decisiones": [
+    "Lo que ingreses en la cuenta de ahorros familiar influye en el final, según Vandal. Al acabar el capítulo 1 se conservan hasta 5.000 $ de esa cuenta."
+   ]
+  },
+  "Down to Earth": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/con-los-pies-en-la-tierra",
+   "pasos": [
+    "Con Jason; Brian llama al día siguiente de «BuckMe». Su marcador está al suroeste de casa.",
+    "Ayuda a Cal a limpiar la lancha con la hidrolimpiadora hasta que Brian diga que está lista.",
+    "Vuela en el hidroavión al noroeste del condado de Mariana, localiza el barco con «Concentración» y amériza.",
+    "Coge la cocaína del barco y sal de la zona a tiros.",
+    "Haz las tres entregas en los marcadores rosas: en las dos primeras hay que amerizar; en la tercera basta con sobrevolarla.",
+    "Vuelve a casa y amériza junto al muelle.",
+    "Baja la escalera de madera, entra en el cobertizo de la izquierda y guarda la droga en la lavadora del fondo.",
+    "Ve con Lucia y, después, lleva la droga al escondite de Brian."
+   ],
+   "consejos": [
+    "Llevar la droga del cobertizo al escondite de Brian no aparece como obligatorio y es fácil olvidarlo."
+   ]
+  },
+  "Find the Lost Drugs": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/con-los-pies-en-la-tierra",
+   "pasos": [
+    "Opcional, con Jason, tras el encargo principal de «Con los pies en la tierra». Cal te marca los fardos (si el hidroavión desaparece, hay una lancha en el embarcadero).",
+    "Recorre los cuatro puntos del lago Cottonmouth: nueve paquetes en total (dos por punto, uno tiene tres).",
+    "En cada punto escucha el pitido de la baliza; si no la ves, usa «Concentración».",
+    "En algunos puntos hay enemigos."
+   ],
+   "recompensas": [
+    "Cada punto vale entre 200 y 600 $ en mercancía para vender a Brian o a Donnie."
+   ]
+  },
+  "Deposit Cash Into BuckMe": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/con-los-pies-en-la-tierra",
+   "pasos": [
+    "Opcional, en cualquier momento: ingresa efectivo en la cuenta corriente desde un cajero (hay en muchas tiendas).",
+    "Con la cuenta puedes comprar cosas caras, como armas, que antes no podías pagar.",
+    "Espera los mensajes de Lucia y Donnie, que abren las siguientes misiones («Cielos despejados» primero)."
+   ]
+  },
+  "Clear Skies": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/cielos-despejados",
+   "pasos": [
+    "Con Jason; Donnie llama al día siguiente de «Con los pies en la tierra». El marcador está en la base aérea Mile Zero (puedes ir en taxi y saltarte el viaje).",
+    "Habla con Brian en el Tiki Bar cercano.",
+    "Despega y vuela al punto de intercepción, al sur del estrecho de Leonida.",
+    "Escolta el avión de Pete: colócate encima y un poco por detrás, a su rumbo y velocidad.",
+    "Cuando aterrice, aterriza en el punto del noroeste con el tren sacado.",
+    "Sigue a Donnie y resuelve la discusión sin matar.",
+    "En el hangar, neutraliza a los moteros que rodean la silla y a dos más (uno a la derecha del portón y otro arriba, al fondo), usando las cajas de cobertura.",
+    "Libera a Donnie y huye en cualquier vehículo conteniendo a los moteros. Al llegar a casa empieza «Construyendo una vida»."
+   ]
+  },
+  "Building a Life": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/construyendo-una-vida",
+   "pasos": [
+    "Con Jason; empieza sola al acabar «Cielos despejados».",
+    "Ponte al otro lado de la mesa de centro para montar las patas.",
+    "Supera un par de QTE y mira las escenas; después empieza «Libertad por un día»."
+   ]
+  },
+  "Day Release": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/libertad-por-un-dia",
+   "pasos": [
+    "Empiezas con Lucia (la primera vez desde el Prólogo) en el Rusty Anchor, al norte de casa, con Mattia y Kat.",
+    "Pide una bebida en la barra y dale la mano a Mattia.",
+    "Conduce hasta el yate (puedes usar la cámara cinematográfica y la conducción automática).",
+    "Sube a la moto con Jason para mejorar la relación.",
+    "Carrera en moto acuática tras Mattia y carrera de vuelta en moto. Dispara a las botellas de champán con «Concentración» y elige un vestido.",
+    "En el pasillo, entra en cada habitación con Lucia; encuentra a Jason y Mattia y sigue los marcadores."
+   ],
+   "consejos": [
+    "Merece la pena entrar en todas las habitaciones del pasillo.",
+    "Cuando llame Brian, no aceptes todavía la siguiente misión."
+   ],
+   "decisiones": [
+    "El vestido, la carrera y las botellas no cambian nada."
+   ],
+   "recompensas": [
+    "Mejora la relación entre Jason y Lucia. A partir de aquí puedes cambiar de personaje."
+   ]
+  },
+  "Clock Out": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/libertad-por-un-dia",
+   "pasos": [
+    "Opcional, tras «Libertad por un día»: quédate cerca de casa hasta que Lucia llame porque ha salido antes del trabajo.",
+    "Llega al punto indicado antes de las 16:00 de ese día.",
+    "Llévala a casa y, cuando salga del baño, habla con ella sentada en la cama."
+   ],
+   "recompensas": [
+    "Mejora la relación con Lucia.",
+    "PERDIBLE: si no llegas antes de las 16:00."
+   ]
+  },
+  "Swamped": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/terreno-pantanoso",
+   "pasos": [
+    "Brian llama tras completar «Cielos despejados» y «Libertad por un día». Empieza en la oficina del puerto deportivo, con Brian y Lori.",
+    "Sube a la camioneta y ve al campamento de los Kingfishers (mejor con conducción automática).",
+    "Sigue a Brian hasta la zona de los cerdos.",
+    "Huye a tiros; neutraliza al tirador del helicóptero (basta un tiro en la rodilla) y súbete.",
+    "Sigue el hidrodeslizador de Lori, abate enemigos con la carabina y, cuando Brian lo diga, dispara a la camioneta roja.",
+    "En la persecución en hidrodeslizador, mantén Saltar para pasar a la lancha del paleto y dale una paliza al responsable.",
+    "De vuelta en casa, cuéntale a Lucia la verdad sobre Brian."
+   ],
+   "consejos": [
+    "La conducción automática evita dañar el vehículo de Brian."
+   ],
+   "recompensas": [
+    "El indicador «No letal» solo aparece si no has matado a nadie."
+   ]
+  },
+  "Donnie's Lost Drugs": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/terreno-pantanoso",
+   "pasos": [
+    "Opcional. Ve con el barco de Kenton (costa nordeste de Cayo Lento) a la esquina nordeste de Cayo Corsario.",
+    "Ponte el equipo de buceo y busca en el cuadrante inferior derecho del círculo de búsqueda hasta dar con el barco hundido.",
+    "Con «Concentración», localiza las tres taquillas; en una hay droga para vender a Brian."
+   ],
+   "recompensas": [
+    "Droga para vender a Brian."
+   ]
+  },
+  "Don Gone": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/don-desaparecido",
+   "pasos": [
+    "Con Jason; Brian escribe tras volver a casa después de «Terreno pantanoso». Ve a la caravana de Donnie.",
+    "Fuerza el maletero del coche de Donnie: dentro está su H&L 38, la primera arma «Variante» (única y sin mejoras).",
+    "Baja la bandera junto a la caravana, derriba la puerta y coge la bolsa de la cama.",
+    "Con «Concentración», mete en la bolsa: ropa del cajón, foto de la cama, libreta junto al armario, ropa del armario, mapa de la nevera e identificación de la estantería. Las gafas de sol del retrete no van en la bolsa.",
+    "Al salir, pelea con los «viejos conocidos» y quítales el dinero.",
+    "Sube al Blista de Donnie y sal de Cayo Lento por la carretera del nordeste hasta Cayo Corsario.",
+    "Húndelo acelerando hacia el mar: se va al fondo sin explosión ni aviso a la policía."
+   ],
+   "recompensas": [
+    "H&L 38 Variante de Donnie."
+   ]
+  },
+  "Recalibration": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/recalibracion",
+   "pasos": [
+    "Con Jason; empieza sola al volver a casa tras «Don Desaparecido».",
+    "Compra cervezas en la licorería.",
+    "Ve al muelle de Cal, habla con él y pescad un par de peces.",
+    "Cocinadlos y comed en su casa.",
+    "Sigue a Lucia y vuelve a casa con ella."
+   ]
+  },
+  "Tourist Trap": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/trampa-para-turistas",
+   "pasos": [
+    "Con Jason; Lucia te escribe sobre el trabajo de Kat y Mattia. Marcador al suroeste de Cayo Lento.",
+    "ANTES DE ACEPTAR: es el punto de no retorno del capítulo. Mete hasta 5.000 $ en la cuenta de ahorros familiar y gasta el resto del dinero (escondite y cuenta corriente) en armas o ropa.",
+    "Acepta la oferta de Mattia.",
+    "Busca la taquilla del centro de visitantes en la pasarela elevada (sube la rampa antes del objetivo), úsala, baja las escaleras y sigue las indicaciones.",
+    "Escapa disparando a piernas y manos, sin matar.",
+    "Llega a la lancha, huye al marcador y termina en casa de Cal. «Hogar, dulce hogar» empieza sola."
+   ],
+   "consejos": [
+    "Tu compañero puede matar sin afectar a tu perfil profesional; tú intenta solo incapacitar."
+   ],
+   "recompensas": [
+    "PERDIBLE: al pasar este punto pierdes el efectivo y el dinero de la cuenta corriente al acabar el capítulo."
+   ]
+  },
+  "Home Sweet Home": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/hogar-dulce-hogar",
+   "pasos": [
+    "Empieza justo después de «Trampa para turistas», sin libertad de movimiento.",
+    "Sube las escaleras, sigue las indicaciones hasta salir de casa y coge el alijo de Jason.",
+    "Sal de la zona de búsqueda. Lo fácil: seguir la costa hasta una lancha y alejarte de la policía y el helicóptero.",
+    "Lo difícil: robar un vehículo. Evita el norte de Cayo Lento, con los puentes más vigilados; mejor el sur.",
+    "Opción recomendada: escóndete en la primera caravana (la de las cintas amarillas), llama a Andy desde los contactos de Lucia y ve con sigilo hasta él por la Sunbelt Highway.",
+    "Sube al coche de Andy sin que te vean en el control del puente. Empieza «Hora del alta»."
+   ],
+   "consejos": [
+    "Avanza con sigilo, escondiéndote de la policía y de las luces de los porches."
+   ]
+  },
+  "Discharge Time": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/hora-del-alta",
+   "pasos": [
+    "Empieza justo después en el hospital, sin libertad de movimiento.",
+    "Sube por las escaleras de la izquierda a la segunda planta y sigue la línea rosa del suelo.",
+    "Entra en la habitación 203, a la izquierda.",
+    "Huye de los enemigos: basta un tiro en la pierna para neutralizar a cada uno. Hay tiroteos, tramos sobre raíles y coberturas.",
+    "Al final, dispara a las ruedas; si un coche se acerca demasiado, al bloque del motor.",
+    "Tras varias escenas empieza el Capítulo 2."
+   ],
+   "recompensas": [
+    "Al terminar el capítulo 1 pierdes el efectivo, la cuenta corriente, el ganado de Jason y la casa de Cayo Lento. Conservas los ahorros familiares (hasta 5.000 $), armas con mejoras, ropa y tatuajes, y el alijo de la casa (lo recuperas más adelante). Se pierden las dos misiones de Shirley y las opcionales sin hacer."
+   ]
+  },
+  "Optional – Buddy? (Check on Kyle)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-buddy-check-on-kyle-walkthrough/",
+   "pasos": [
+    "Jason o Lucia. Kyle escribe tras «Materiales peligrosos» (el mensaje puede tardar bastante). Ve a la granja McKittrick (Kelly County): la policía la ha acordonado.",
+    "Final 1: escóndete cerca y no hagas nada. Kyle, mutado, acaba con los agentes; míralo con prismáticos sin acercarte. Luego habla con él junto al granero (puedes abrazarlo: te quita algo de salud).",
+    "Final 2: habla con la policía diciendo que eres amigo de Kyle y que estás bien. Sigue al agente de Mutandis, ponte el traje de protección y entra con él al granero.",
+    "En el final 2, Kyle rompe la puerta: mátalo antes de que acabe con los agentes."
+   ],
+   "consejos": [
+    "En el final 2 no intentes cargar con el cuerpo de Kyle: su peso te aplasta."
+   ],
+   "decisiones": [
+    "Final 1: sin recompensa. Final 2: 5.000 $ por BuckMe si lo matas a tiempo."
+   ],
+   "recompensas": [
+    "Cuenta para el trofeo de Extraños y locos con cualquiera de los dos finales."
+   ]
+  },
+  "Meet the Heders": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-meet-the-heders-walkthrough/",
+   "pasos": [
+    "Brian llama uno o dos días después de que Cal vea el disco duro. Empieza con la bolsa de ropa del dormitorio del apartamento de Bayside.",
+    "Ve al restaurante del este de la ciudad y sube en ascensor al bar con Brian y Lori.",
+    "Coge una bebida de la barra para Lucia y sigue a la pareja a la mesa. Pide lo mismo que Lucia (Surf and Turf).",
+    "Cuando se levanten ellas, ve con Brian a la barandilla y acepta o rechaza el puro.",
+    "Cambia a Lucia y conduce hasta la furgoneta blanca del aparcamiento de la derecha, tras el puente. Abre las puertas traseras para disfrazarte.",
+    "Conduce al sur hasta el astillero y aparca dentro.",
+    "Busca los contenedores amarillos SCOOP: el bueno está encima de la pila central. Corta el candado con el nuevo cortador.",
+    "Tras la escena, persigue el remolque en moto y salta a la parte trasera del contenedor.",
+    "Entra en el coche del contenedor y sácalo marcha atrás.",
+    "Despista a la policía por la autopista sin dañar el coche y llévalo al depósito del noroeste."
+   ],
+   "consejos": [
+    "El primer contenedor de la fila de abajo tiene un puro y unos 600 $ en cajas pequeñas (opcional).",
+    "El cortador abre cualquier contenedor SCOOP naranja del mapa."
+   ],
+   "decisiones": [
+    "Pedir lo mismo que Lucia mejora la relación.",
+    "Aceptar o rechazar el puro de Brian."
+   ],
+   "recompensas": [
+    "Cortador para contenedores SCOOP."
+   ]
+  },
+  "Yasmani's Jewelry Jobs": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/",
+   "pasos": [
+    "Jason o Lucia, tras «Intimando con Bobby». Yasmani te encarga robar una pieza concreta en tres joyerías.",
+    "Casa de Empeño (mejor la primera): abre la caja fuerte de la oficina trasera con el código 1680 y coge el collar de cadena de búfalo.",
+    "Entrégaselo a Yasmani: te da la Snap Gun, que abre puertas sin que salte la alarma.",
+    "Richardson Jewelry: entra por la puerta trasera con la Snap Gun, desactiva la seguridad en el panel junto a la puerta, destruye la grabación y abre la caja del noreste de la sala central (código 6815): anillo de diamantes.",
+    "Donovan Banks & Co.: entra por detrás, destruye la grabación y desactiva la seguridad en la oficina trasera, y abre la caja del pasillo largo (código 0104): collar de amatista.",
+    "Vuelve a la tienda de Yasmani a vender las piezas."
+   ],
+   "consejos": [
+    "Destruir la grabación evita que la policía tenga tu descripción si huyes antes de que llegue."
+   ],
+   "decisiones": [
+    "Salir en silencio o robar también las vitrinas: más dinero, pero más alerta."
+   ],
+   "recompensas": [
+    "20.000 $ por las piezas, más lo que robes de las vitrinas.",
+    "Snap Gun."
+   ]
+  },
+  "Optional – Bumper to Bumper (Mentor Yago)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-bumper-to-bumper-mentor-yago-walkthrough/",
+   "pasos": [
+    "Solo Jason, en Little Cuba, unos días después de la primera carrera de Yago. Si el icono tiene candado, duerme en casa por la tarde o la noche.",
+    "Tras la charla en la tienda de Yago, ve al taller cercano.",
+    "Monta el kit completo de carreras callejeras y el nitro (paga Yago).",
+    "Ve al grupo de corredores (donde la primera carrera) y sigue a Yago mientras habla con ellos.",
+    "Corre la carrera (sin premio en metálico).",
+    "Escapa de la policía y ve al punto de encuentro del norte de Vice City."
+   ],
+   "recompensas": [
+    "500 $. Cuenta para el trofeo de Extraños y locos.",
+    "PERDIBLE: la siguiente, «Race Against Yago», tiene tiempo límite cuando aparece."
+   ]
+  },
+  "Car Service": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-car-service-steal-the-car-for-raul-walkthrough/",
+   "pasos": [
+    "Solo Lucia. Raúl escribe desde un número oculto un día después de «De cena con los Heath». Ve a Salton.",
+    "Un contacto te ha dejado en un maletero granadas aturdidoras y una pistola con silenciador Klose K17 (opcional).",
+    "Entra en el desguace subiendo por la furgoneta blanca del lado norte y sigue por el tejado metálico.",
+    "Roba el Schafter V12 del centro de la zona cubierta y sal antes de que llegue la policía.",
+    "Llévalo a Leonida Auto World, en el noroeste de la ciudad."
+   ],
+   "consejos": [
+    "No dispares a los perros salvo que te ataquen: penaliza tu bonificación criminal.",
+    "Si disparas a los pandilleros, salen más."
+   ],
+   "recompensas": [
+    "3.000 $. Randy pasa a ser punto de entrega de vehículos.",
+    "Se limpian las zonas de búsqueda de Port Gellhorn y Cayo Lento."
+   ]
+  },
+  "Send More Money to Lorena": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-send-more-money-to-lorena-walkthrough/",
+   "pasos": [
+    "Jason o Lucia, desde cualquier sitio, unos días después de «Send Money to Lorena», cuando Lorena manda fotos de Tommy.",
+    "Envía otros 5.000 $ a Lorena desde BuckMe; la misión se completa al momento.",
+    "Poco después Lorena llama: el banco sospecha de las dos transferencias y te pide que no mandes más."
+   ]
+  },
+  "Top Billing": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-top-billing-watch-the-real-dimez-walkthrough/",
+   "pasos": [
+    "Jason y Lucia, en Crosstown, tras «Car Service»: Dre'Quan os invita a ver a las Real Dimez en el Jack of Hearts.",
+    "Entra y baja por el pasillo a la derecha de las escaleras hasta los camerinos para hablar con Dre'Quan.",
+    "Con Lucia, sal y habla con el de la puerta; ve al aparcamiento, donde discuten Bae-Luxe y Roxy.",
+    "Cuando Roxy se vaya, síguela en el coche cercano. Un tren te corta el paso y Dre'Quan pide parar en Peewees.",
+    "En Peewees, pide comida para el grupo y vuelve al coche de Bae-Luxe.",
+    "Ve a la fiesta, al sur, cerca del VCIA. Lucia entra sola por detrás porque Jacki bloquea la puerta principal.",
+    "En la cocina, abre la puerta para que salga el perro al jardín: Jacki se aparta.",
+    "Encuentra a Roxy con un hombre y, cuando se levante, derríbalo a golpes para que Roxy se vaya contigo.",
+    "Con Jason, abre la caja verde de la esquina y corta la luz de la casa.",
+    "Vuelve a Lucia y sal de la casa con Roxy."
+   ]
+  },
+  "First Impressions": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-first-impressions-meeting-with-raul-walkthrough/",
+   "pasos": [
+    "Jason y Lucia, en Waxman Island, tras «Car Service»: Raúl os pide recoger un coche y recogerlo a él.",
+    "Abre el garaje con el código 2404 en el panel de la pared.",
+    "Con Lucia, conduce al punto de encuentro al sur de Ocean Beach. Raúl sube y confiesa que acaba de atracar un Fleeca.",
+    "Con Jason, dispara a la policía mientras Lucia conduce. Tras el choque, no dejes que los agentes se acerquen (a las piernas si hace falta) y cúrate desde el inventario.",
+    "Con Lucia, da marcha atrás hasta la calle y sigue hacia las islas Rialto mientras Jason y Raúl disparan.",
+    "En el puente levadizo despistas a la policía; sigue hasta el aparcamiento marcado.",
+    "Cambia rápido a la furgoneta cercana y conduce al punto de entrega de Bayside."
+   ],
+   "consejos": [
+    "Para mantener la calificación «Profesional» o «Curtido», dispara a ruedas y motores de los coches patrulla; disparar a los conductores a menudo te da «Violento»."
+   ],
+   "recompensas": [
+    "3.000 $."
+   ]
+  },
+  "Crosstown Traffic": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-crosstown-traffic-meet-raul-walkthrough/",
+   "pasos": [
+    "Dos inicios, tras «Car Service»: Lucia con Raúl en el Courtyard Bar de Stockyard; Jason con Karim en el astillero de La Perle.",
+    "Con Jason, en bici, sigue los barcos por los caminos de tierra junto al río.",
+    "Con Lucia, que pierde el tren, corre hasta la escalera de la siguiente estación y sube al último vagón.",
+    "Ve al frente del vagón, intimida al pandillero, derríbalo y quítale el móvil para que haga la llamada que da a Jason el control de los barcos.",
+    "Con Jason, abate a los dos pistoleros del muelle y persigue los barcos en bici (Karim te dice que gires a la derecha en el puente).",
+    "La bici salta a un barco: elimina a los del barco más cercano, luego al tirador del barco objetivo, y salta a él.",
+    "Con Lucia, acaba a golpes con los pandilleros del tren y párralo con el botón de emergencia del final.",
+    "Lucia salta al barco: defiéndelo de barcos, motos acuáticas y Guardia Costera mientras Jason conduce. Al helicóptero, dispara al piloto a través del parabrisas.",
+    "Karim tira contenedores sobre un puente para cortar el paso a los perseguidores."
+   ],
+   "consejos": [
+    "En los asientos traseros del barco hay dos fusiles de asalto y un chaleco; la munición es ilimitada en ese tramo.",
+    "Apunta a los conductores: los vehículos se estrellan antes."
+   ],
+   "recompensas": [
+    "3.000 $."
+   ]
+  },
+  "Credit Check": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-credit-check-meet-rauls-crew-walkthrough/",
+   "pasos": [
+    "Jason y Lucia, en Crosstown, tras «Crosstown Traffic». Llama al interfono junto a Vice Vinyl.",
+    "Sube a ver a Andrea y elige uno de los dos pares de máscaras.",
+    "Habla con Karim y coge el inhibidor de tinta de la mesa (y, si quieres, bombas lapa del escritorio).",
+    "Felipe os espera fuera con un coche.",
+    "Golpe 1, Fleeca de Washington Beach: con la máscara puesta, entra mientras Karim corta la alarma, encañona primero a los guardias y vacía los 4 cajones marcados.",
+    "Golpe 2, Fleeca de Ocean Beach: dile a tu compañero que espere en el coche y entra solo. Vuela la puerta trasera, saca la combinación al cajero y vacía cajón y mostrador; la caja pequeña se abre con la combinación o con explosivo.",
+    "Golpe 3, Fleeca del sur de Ocean Beach: aparca en la acera, encañona a los guardias (aquí hay más), salta el mostrador y vacía los 4 cajones.",
+    "Salta la alarma y sale seguridad por detrás: derríbalos y vete sin intentar abrir la caja fuerte.",
+    "Separaos para despistar a la policía y volved al apartamento de Bayside.",
+    "Abre la puerta del apartamento para terminar."
+   ],
+   "consejos": [
+    "Ponte la máscara antes de entrar en cada banco.",
+    "Si un guardia saca el arma, dispárale a la mano (calificación «Profesional») o a las rodillas.",
+    "Cuando una bolsa se llene, cambia de personaje para seguir saqueando."
+   ],
+   "decisiones": [
+    "Qué máscaras elegir (estético)."
+   ],
+   "recompensas": [
+    "6.000 $.",
+    "Inhibidor de tinta: permite robar billetes marcados en bancos y préstamos rápidos.",
+    "Se marcan en el mapa (iconos verdes) los atracos a bancos y préstamos rápidos."
+   ]
+  },
+  "Clonin' Keys, Makin' Gs": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-clonin-keys-makin-gs-steal-the-zorrusso-for-randy-walkthrough/",
+   "pasos": [
+    "Jason o Lucia, en Ocean Beach, tras «Crosstown Traffic»: Randy te pide un coche de lujo aparcado en Hathaway Apartments.",
+    "Salta el muro del garaje y llama a Randy: instala el clonador de llaves en el móvil.",
+    "Busca el Zorrusso en la planta baja, lado este.",
+    "Usa la puerta y el clonador: mantén el stick en la dirección correcta cuando se ponga rosa.",
+    "Llévalo rápido al concesionario de Randy: tiene un rastreador avanzado (icono rojo) que avisa a la policía si la barra se llena.",
+    "Cerca del concesionario el rastreador se apaga; entra por la puerta del garaje.",
+    "Randy valora el estado del coche y te enseña su lista de deseos."
+   ],
+   "consejos": [
+    "Entregarlo en muy buen estado da un extra.",
+    "La lista de deseos de Randy hace falta para el trofeo «Supply & Demand», no para la historia."
+   ],
+   "recompensas": [
+    "21.250 $ (+10.000 $ si llega en muy buen estado).",
+    "Clonador de llaves: permite robar coches de alta gama y vendérselos a Randy.",
+    "Desbloquea la lista de deseos de Randy (opcional)."
+   ]
+  },
+  "Ride or Die": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-ride-or-die-meet-drequan-walkthrough/",
+   "pasos": [
+    "Solo Jason. Dre'Quan te escribe un día después de «Credit Check»; te espera fuera del Jack of Hearts.",
+    "Ve con él a la tienda Eris, junto al agua, en Downtown.",
+    "Arriba, a la derecha del DJ, un hombre lleva una bolsa con zapatillas de DWNPLY: cómpralas (1.580 $) o quítaselas.",
+    "Vuelve con Dre'Quan y sube a la zona VIP; enseña las zapatillas al portero para entrar gratis.",
+    "Entrega las zapatillas a DWNPLY (a la izquierda de la barra) y, mientras firma, quítale las llaves.",
+    "Baja al aparcamiento y toca el claxon con la llave para localizar su coche (plaza iluminada del lado este).",
+    "Lleva a Dre'Quan al Speedshop de Stockyard. Si un pandillero se sube al capó, zigzaguea; sal de la zona roja para despistar a los perseguidores."
+   ],
+   "consejos": [
+    "Para conseguirlas gratis: intenta regatear; si se niega, síguelo, coge un balón de baloncesto de fuera y lánzaselo para que suelte la bolsa."
+   ],
+   "decisiones": [
+    "Comprar las zapatillas o quitárselas con el balonazo."
+   ]
+  },
+  "Raul's Next Job": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-rauls-next-job-walkthrough/",
+   "pasos": [
+    "Misión de espera tras «Credit Check», sin marcador.",
+    "Espera la llamada de Raúl (suele tardar un día); mientras, haz otras cosas o duerme.",
+    "Se completa con la llamada y abre «Sinfrontera National Bank»."
+   ]
+  },
+  "Race Against Yago": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-race-against-yago-walkthrough/",
+   "pasos": [
+    "Solo Jason, en Salton. Yago escribe varios días después de «Bumper to Bumper».",
+    "Aparece como misión rosa con icono de reloj: hazla cuanto antes.",
+    "Habla con Santiago en el punto de carreras y elige la segunda carrera, «Freeway Run».",
+    "Alquila un coche y termina la carrera."
+   ],
+   "recompensas": [
+    "3.800 $ por la primera posición.",
+    "PERDIBLE: tiene tiempo límite. Según PowerPyx, no afecta al trofeo ni al 100 %."
+   ]
+  },
+  "Sinfrontera National Bank": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-sinfrontera-national-bank-scope-out-the-bank-walkthrough/",
+   "pasos": [
+    "Jason y Lucia, en Tequesta, tras «Credit Check»: Raúl os cita en el banco.",
+    "Sube la escalinata y entra por la puerta principal.",
+    "Con Lucia, sigue a Jason hasta la mesa y apóyate a esperar.",
+    "Activa el modo de enfoque e inspecciona, por este orden: las cámaras sobre el mostrador, el hombre del traje rosa, los dos guardias junto al ascensor y el panel de seguridad entre los ascensores.",
+    "Raúl te llama arriba: siéntate con él y Andrea."
+   ],
+   "consejos": [
+    "No avanza hasta inspeccionar todos los elementos.",
+    "Aparece Nicole Park, la experta en seguridad del banco que quieren reclutar."
+   ]
+  },
+  "Security Expert": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-security-expert-walkthrough/",
+   "pasos": [
+    "Jason y Lucia; empieza sola al acabar «Sinfrontera National Bank»: hay que encontrar a la experta en seguridad desaparecida, en Waning Sands (Leonard County).",
+    "Conduce al sur hasta la casa marcada, pasa despacio y aparca cerca.",
+    "Acércate con sigilo detrás de Jason; espera a que el guardia salga por la puerta trasera y entra.",
+    "Cruza el pasillo hasta el dormitorio cerrado de la esquina noreste.",
+    "Tras la escena, Nicole queda inconsciente: cárgala.",
+    "Sal por detrás siguiendo a Jason, rodea la casa sin que te vean y mete a Nicole en el maletero.",
+    "Aléjate rápido y conduce a la sala de planificación de Stockyard."
+   ],
+   "consejos": [
+    "Mantente justo detrás de Jason para que no te detecten."
+   ]
+  },
+  "Caught Slipping": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-caught-slipping-walkthrough/",
+   "pasos": [
+    "Jason y Lucia; se activa al intentar entrar en el apartamento de Bayside tras «Intimando con Bobby» y «Primeras impresiones».",
+    "Con Jason, persigue al primer ladrón por la obra y detenlo disparándole a las piernas en modo de enfoque. Registra su bolsa.",
+    "Con Lucia, haz lo mismo con el segundo ladrón y registra su bolsa.",
+    "Conducid al guardamuebles Big House Storage, al sur.",
+    "Sube con Jason en el ascensor hasta el trastero que ha alquilado."
+   ],
+   "consejos": [
+    "El disco duro está a salvo: los ladrones iban a por otra cosa."
+   ]
+  },
+  "Heist Planning": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-heist-planning-walkthrough/",
+   "pasos": [
+    "Aparece sola en la lista tras «Especialista en seguridad», sin marcador.",
+    "Agrupa las preparaciones del golpe del cártel: «Sinfrontera National Bank», «Security Expert», «Company Property», «Safe Word», «The Missing Link» y «Hidden Charges».",
+    "Se completa al empezar «The Cartel Heist»."
+   ]
+  },
+  "Company Property": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-company-property-walkthrough/",
+   "pasos": [
+    "Jason y Lucia, tras «Security Expert»: habla con Brian en el bar Skeeter's, al sur de Hamlet.",
+    "Sube a su camioneta y conducid al aeródromo del sur de Hamlet a esperar a Pete.",
+    "Carga en la camioneta las cajas de armas que entrega Pete y la que está en el suelo.",
+    "Lucia y Brian se van. Con Jason, aguanta a los agentes que entran en el aeródromo y sigue a Pete al hangar y luego al sur por la carretera.",
+    "Sube con Pete al tejado, cubre la carretera y cruza los árboles y la pista hasta el otro hangar.",
+    "Sube al avión, sal a toda velocidad por la pista y despega antes de que lleguen más coches.",
+    "Con Lucia, desde la caja de la camioneta, dispara la ametralladora a los perseguidores.",
+    "Con Jason, aterriza el avión dañado en el campo de colores a la derecha del río."
+   ],
+   "consejos": [
+    "Recarga solo cuando no tengas coches justo detrás.",
+    "Si conservas toda la carga, bonificación «Profesional»."
+   ],
+   "recompensas": [
+    "Cuantas más cajas conserves, más explosivos tendrás en «Hidden Charges»."
+   ]
+  },
+  "Safe Word": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-safe-word-steal-the-practice-safe-walkthrough/",
+   "pasos": [
+    "Jason y Lucia, tras «Company Property»: Nicole te encarga en Stockyard robar una caja fuerte.",
+    "Coge el camión de fuera y conduce a Peacock Estates, al sur.",
+    "Con Jason, entra agachado por la verja de la mansión de Gil y rodéala por el arco de la derecha.",
+    "Mézclate con la gente y sigue a la asistente de Gil al patio.",
+    "En la piscina, usa el limpiafondos y pon crema en la espalda a la mujer cuando te lo pidan.",
+    "Pelea con Rodney: golpea, aguanta un poco y noquéalo.",
+    "Entra por la puerta de antes, cruza las puertas dobles y entra al despacho de Gil (derecha del pasillo).",
+    "Coge del cajón izquierdo el mando de la caja fuerte y abre la ventana cuando Lucia acerque el camión.",
+    "Engancha el cabrestante, saca la caja y arrástrala con el camión hasta Felipe y el garaje de Raúl.",
+    "Practica en la base: taladra, guía el cable hasta el anillo dorado y sujeta la puerta mientras Nicole mete la combinación."
+   ],
+   "consejos": [
+    "No arrolles ciclistas ni lápidas del cementerio con la caja: calificación «Psicópata».",
+    "Practica la apertura: es la misma mecánica del golpe final y puedes repetirla."
+   ],
+   "decisiones": [
+    "Tras la pelea con Rodney, mejor no seguir participando para no enfadar a Lucia."
+   ],
+   "recompensas": [
+    "Al completar la práctica: Kalinga .50 de Gil (arma variante) y 1.500 $."
+   ]
+  }
+ }
+}

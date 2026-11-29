@@ -1,0 +1,1060 @@
+{
+ "_meta": {
+  "fuente": "powerpyx-armas",
+  "totales": "196 = 53 armas de fuego + 9 cuerpo a cuerpo + 4 explosivos (66 estándar) + 130 variantes",
+  "100%": "Encontrar 50 de las 66 estándar",
+  "obtencion": "Las estándar se compran en Ammu-Nation (las tiendas con icono «Expanded» tienen más surtido). Las variantes están en ubicaciones fijas y muchas se venden en Ammu-Nation (1–2 por tienda). Se recuperan en la taquilla de Ammu-Nation o en el maletero del vehículo. Progreso > Armas muestra las desbloqueadas.",
+  "pendiente": "Categoría (pistola, subfusil, escopeta…), precios y ubicaciones de variantes: la fuente no los da todavía. Nombres de cuerpo a cuerpo y explosivos en castellano son traducción descriptiva, no verificada contra el juego.",
+  "fecha": "2026-11-29"
+ },
+ "estandar": [
+  {
+   "id": "a01",
+   "nombre": "Scorpio Nipper .38",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a02",
+   "nombre": "Klose K17",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a03",
+   "nombre": "Duke 1922",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a04",
+   "nombre": "Girardi ES9",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a05",
+   "nombre": "Girardi ES18",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a06",
+   "nombre": "Klose K17 MCD",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a07",
+   "nombre": "Schlamm DRX",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a08",
+   "nombre": "Fairview Kalinga .50",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a09",
+   "nombre": "Hawk & Little .38",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a10",
+   "nombre": "Duke Mustang .357",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a11",
+   "nombre": "Wortham WCR1",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a12",
+   "nombre": "Scorpio Akulus",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a13",
+   "nombre": "VOM Feuer VF5",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a14",
+   "nombre": "Wortham W-10",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a15",
+   "nombre": "Zhang Wu Type 9",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a16",
+   "nombre": "Deever Tech DSG",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a17",
+   "nombre": "VOM Feuer VF5C",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a18",
+   "nombre": "Schlamm DW-9",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a19",
+   "nombre": "DZI Vatra",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a20",
+   "nombre": "ADB PD-90",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a21",
+   "nombre": "Mason & Keen Longshot",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a22",
+   "nombre": "Fortune & Son Moreland 850",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a23",
+   "nombre": "Girardi Verro",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a24",
+   "nombre": "Girardi AZ1200",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a25",
+   "nombre": "Fortune & Son Gorse 425",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a26",
+   "nombre": "Shrewsbury Drifter",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a27",
+   "nombre": "Shrewsbury Hobo",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a28",
+   "nombre": "Mason & Keen Shortstraw",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a29",
+   "nombre": "Goodwin Comshot 12",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a30",
+   "nombre": "Girardi Super400",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a31",
+   "nombre": "Kozlov KVGA-12",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a32",
+   "nombre": "Kozlov KZ-59",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a33",
+   "nombre": "Hillinger Heathen",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a34",
+   "nombre": "Duke 556",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a35",
+   "nombre": "Kozlov Hind",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a36",
+   "nombre": "VOM Feuer VF-G1",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a37",
+   "nombre": "ADB FRA",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a38",
+   "nombre": "Wortham W-22",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a39",
+   "nombre": "Hillinger M306",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a40",
+   "nombre": "Hawk & Little Mediator",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a41",
+   "nombre": "Wortham W-14",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a42",
+   "nombre": "Hillinger M306 TMR",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a43",
+   "nombre": "Fairview FF-SR",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a44",
+   "nombre": "Shrewsbury SM-69",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a45",
+   "nombre": "Shrewsbury SMS-01",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a46",
+   "nombre": "Fortune & Son Laird 350",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a47",
+   "nombre": "Fairview FF-50",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a48",
+   "nombre": "Goodwin LMG 6",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a49",
+   "nombre": "ADB M350",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a50",
+   "nombre": "Hillinger Boomer",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a51",
+   "nombre": "Deever Tech GLR40",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a52",
+   "nombre": "Haunser H-AT",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "a53",
+   "nombre": "Hawk & Little Morgan",
+   "tipo": "arma de fuego",
+   "categoria": null
+  },
+  {
+   "id": "c1",
+   "nombre": "Baseball Bat",
+   "nombre_es": "Bate de béisbol",
+   "tipo": "cuerpo a cuerpo"
+  },
+  {
+   "id": "c2",
+   "nombre": "Brass Knuckles",
+   "nombre_es": "Puño americano",
+   "tipo": "cuerpo a cuerpo"
+  },
+  {
+   "id": "c3",
+   "nombre": "Hammer",
+   "nombre_es": "Martillo",
+   "tipo": "cuerpo a cuerpo"
+  },
+  {
+   "id": "c4",
+   "nombre": "Golf Club",
+   "nombre_es": "Palo de golf",
+   "tipo": "cuerpo a cuerpo"
+  },
+  {
+   "id": "c5",
+   "nombre": "Knife",
+   "nombre_es": "Cuchillo",
+   "tipo": "cuerpo a cuerpo"
+  },
+  {
+   "id": "c6",
+   "nombre": "Heavy-Duty Blade",
+   "nombre_es": "Hoja reforzada",
+   "tipo": "cuerpo a cuerpo"
+  },
+  {
+   "id": "c7",
+   "nombre": "Wrench",
+   "nombre_es": "Llave inglesa",
+   "tipo": "cuerpo a cuerpo"
+  },
+  {
+   "id": "c8",
+   "nombre": "Pool Cue",
+   "nombre_es": "Taco de billar",
+   "tipo": "cuerpo a cuerpo"
+  },
+  {
+   "id": "c9",
+   "nombre": "Switchblade",
+   "nombre_es": "Navaja automática",
+   "tipo": "cuerpo a cuerpo"
+  },
+  {
+   "id": "e1",
+   "nombre": "Flash Grenade",
+   "nombre_es": "Granada cegadora",
+   "tipo": "explosivo/arrojadiza"
+  },
+  {
+   "id": "e2",
+   "nombre": "Frag Grenade",
+   "nombre_es": "Granada de fragmentación",
+   "tipo": "explosivo/arrojadiza"
+  },
+  {
+   "id": "e3",
+   "nombre": "Molotov",
+   "nombre_es": "Cóctel molotov",
+   "tipo": "explosivo/arrojadiza"
+  },
+  {
+   "id": "e4",
+   "nombre": "Sticky Bomb",
+   "nombre_es": "Bomba lapa",
+   "tipo": "explosivo/arrojadiza"
+  }
+ ],
+ "variantes": [
+  {
+   "n": 1,
+   "nombre": "Mahi Nipper .38",
+   "ubicacion": null
+  },
+  {
+   "n": 2,
+   "nombre": null,
+   "ubicacion": null
+  },
+  {
+   "n": 3,
+   "nombre": "Assassin Nipper .38",
+   "ubicacion": null
+  },
+  {
+   "n": 4,
+   "nombre": "Turnt Nipper .38",
+   "ubicacion": null
+  },
+  {
+   "n": 5,
+   "nombre": null,
+   "ubicacion": null
+  },
+  {
+   "n": 6,
+   "nombre": "Gil's Kalinga .50",
+   "ubicacion": null
+  },
+  {
+   "n": 7,
+   "nombre": null,
+   "ubicacion": null
+  },
+  {
+   "n": 8,
+   "nombre": "Black Eagle Import Kalinga .50",
+   "ubicacion": null
+  },
+  {
+   "n": 9,
+   "nombre": "Sand Storm ES9",
+   "ubicacion": null
+  },
+  {
+   "n": 10,
+   "nombre": "The Guardian ES18",
+   "ubicacion": null
+  },
+  {
+   "n": 11,
+   "nombre": "Quarter Mile ES9",
+   "ubicacion": null
+  },
+  {
+   "n": 12,
+   "nombre": "NITE Raptor K17",
+   "ubicacion": null
+  },
+  {
+   "n": 13,
+   "nombre": null,
+   "ubicacion": null
+  },
+  {
+   "n": 14,
+   "nombre": "Dumpster K17 MCD",
+   "ubicacion": null
+  },
+  {
+   "n": 15,
+   "nombre": "EJ's K17",
+   "ubicacion": null
+  },
+  {
+   "n": 16,
+   "nombre": "PTT Younin$ K17",
+   "ubicacion": null
+  },
+  {
+   "n": 17,
+   "nombre": "San4San K17",
+   "ubicacion": null
+  },
+  {
+   "n": 18,
+   "nombre": null,
+   "ubicacion": null
+  },
+  {
+   "n": 19,
+   "nombre": "The Silver 1922",
+   "ubicacion": null
+  },
+  {
+   "n": 20,
+   "nombre": "Raul's 1922",
+   "ubicacion": null
+  },
+  {
+   "n": 21,
+   "nombre": null,
+   "ubicacion": null
+  },
+  {
+   "n": 22,
+   "nombre": null,
+   "ubicacion": null
+  },
+  {
+   "n": 23,
+   "nombre": null,
+   "ubicacion": null
+  },
+  {
+   "n": 24,
+   "nombre": null,
+   "ubicacion": null
+  },
+  {
+   "n": 25,
+   "nombre": null,
+   "ubicacion": null
+  },
+  {
+   "n": 26,
+   "nombre": null,
+   "ubicacion": null
+  },
+  {
+   "n": 27,
+   "nombre": "Monty's 1922",
+   "ubicacion": null
+  },
+  {
+   "n": 28,
+   "nombre": "Rogue Alpha DRX",
+   "ubicacion": null
+  },
+  {
+   "n": 29,
+   "nombre": "The Patriarch DRX",
+   "ubicacion": null
+  },
+  {
+   "n": 30,
+   "nombre": "Jack Sheepe H&L .38",
+   "ubicacion": null
+  },
+  {
+   "n": 31,
+   "nombre": "Donnie's H&L .38",
+   "ubicacion": null
+  },
+  {
+   "n": 32,
+   "nombre": "Lyle's H&L .38",
+   "ubicacion": null
+  },
+  {
+   "n": 33,
+   "nombre": "Ride Free H&L .38",
+   "ubicacion": null
+  },
+  {
+   "n": 34,
+   "nombre": null,
+   "ubicacion": null
+  },
+  {
+   "n": 35,
+   "nombre": "Iron & Oak WCR1",
+   "ubicacion": null
+  },
+  {
+   "n": 36,
+   "nombre": "Swamp Bait Akulus",
+   "ubicacion": null
+  },
+  {
+   "n": 37,
+   "nombre": "Kingfishers Akulus",
+   "ubicacion": null
+  },
+  {
+   "n": 38,
+   "nombre": "Honky Tonk Mustang .357",
+   "ubicacion": null
+  },
+  {
+   "n": 39,
+   "nombre": "Couch Potato Mustang .357",
+   "ubicacion": null
+  },
+  {
+   "n": 40,
+   "nombre": "Dazzler DW-9",
+   "ubicacion": null
+  },
+  {
+   "n": 41,
+   "nombre": "Furry DW-9",
+   "ubicacion": null
+  },
+  {
+   "n": 42,
+   "nombre": "Crabshack VF5",
+   "ubicacion": null
+  },
+  {
+   "n": 43,
+   "nombre": null,
+   "ubicacion": null
+  },
+  {
+   "n": 44,
+   "nombre": "Scrapper VF5C",
+   "ubicacion": null
+  },
+  {
+   "n": 45,
+   "nombre": "Guardia Brothers VF5",
+   "ubicacion": null
+  },
+  {
+   "n": 46,
+   "nombre": "Sprangled Vatra",
+   "ubicacion": null
+  },
+  {
+   "n": 47,
+   "nombre": null,
+   "ubicacion": null
+  },
+  {
+   "n": 48,
+   "nombre": "Chronic Vatra",
+   "ubicacion": null
+  },
+  {
+   "n": 49,
+   "nombre": "Kolt & Associates Vatra",
+   "ubicacion": null
+  },
+  {
+   "n": 50,
+   "nombre": "Neon Sunset Type 9",
+   "ubicacion": null
+  },
+  {
+   "n": 51,
+   "nombre": null,
+   "ubicacion": null
+  },
+  {
+   "n": 52,
+   "nombre": "Conspiracist Type 9",
+   "ubicacion": null
+  },
+  {
+   "n": 53,
+   "nombre": "Moneymaker W-10",
+   "ubicacion": null
+  },
+  {
+   "n": 54,
+   "nombre": "Roxy's W-10",
+   "ubicacion": null
+  },
+  {
+   "n": 55,
+   "nombre": "Bae-Luxe's W-10",
+   "ubicacion": null
+  },
+  {
+   "n": 56,
+   "nombre": "Tyrone's W-10",
+   "ubicacion": null
+  },
+  {
+   "n": 57,
+   "nombre": null,
+   "ubicacion": null
+  },
+  {
+   "n": 58,
+   "nombre": "Chromium W-10",
+   "ubicacion": null
+  },
+  {
+   "n": 59,
+   "nombre": null,
+   "ubicacion": null
+  },
+  {
+   "n": 60,
+   "nombre": "Final Chapter KVGA-12",
+   "ubicacion": null
+  },
+  {
+   "n": 61,
+   "nombre": "Unpacked Comsho 12",
+   "ubicacion": null
+  },
+  {
+   "n": 62,
+   "nombre": null,
+   "ubicacion": null
+  },
+  {
+   "n": 63,
+   "nombre": "Woodhatch Longshot",
+   "ubicacion": null
+  },
+  {
+   "n": 64,
+   "nombre": "Final Chapter Shortstraw",
+   "ubicacion": null
+  },
+  {
+   "n": 65,
+   "nombre": "Watcher Pro Moreland 850",
+   "ubicacion": null
+  },
+  {
+   "n": 66,
+   "nombre": "Basher Gorse 425",
+   "ubicacion": null
+  },
+  {
+   "n": 67,
+   "nombre": "Gutterball Moreland 850",
+   "ubicacion": null
+  },
+  {
+   "n": 68,
+   "nombre": "CPD Moreland 850",
+   "ubicacion": null
+  },
+  {
+   "n": 69,
+   "nombre": "Smuggler Gorse 425",
+   "ubicacion": null
+  },
+  {
+   "n": 70,
+   "nombre": null,
+   "ubicacion": null
+  },
+  {
+   "n": 71,
+   "nombre": "Bruiser Super400",
+   "ubicacion": null
+  },
+  {
+   "n": 72,
+   "nombre": "Hostile Super400",
+   "ubicacion": null
+  },
+  {
+   "n": 73,
+   "nombre": "Darknite Drifter",
+   "ubicacion": null
+  },
+  {
+   "n": 74,
+   "nombre": "Backdoor Hobo",
+   "ubicacion": null
+  },
+  {
+   "n": 75,
+   "nombre": null,
+   "ubicacion": null
+  },
+  {
+   "n": 76,
+   "nombre": "Marabunta Grande Hobo",
+   "ubicacion": null
+  },
+  {
+   "n": 77,
+   "nombre": "Nitepower AZ1200",
+   "ubicacion": null
+  },
+  {
+   "n": 78,
+   "nombre": "Throttler Verro",
+   "ubicacion": null
+  },
+  {
+   "n": 79,
+   "nombre": null,
+   "ubicacion": null
+  },
+  {
+   "n": 80,
+   "nombre": "Little Cuba Hind",
+   "ubicacion": null
+  },
+  {
+   "n": 81,
+   "nombre": "Drug Mule KZ-59",
+   "ubicacion": null
+  },
+  {
+   "n": 82,
+   "nombre": "Marabunta Grande KZ-59",
+   "ubicacion": null
+  },
+  {
+   "n": 83,
+   "nombre": "San4San KZ-59",
+   "ubicacion": null
+  },
+  {
+   "n": 84,
+   "nombre": "Pete's KZ-59",
+   "ubicacion": null
+  },
+  {
+   "n": 85,
+   "nombre": "Guardia Brothers FRA",
+   "ubicacion": null
+  },
+  {
+   "n": 86,
+   "nombre": "La Polilla Negra KZ-59",
+   "ubicacion": null
+  },
+  {
+   "n": 87,
+   "nombre": "Vice City Heathen",
+   "ubicacion": null
+  },
+  {
+   "n": 88,
+   "nombre": "Kingpin Heathen",
+   "ubicacion": null
+  },
+  {
+   "n": 89,
+   "nombre": "Star Sprangled 556",
+   "ubicacion": null
+  },
+  {
+   "n": 90,
+   "nombre": "Raul's CQB 556",
+   "ubicacion": null
+  },
+  {
+   "n": 91,
+   "nombre": "Raul's Heist 556",
+   "ubicacion": null
+  },
+  {
+   "n": 92,
+   "nombre": "Cockroach Xtreme 556",
+   "ubicacion": null
+  },
+  {
+   "n": 93,
+   "nombre": null,
+   "ubicacion": null
+  },
+  {
+   "n": 94,
+   "nombre": "Clunker 556",
+   "ubicacion": null
+  },
+  {
+   "n": 95,
+   "nombre": "Kolt & Associates 556",
+   "ubicacion": null
+  },
+  {
+   "n": 96,
+   "nombre": "GRX 556",
+   "ubicacion": null
+  },
+  {
+   "n": 97,
+   "nombre": "La Polilla Negra VF-G1",
+   "ubicacion": null
+  },
+  {
+   "n": 98,
+   "nombre": "Francisco's LMG 6",
+   "ubicacion": null
+  },
+  {
+   "n": 99,
+   "nombre": null,
+   "ubicacion": null
+  },
+  {
+   "n": 100,
+   "nombre": "Fincredible Laird 350",
+   "ubicacion": null
+  },
+  {
+   "n": 101,
+   "nombre": "Mister Mangrove Laird 350",
+   "ubicacion": null
+  },
+  {
+   "n": 102,
+   "nombre": "Twin's Laird 350",
+   "ubicacion": null
+  },
+  {
+   "n": 103,
+   "nombre": "Hunter's Laird 350",
+   "ubicacion": null
+  },
+  {
+   "n": 104,
+   "nombre": "Kingfishers Laird 350",
+   "ubicacion": null
+  },
+  {
+   "n": 105,
+   "nombre": null,
+   "ubicacion": null
+  },
+  {
+   "n": 106,
+   "nombre": null,
+   "ubicacion": null
+  },
+  {
+   "n": 107,
+   "nombre": "Gun Nut SMS-01",
+   "ubicacion": null
+  },
+  {
+   "n": 108,
+   "nombre": "Cruel Huntsman's SM-69",
+   "ubicacion": null
+  },
+  {
+   "n": 109,
+   "nombre": null,
+   "ubicacion": null
+  },
+  {
+   "n": 110,
+   "nombre": "Killtelligence SM-69",
+   "ubicacion": null
+  },
+  {
+   "n": 111,
+   "nombre": null,
+   "ubicacion": null
+  },
+  {
+   "n": 112,
+   "nombre": "Island Poacher FF-50",
+   "ubicacion": null
+  },
+  {
+   "n": 113,
+   "nombre": "Mossy Mediator",
+   "ubicacion": null
+  },
+  {
+   "n": 114,
+   "nombre": "Black Eagle Import M306 TMR",
+   "ubicacion": null
+  },
+  {
+   "n": 115,
+   "nombre": null,
+   "ubicacion": null
+  },
+  {
+   "n": 116,
+   "nombre": "Kingfishers W-22",
+   "ubicacion": null
+  },
+  {
+   "n": 117,
+   "nombre": "Shack Attack W-14",
+   "ubicacion": null
+  },
+  {
+   "n": 118,
+   "nombre": null,
+   "ubicacion": null
+  },
+  {
+   "n": 119,
+   "nombre": "Buntosaurus Bat",
+   "ubicacion": null
+  },
+  {
+   "n": 120,
+   "nombre": "Bae-Luxe's Bat",
+   "ubicacion": null
+  },
+  {
+   "n": 121,
+   "nombre": null,
+   "ubicacion": null
+  },
+  {
+   "n": 122,
+   "nombre": null,
+   "ubicacion": null
+  },
+  {
+   "n": 123,
+   "nombre": null,
+   "ubicacion": null
+  },
+  {
+   "n": 124,
+   "nombre": null,
+   "ubicacion": null
+  },
+  {
+   "n": 125,
+   "nombre": null,
+   "ubicacion": null
+  },
+  {
+   "n": 126,
+   "nombre": null,
+   "ubicacion": null
+  },
+  {
+   "n": 127,
+   "nombre": null,
+   "ubicacion": null
+  },
+  {
+   "n": 128,
+   "nombre": "Duval Signature ES9",
+   "ubicacion": null
+  },
+  {
+   "n": 129,
+   "nombre": "Caminos Signature K17",
+   "ubicacion": null
+  },
+  {
+   "n": 130,
+   "nombre": "Eris Fresh DSG",
+   "ubicacion": null
+  }
+ ]
+}

@@ -809,6 +809,41 @@ details.fold summary .count{font-family:var(--mono);font-size:12px;color:var(--m
   .item{grid-template-columns:22px 1fr;}
   .item .acts{grid-column:2}
 }
+
+/* ---------- Animaciones ---------- */
+:root{--ease:cubic-bezier(.2,.7,.2,1)}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes popIn{from{opacity:0;transform:translateY(8px) scale(.97)}to{opacity:1;transform:none}}
+@keyframes unveil{from{filter:blur(6px);opacity:.3}to{filter:none;opacity:1}}
+@keyframes check{0%{transform:scale(1)}40%{transform:scale(1.25)}100%{transform:scale(1)}}
+#main.enter>*{animation:fadeUp .38s var(--ease) both}
+#main.enter>*:nth-child(2){animation-delay:.04s}#main.enter>*:nth-child(3){animation-delay:.08s}#main.enter>*:nth-child(4){animation-delay:.12s}#main.enter>*:nth-child(n+5){animation-delay:.16s}
+#main.enter .grid>.card{animation:popIn .4s var(--ease) both}
+#main.enter .grid>.card:nth-child(2){animation-delay:.05s}#main.enter .grid>.card:nth-child(3){animation-delay:.1s}#main.enter .grid>.card:nth-child(4){animation-delay:.15s}#main.enter .grid>.card:nth-child(n+5){animation-delay:.2s}
+nav.tabs a{transition:color .2s,background-color .25s,border-color .25s}
+.btn{transition:border-color .2s,background-color .2s,transform .12s var(--ease),box-shadow .2s}
+.btn:hover{box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.btn:active{transform:scale(.96)}
+.card{transition:transform .2s var(--ease),box-shadow .2s}
+@media (hover:hover){.card:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(0,0,0,.10)}}
+.item{transition:background-color .25s}
+.item .name{transition:color .3s}
+.chk:checked{animation:check .3s var(--ease)}
+.bar i{transition:width .5s var(--ease)}
+.sp.revealed{animation:unveil .4s var(--ease)!important}
+.sp.hide{transition:background-color .2s}.sp.hide:hover{filter:brightness(1.05)}
+details.fold-chap>summary{list-style:none;cursor:pointer;user-select:none;-webkit-user-select:none}
+details.fold-chap>summary::-webkit-details-marker{display:none}
+details.fold-chap .chev{width:10px;height:10px;border-right:2.5px solid var(--sun);border-bottom:2.5px solid var(--sun);transform:rotate(-45deg);transition:transform .25s var(--ease);align-self:center;flex:none;margin-right:2px}
+details.fold-chap[open] .chev{transform:rotate(45deg)}
+details.fold-chap[open]>ul{animation:fadeUp .3s var(--ease)}
+details.fold-chap:not([open]){margin-bottom:6px}
+.det[open]>*:not(summary){animation:fadeUp .25s var(--ease)}
+.det summary{transition:color .2s}
+.modal{animation:fadeIn .2s ease}.modal .mbox{animation:popIn .25s var(--ease)}
+.nmedit{animation:fadeUp .22s var(--ease)}
+.leaflet-popup{animation:popIn .2s var(--ease)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 
@@ -866,14 +901,14 @@ function spoil(key,lvl,html,{inline=false,cls=""}={}){
 }
 document.addEventListener("click",e=>{const s=e.target.closest(".sp.hide");if(s){e.preventDefault();revealSp(s)}});
 document.addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.classList?.contains("hide")&&e.target.classList.contains("sp")){e.preventDefault();revealSp(e.target)}});
-function revealSp(s){revealed.add(s.dataset.sp);store.set("rev",[...revealed]);s.classList.remove("hide");s.removeAttribute("role");s.removeAttribute("aria-label")}
+function revealSp(s){revealed.add(s.dataset.sp);store.set("rev",[...revealed]);s.classList.remove("hide");s.classList.add("revealed");s.removeAttribute("role");s.removeAttribute("aria-label")}
 
 function missionDetail(m){
   const L=(t,arr,ol)=>arr&&arr.length?`<div class="dt">${t}</div><${ol?"ol":"ul"} class="steps">${arr.map(x=>`<li>${esc(subNames(x))}</li>`).join("")}</${ol?"ol":"ul"}>`:"";
   const h=L("Pasos",m.pasos,true)+L("Consejos",m.consejos)+L("Decisiones",m.decisiones)+L("Recompensas y perdibles",m.recompensas);
   return h?`<details class="det" ${m.pasos?.length?"":""}><summary>Guía paso a paso${m.pasos_fuente?` <span class="where">· según ${m.pasos_url?`<a href="${esc(m.pasos_url)}" target="_blank" rel="noopener">${esc(m.pasos_fuente)}</a>`:esc(m.pasos_fuente)}</span>`:""}</summary>${h}</details>`:"";
 }
-function subNames(t){const ms=S.data.misiones?.misiones||[];return String(t).replace(/«([^»]+)»/g,(a,n)=>{const m=ms.find(q=>q.nombre_original===n||q.nombre_original.replace(/^Optional – /,"").replace(/\s*\(.*\)$/,"")===n);return m?"«"+nm(m)+"»":a})}
+function subNames(t){const ms=S.data.misiones?.misiones||[];return String(t).replace(/«([^»]+)»/g,(a,n0)=>{const n=n0.replace(/\s*\(.*\)$/,"");const m=ms.find(q=>q.nombre_original===n||q.nombre_original.replace(/^Optional – /,"").replace(/\s*\(.*\)$/,"")===n);return m?"«"+nm(m)+"»":a})}
 function msById(id){return (S.data.misiones?.misiones||[]).find(m=>m.id===id)}
 function editName(id){
   const m=msById(id); const li=document.querySelector(`[data-editname="${id}"]`)?.closest(".body"); if(!m||!li)return;
@@ -915,13 +950,14 @@ function vHistoria(){
   const q=($("#q")?.value||"").toLowerCase();
   let h=`<h2 class="sec">Historia</h2><p class="lede">Las 109 misiones principales y 26 opcionales en orden, más 20 pasos o encargos que solo recoge PowerPyx (al final de cada capítulo). Marca las que completes. Lo que pertenece a capítulos que aún no has jugado sale oculto; las descripciones del capítulo en curso también, hasta que marques la misión.</p>
   ${cap>0?`<div class="note warn">Vas por el ${cap>5?"final":CHAPNAME[cap]}: las misiones de historia ${cap>5?"de todos los capítulos":"desde el Prólogo hasta el "+CHAPNAME[cap-1]} se muestran sin ocultar, con su descripción y sus pasos.</div>`:""}<div class="note">Títulos en castellano de las guías de <a href="https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/historia-y-misiones" target="_blank" rel="noopener">Vandal</a> (prólogo y capítulos 1–2) y <a href="https://www.3djuegosguias.com/accion/todas-misiones-principales-gta-6-como-funcionan-capitulos-campana" target="_blank" rel="noopener">3DJuegos Guías</a> (capítulos 1–5), con el original en inglés al lado. Ninguna de las dos dice que sean los títulos oficiales del juego. Una etiqueta avisa cuando el nombre sale de una sola guía, cuando las guías discrepan o cuando lo he emparejado por orden. Pulsa ✎ junto a una misión para poner tú el nombre que veas en el juego; se guarda en este dispositivo y puedes copiarlo desde «Fuentes».</div>
-  <div class="toolbar"><input class="search" id="q" type="search" placeholder="Buscar misión, lugar o personaje…" value="${esc(q)}"><label class="switch ctrl" style="color:var(--ink)" for="onlyMain"><input type="checkbox" id="onlyMain" ${store.get("onlyMain",false)?"checked":""}> Ocultar opcionales</label></div>`;
+  <div class="toolbar"><input class="search" id="q" type="search" placeholder="Buscar misión, lugar o personaje…" value="${esc(q)}"><button class="btn small" id="chapAll" type="button">Abrir o cerrar todos</button><label class="switch ctrl" style="color:var(--ink)" for="onlyMain"><input type="checkbox" id="onlyMain" ${store.get("onlyMain",false)?"checked":""}> Ocultar opcionales</label></div>`;
   const onlyMain=store.get("onlyMain",false);
   for(let c=0;c<=5;c++){
     const list=ms.filter(m=>m.capitulo===c && (!onlyMain||m.tipo==="principal"));
     const shown=list.filter(m=>!q||(m.nombre_original+" "+nm(m)+" "+(m.ubicacion_texto||"")).toLowerCase().includes(q)); if(!shown.length)continue;
     const dn=list.filter(m=>isDone(m.id)).length;
-    h+=`<section class="chap"><div class="chap-h"><h3>${CHAPNAME[c]}</h3><span class="count">${dn}/${list.length}</span><span class="bar"><i style="width:${list.length?dn/list.length*100:0}%"></i></span></div><ul class="list">`;
+    const op=q?true:store.get("chapOpen:"+c,c===Math.min(cap,5));
+    h+=`<details class="chap fold-chap" data-chap="${c}" ${op?"open":""}><summary class="chap-h"><span class="chev" aria-hidden="true"></span><h3>${CHAPNAME[c]}</h3><span class="count">${dn}/${list.length}</span><span class="bar"><i style="width:${list.length?dn/list.length*100:0}%"></i></span></summary><ul class="list">`;
     for(const m of shown){
       const d=isDone(m.id), lvlDesc=(d||c<cap)?-1:99;
       const mine_=myNames[m.id], esN=nm(m), unc=!mine_&&m.nombre_es&&m.nombre_es_estado&&!/^coinciden/.test(m.nombre_es_estado);
@@ -931,7 +967,7 @@ function vHistoria(){
       const body=((m.descripcion||det)?spoil("d"+m.id,lvlDesc,`${m.descripcion?`<p class="desc">${esc(m.descripcion)}</p>`:""}${m.ubicacion_texto?`<div class="where">Dónde: <b>${esc(m.ubicacion_texto)}</b></div>`:""}${det}`):"")+(m.conflicto_fuentes?`<div class="where">Nota de fuentes: ${esc(m.conflicto_fuentes)}</div>`:"");
       h+=`<li class="item ${d?"done":""}"><span class="num">${m.orden_gtabase??"·"}</span><div class="body">${name}<div class="meta">${meta}</div>${body}</div><div class="acts"><input type="checkbox" class="chk" data-done="${m.id}" ${d?"checked":""} aria-label="Completada: ${esc(esN)}"></div></li>`;
     }
-    h+=`</ul></section>`;
+    h+=`</ul></details>`;
   }
   return h;
 }
@@ -1148,6 +1184,7 @@ function render(keepFocus){
   let pos=null; const q=$("#q"); if(keepFocus&&q&&document.activeElement===q)pos=q.selectionStart;
   if(S.map&&r!=="mapa"){S.map.remove();S.map=null}
   main.innerHTML=VIEWS[r]();
+  if(S.lastRoute!==r){main.classList.remove("enter");void main.offsetWidth;main.classList.add("enter");S.lastRoute=r;clearTimeout(S.enterT);S.enterT=setTimeout(()=>main.classList.remove("enter"),700)}
   if(r==="mapa"){try{initMap()}catch(err){const m=$("#map");if(m)m.innerHTML=`<p class="empty" style="padding:16px;color:#fff">No se pudo cargar el mapa: ${esc(err.message)}</p>`}}
   if(pos!=null){const n=$("#q");n.focus();n.setSelectionRange(pos,pos)}
 }
@@ -1164,7 +1201,7 @@ document.addEventListener("change",e=>{
   else if(t.id==="spo"){showSp=t.checked;store.set("sp",showSp);render()}
 });
 document.addEventListener("input",e=>{if(e.target.id==="q")render(true);else if(e.target.id==="mq")searchPoints(e.target.value)});
-document.addEventListener("toggle",e=>{const d=e.target;if(d.dataset&&d.dataset.grp)store.set("open:"+d.dataset.grp,d.open)},true);
+document.addEventListener("toggle",e=>{const d=e.target;if(!d.dataset)return;if(d.dataset.grp)store.set("open:"+d.dataset.grp,d.open);if(d.dataset.chap!=null&&!$("#q")?.value)store.set("chapOpen:"+d.dataset.chap,d.open)},true);
 document.addEventListener("click",async e=>{
   const t=e.target.closest("button,[data-cnt]"); if(!t)return;
   if(t.dataset.showcats){const v=new Set(expandCats(t.dataset.showcats));setCatVis(v);store.set("view",null);location.hash="#mapa";return}
@@ -1185,6 +1222,7 @@ document.addEventListener("click",async e=>{
   else if(t.id==="pasteNames"){t.insertAdjacentHTML("afterend",`<div style="width:100%"><textarea id="namesIn" style="width:100%;height:120px;margin-top:8px" placeholder='{"m002":"Día de pesca"}'></textarea><button class="btn" id="namesLoad">Cargar</button></div>`);t.remove()}
   else if(t.id==="namesLoad"){try{const o=JSON.parse($("#namesIn").value);if(!o||typeof o!=="object"||Array.isArray(o))throw 0;for(const[k,v] of Object.entries(o))if(typeof v==="string"&&v.trim())myNames[k]=v.trim();store.set("nombres",myNames);render()}catch(err){t.textContent="El texto no es un JSON válido"}}
   else if(t.id==="ptsDel"){try{localStorage.removeItem("leonida:puntos_importados")}catch(e){}S.data.puntos=[];S.puntosImportados=false;render()}
+  else if(t.id==="chapAll"){const ds=[...document.querySelectorAll("details.fold-chap")];const open=!ds.every(d=>d.open);ds.forEach(d=>{d.open=open;store.set("chapOpen:"+d.dataset.chap,open)})}
   else if(t.id==="resetRev"){revealed=new Set();store.set("rev",[]);t.textContent="Hecho: spoilers ocultos de nuevo"}
   else if(t.id==="copyMine"){const txt=JSON.stringify(mine,null,1);try{await navigator.clipboard.writeText(txt);t.textContent="Copiado"}catch(err){t.insertAdjacentHTML("afterend",`<textarea readonly style="width:100%;height:120px;margin-top:8px">${esc(txt)}</textarea>`)}}
 });

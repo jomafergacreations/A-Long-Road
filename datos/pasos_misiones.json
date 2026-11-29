@@ -2520,6 +2520,32 @@
     "Mejora la estadística Focus.",
     "Trofeo o logro «Baited My Tackle»."
    ]
+  },
+  "Save for the Future": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-save-for-the-future-walkthrough/",
+   "pasos": [
+    "Se activa con Jason en Key Lento (Mariana County) al terminar «Buck Me». Es una cadena de metas de ahorro que dura toda la historia; la encarga la app BuckMe.",
+    "No tiene marcador en el mapa: la encuentras en la lista de misiones, desde el icono del libro del mapa.",
+    "Cuando quieras, abre BuckMe en el teléfono y pasa dinero de la cuenta corriente a la cuenta de ahorro familiar.",
+    "Cada meta cumplida desbloquea la siguiente, que aparece al avanzar en la historia."
+   ],
+   "consejos": [
+    "Las metas de 1.000.000 $ y 2.000.000 $ son opcionales; la historia no las exige.",
+    "Vandal la sitúa en el Capítulo 2, dentro de «Prepare for Vice City»."
+   ],
+   "decisiones": [
+    "Cuánto ahorras y cuándo."
+   ],
+   "recompensas": [
+    "5.000 $ ahorrados: límite de la cuenta corriente de 15.000 $.",
+    "10.000 $: límite de 100.000 $ y 20 % de descuento en los trayectos de RydeMe.",
+    "100.000 $: límite de 500.000 $ y 20 % de descuento en las compras de garaje.",
+    "500.000 $ (BuckMe Premium; el mensaje del teléfono lo llama BuckMe Black): al empezar el Capítulo 4 te lo asignan automáticamente; límite de 2.000.000 $ y 10 % de descuento en las libreas.",
+    "1.000.000 $: sin ventaja nueva.",
+    "2.000.000 $: sin ventaja nueva, pero recibes 200.000 $ de intereses.",
+    "El límite máximo de la cuenta corriente es de 2.000.000 $."
+   ]
   }
  }
 }

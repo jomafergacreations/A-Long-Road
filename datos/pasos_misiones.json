@@ -1713,6 +1713,482 @@
     "Reúnete con Giorgio en el spa.",
     "Síguelo hasta su despacho."
    ]
+  },
+  "Doggie Bag": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-doggie-bag-meet-vinny-walkthrough/",
+   "pasos": [
+    "Tras «Taking Liberties», habla con Vinny en el balcón de la piscina del ático de Tequesta Retreat.",
+    "Con Lucia, entra en el barco por el garaje abierto.",
+    "Ve por el pasillo de la izquierda para evitar al de las estanterías, abre con la Snap Gun la puerta azul del almacén (hay dinero en la sala siguiente) y noquea al trabajador.",
+    "Fuera, espera a que los guardias se alejen del puente y cruza al barco.",
+    "Sube hacia la cubierta superior abatiendo guardias y toma el ascensor.",
+    "Sigue al sudeste (puedes bajar a los pasillos inferiores para evitar guardias).",
+    "Junto a la piscina está Rocco con sus guardias: cuando se acerque, dale la galleta drogada.",
+    "Cuando se duerma, cógelo y llévalo a la zona de aterrizaje del extremo sudeste, por el borde del barco.",
+    "Sube rápido al helicóptero."
+   ],
+   "consejos": [
+    "La pistola con silenciador de Lucia lleva munición no letal: un tiro a la cabeza noquea sin matar."
+   ]
+  },
+  "VC Baby": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-vc-baby-talk-to-mattia-walkthrough/",
+   "pasos": [
+    "Tras «Taking Liberties», ve donde están sentados Kat y Mattia en el ático.",
+    "Síguelos al ascensor: Mattia te pide ayuda para irse con Kat.",
+    "Si aceptas, Lucia distrae a Dardan en el salón.",
+    "Cuando Lucia tire el móvil de Dardan a la piscina, coge el llavero del sofá.",
+    "Baja con Mattia en el montacoches al garaje de Giorgio y elige coche.",
+    "Lleva a Mattia al hospital, al noreste, en menos de 4 minutos y sin destrozar el coche.",
+    "Sigue a Mattia dentro; vuelves solo al ático."
+   ],
+   "consejos": [
+    "Llegar a tiempo al parto da una bonificación superior a «Profesional»."
+   ],
+   "decisiones": [
+    "Ayudar o no a Mattia. Si te niegas, salta del balcón, se rompe una pierna y la misión acaba en el hospital. La elección cambia una escena de los créditos."
+   ],
+   "recompensas": [
+    "PERDIBLE: si rechazas ayudar, pierdes el resto de la misión (no hay repetición)."
+   ]
+  },
+  "Operation Savage Glory": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-operation-savage-glory-walkthrough/",
+   "pasos": [
+    "Tras «Doggie Bag» y «VC Baby», reúnete con Vinny arriba en el ático.",
+    "Con Lucia, lleva la lancha al puente y coloca explosivos a ambos lados del pilar (mueve el dispositivo hasta que la luz se ponga verde).",
+    "Con Jason, vuela al carguero y, con el francotirador de munición infinita, limpia la cubierta (Kevin marca a los enemigos).",
+    "Aterriza y sigue a Rocco: corta el primer contenedor y pon explosivos dentro; pon otros en el lateral de un contenedor central; abre el último y lanza el resto.",
+    "Espera al helicóptero cubriendo las ventanas, súbete y detona el barco.",
+    "Con Lucia, noquea al de arriba del edificio de control del puente, levanta el puente, pon una carga en los controles y vuélalos.",
+    "Bucea tras Vinny, coloca explosivos bajo la embarcación y quita con el taladro los tornillos de la rejilla.",
+    "En tierra, rodea por la derecha hasta las oficinas de la Guardia Costera, elimina a los guardias en silencio y abre la persiana del garaje.",
+    "Con Jason, dispara desde el helicóptero; con Lucia, defiende la carga mientras la arrastra el camión.",
+    "Con Jason, abate al del RPG del tejado y los helicópteros; con Lucia, engancha el cable a la carga."
+   ],
+   "consejos": [
+    "Kevin avisa de peligros (red, torre, tren): al volar por la ciudad, lleva la red hacia la derecha.",
+    "En la persecución, Jason tiene lanzagranadas de munición infinita."
+   ],
+   "recompensas": [
+    "50.000 $.",
+    "Ático de Pegassi Residences.",
+    "Recuperas todas las armas, el equipo y la ropa.",
+    "Trofeo/logro «Snow Storm»."
+   ]
+  },
+  "Honest Abe": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-honest-abe-negotiate-a-deal-with-abe-walkthrough/",
+   "pasos": [
+    "Empieza al salir por primera vez del ático tras «Operation Savage Glory».",
+    "Ve al despacho de Abe en Downtown (es solo una escena).",
+    "Al salir recuperas el mundo abierto."
+   ]
+  },
+  "Unfinished Business": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-unfinished-business-walkthrough/",
+   "pasos": [
+    "Aparece sola tras «Honest Abe», sin objetivo marcado: es tiempo para cerrar asuntos pendientes.",
+    "Para avanzar, paga los 150.000 $ de «Pay Abe's Fee» por BuckMe.",
+    "Después vuelve al despacho de Abe para empezar el final con «Protective Custody»."
+   ],
+   "consejos": [
+    "Es la última ocasión de jugar libre antes del final; después vuelves a este punto para terminar misiones y coleccionables.",
+    "El bufete sugiere tener 2.000.000 $ en ahorros familiares, pero no es necesario (PowerPyx lo activó con 500.000 $)."
+   ],
+   "recompensas": [
+    "PERDIBLE: el efectivo que lleves encima se pierde al empezar el final. Mételo todo en los ahorros familiares; lo recuperas al terminar la historia."
+   ]
+  },
+  "Pay Abe's Fee (2ª)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough-chapter-5/",
+   "pasos": [
+    "Aparece tras «Honest Abe», sin objetivo marcado.",
+    "Envía 150.000 $ a Lucretia Law Group por BuckMe; se completa al momento."
+   ],
+   "consejos": [
+    "Si te falta dinero, lo más rápido es robar una cámara de banco grande (unos 3 minutos).",
+    "No la confundas con la del capítulo 4 (75.000 $)."
+   ],
+   "recompensas": [
+    "Necesaria para activar el final."
+   ]
+  },
+  "Protective Custody": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-protective-custody-walkthrough/",
+   "pasos": [
+    "Tras «Pay Abe's Fee», vuelve con Abe en Downtown (antes de entrar te pide confirmación y puedes posponerla).",
+    "Tras la escena, vuelve en coche al ático.",
+    "Con Lucia, encesta la pelota de Dardan rebotándola tres veces en las paredes, como pide Giorgio.",
+    "Con Jason, siéntate en los bancos de la esquina sureste de Panos Plaza, recoge la entrega y vuelve con Dardan.",
+    "En el furgón, Lucia rompe las esposas, dispara a los pandilleros cuando abran, coge un arma y huye hasta perderlos.",
+    "Lucia va en moto hacia el sur por la autopista. Jason, en comisaría, sale de la celda con Fitzroy y atranca la puerta de la sala de la izquierda con un armario.",
+    "Jason sube y cruza hacia el este cogiendo munición de los enemigos (solo lleva un cargador), salta por la barandilla del fondo y sigue a Fitzroy a la armería.",
+    "En la armería, coge chaleco y armas largas, dispara a los de la calle y los edificios de enfrente y despeja a los que entran cuando hieren a Fitzroy.",
+    "Con Lucia, en las afueras de Hamlet, sigue a Jason por los patios esquivando patrullas y elimina a los del almacén.",
+    "Dispara a Méndez cuando asome por el techo del vehículo, cúbrete cuando dispare y elimina a los refuerzos. Revisa los maleteros (armas, chalecos y curas) y remátalo."
+   ],
+   "recompensas": [
+    "PERDIBLE: punto de no retorno. Desde aquí las dos últimas misiones van seguidas; al acabar vuelves al momento previo para el juego libre."
+   ]
+  },
+  "The End of the Road": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-the-end-of-the-road-walkthrough/",
+   "pasos": [
+    "Empieza sola tras «Protective Custody», en Cayo Lento: es la última misión principal.",
+    "En el hangar de Brian, coge las armas, chaleco y explosivos que quieras y sal de la zona rosa.",
+    "Volando al ático, con Lucia en la torreta, abate a los enemigos de los balcones.",
+    "Jason baja y avanza hasta la oficina del fondo, donde se conecta el equipo de Cal. Lucia derriba el helicóptero enemigo y cubre a Jason desde fuera.",
+    "Jason cruza al otro lado de la planta trepando por el suelo derrumbado, sube y recoge el disco duro del despacho de Giorgio.",
+    "Lucia escapa por la grúa y salta al ático cuando cae; Jason baja por el hueco del ascensor al garaje y la ayuda a salir de los escombros.",
+    "Ya puedes cambiar entre los dos: cruza el garaje, coge armadura y sube junto al coche azul del fondo.",
+    "En el coche, acelera dando vueltas por el exterior del edificio para esquivar al helicóptero; tras el salto, dispara a sus dos ocupantes.",
+    "En la obra, entra en el ascensor y, tras las escenas, conduce a casa de Cal.",
+    "Sigue al sur hasta Fleming Key, donde tomas la decisión final. Los finales están en la sección «Finales»."
+   ],
+   "recompensas": [
+    "Se desbloquea la lista del 100 %.",
+    "Trofeo/logro de fin de historia."
+   ]
+  },
+  "Just a Scratch": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-just-a-scratch-fix-your-car-walkthrough/",
+   "pasos": [
+    "Con Jason, tras «Día de pesca»: lleva su Ganado del 70, aparcado en casa, hasta el marcador.",
+    "Habla con Joey frente al taller Coastal Auto Care y entra con el coche.",
+    "Elige la reparación completa del motor (gratis).",
+    "En Cosméticos › Repintado, elige el color que quieras."
+   ],
+   "consejos": [
+    "Si destruyes el coche, guarda y carga partida: reapareces en casa con él aparcado.",
+    "Usarás este coche todo el capítulo 1; registrar coches nuevos se desbloquea en el capítulo 2."
+   ],
+   "recompensas": [
+    "Reparación y pintura gratis.",
+    "PERDIBLE: las mejoras del coche se pierden cuando lo sustituyes más adelante."
+   ]
+  },
+  "Unwanted Attention": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-unwanted-attention-go-see-cal-walkthrough/",
+   "pasos": [
+    "Con Jason, tras «Día de pesca»: habla con Cal en la playa del norte de Cayo Lento.",
+    "Conduce con Cal al depósito de Hamlet; Cal te instala en el móvil un escáner de la radio policial.",
+    "Trepa la valla y, en la esquina del fondo, sube por los contenedores para saltar la siguiente.",
+    "El Imponte Phoenix es el deportivo rojo del fondo, enganchado a una grúa: sube a la grúa, desengánchalo y pasa rápido al Phoenix.",
+    "Ponte frente a la verja y espera a que se abra: la policía te verá igualmente.",
+    "Escapa de la zona de búsqueda (curvas, campo a través y rectas a fondo).",
+    "Repinta el Phoenix en el Pay 'n' Spray de Hamlet y déjalo en el garaje marcado; coge los 150 $ que dejó Brian en la trastienda.",
+    "Ponte gorra y gafas desde la rueda de objetos para que te reconozcan menos y compra ropa en la tienda de al lado."
+   ],
+   "consejos": [
+    "Los guardias noqueados alertan a la policía: mejor en sigilo.",
+    "Escanea vehículos con WAiNK: hacen falta 200 de los 277 modelos base para el 100 %.",
+    "Cambiar de ropa o de coche, o agacharte al volante, baja el reconocimiento (indicador rojo)."
+   ],
+   "recompensas": [
+    "Escáner de la radio policial.",
+    "150 $."
+   ]
+  },
+  "Hey Arnold!": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-hey-arnold-meet-brian-walkthrough/",
+   "pasos": [
+    "Con Jason, unos minutos después de «Fontanería»: Brian llama. Habla con él en el bar de la piscina, al sur de Cayo Lento.",
+    "Sube a su coche y recoge a Cal en la licorería cercana.",
+    "Ve a la zona de búsqueda rosa del sur, en Maroon Key: en la primera a la izquierda está Arnold. La reunión se tuerce.",
+    "Persigue a Arnold en coche mientras sus hombres disparan desde motos (puedes disparar conduciendo y ralentizar el tiempo); hay saltos por las rampas del puente.",
+    "Cuando deje el coche, alcánzalo a pie en los muelles.",
+    "Arnold se rinde: decide si lo matas o lo dejas ir."
+   ],
+   "consejos": [
+    "Los saltos acrobáticos completados quedan marcados en el mapa."
+   ],
+   "decisiones": [
+    "Matarlo o dejarlo ir da igual: Arnold desaparece del juego. Si lo dejas, se va nadando."
+   ]
+  },
+  "Get Shirley's Rum": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough/",
+   "pasos": [
+    "Con Jason, tras «Equípate», «Costes de laboratorio», «Es solo un rasguño» y «Atención no deseada»: Shirley, la vecina, te llama al pasar por su casa camino de «Fontanería». Acepta ir a por su ron.",
+    "Ve a Three Sheets Liquor, al sur.",
+    "Pídele al dependiente el ron de Shirley.",
+    "Opcional: pregunta por los ruidos de pájaros del fondo; se marca un tráfico ilegal de animales exóticos para más adelante.",
+    "Lleva el ron a Shirley."
+   ],
+   "recompensas": [
+    "Mejora de «Concentración» y de calificación «Profesional».",
+    "PERDIBLE: solo en el capítulo 1; desaparece al empezar «Trampa para turistas». No cuenta para trofeos ni para el 100 %."
+   ]
+  },
+  "Steal the Scooter": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-steal-the-scooter-walkthrough/",
+   "pasos": [
+    "Con Jason, unos días después del ron: Shirley te pide robar la silla motorizada de su vecina Peggy.",
+    "Ve a casa de Peggy, detrás de la de Shirley, al otro lado del agua (nadando o por carretera).",
+    "La silla está en la entrada, junto a las escaleras.",
+    "Peggy sale a gritarte, pero no ve bien: miéntele o súbete sin más.",
+    "Vuelve por la carretera a casa de Shirley (Peggy te persigue y se cae) y mete la silla en el porche."
+   ],
+   "recompensas": [
+    "PERDIBLE: solo en el capítulo 1; desaparece al empezar «Trampa para turistas»."
+   ]
+  },
+  "Island Dreams": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-island-dreams-work-for-kenton-walkthrough/",
+   "pasos": [
+    "Con Jason, tras «¡Oye, Arnold!»: habla con Kenton Rees en su tienda Island Dreams, junto a la playa. Se apuntan tres chicos de una despedida de soltero.",
+    "Lleva el barco al punto marcado del Atlántico.",
+    "Ponte el equipo de buceo amarillo de la popa y salta al agua.",
+    "Bucea por la fosa hasta el pecio, con los chicos detrás.",
+    "Saca el detector de metales y recorre la zona rosa hasta que la luz pase de rojo a verde: hay tres cofres dorados en el fondo, fuera del pecio.",
+    "Dobbs se queda atrapado en una rejilla: levántala y vuelve hacia el barco con el arpón equipado.",
+    "Cuando aparezca el tiburón, dispárale dos veces para ahuyentarlo.",
+    "Escolta a los chicos hasta el barco."
+   ],
+   "consejos": [
+    "Mantén el botón de estudiar cerca de los peces: el 100 % pide estudiar 100 de 255 animales."
+   ],
+   "decisiones": [
+    "Si no disparas al tiburón, se come a Dobbs. Solo cambian diálogos."
+   ],
+   "recompensas": [
+    "400 $."
+   ]
+  },
+  "Feng Shui": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-feng-shui-meet-cal-walkthrough/",
+   "pasos": [
+    "Con Jason, tras «Island Dreams»: empieza al entrar en casa.",
+    "Coge cerveza de la nevera y siéntate con Cal, que quiere mover los muebles antes de que llegue Lucia.",
+    "Mueve con él la tele, la mesa de centro, el sofá y el sillón.",
+    "Juega a Tenebrae Lux (intenta subir la colina tras la puerta de la derecha) y a Street Trash III; ninguno se puede ganar.",
+    "Por la mañana llaman de la prisión: Lucia sale en libertad."
+   ]
+  },
+  "What's in the Bag?": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-whats-in-the-bag-walkthrough/",
+   "pasos": [
+    "Primera misión del capítulo 2, tras «Hora del alta»: Jason despierta en el Starlet Motel (Kelly County), donde se esconden de la policía. Méndez les echa la culpa en las noticias.",
+    "Mira la estatuilla de la bolsa y dale la vuelta para leer la nota de debajo.",
+    "Mira el disco duro: no tienen ordenador para conectarlo."
+   ],
+   "recompensas": [
+    "Trofeo de bronce «Paradise Lost» (por terminar el capítulo 1).",
+    "Ya puedes jugar con Lucia en el mundo abierto."
+   ]
+  },
+  "Play Nurse": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-take-care-of-jason-walkthrough/",
+   "pasos": [
+    "Con Lucia, en el Starlet Motel; sin marcador propio (aparece en Mapa › Historia como «Take Care of Jason»).",
+    "Vuelve cada día al motel a ver a Jason; tras varias visitas hay una escena en la que Lucia lo cuida.",
+    "No se puede fallar: se completa sola al avanzar el capítulo 2, después de «Desayuno turbulento»."
+   ],
+   "recompensas": [
+    "Mejora la relación."
+   ]
+  },
+  "Overnight Charges": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-overnight-charges-see-linda-the-manager-walkthrough/",
+   "pasos": [
+    "Con Lucia, tras «¿Qué hay en la bolsa?»: sal de la habitación y entra en la recepción, a la izquierda.",
+    "Habla con Linda, la gerente, que exige pagar la habitación ya."
+   ],
+   "consejos": [
+    "Si Jason compró el collar en «De vuelta a casa», Lucia lo deja como garantía (no se puede evitar); lo recuperas al pagar más tarde.",
+    "Mira el mapa de la pared para desbloquear Port Gellhorn en el mapa."
+   ]
+  },
+  "Just Moved In": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-just-moved-in-walkthrough/",
+   "pasos": [
+    "Con Lucia, justo después de «¿Qué hay en la bolsa?».",
+    "Entra en la Alpha Convenience Store de la gasolinera de enfrente.",
+    "Coge los 8 artículos marcados: refresco, barritas de proteínas, fruta, sopa, gasas, pañuelos, cortapelos y neceser de maquillaje (se pagan al cogerlos).",
+    "Vuelve a la habitación."
+   ],
+   "recompensas": [
+    "Mejora la relación."
+   ]
+  },
+  "Girls' Trip": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-girls-trip-find-painkillers-walkthrough/",
+   "pasos": [
+    "Con Lucia, tras «Overnight Charges» y «Recién mudados»: hay que conseguir calmantes para Jason.",
+    "Habla con Zach, que fisgonea por las ventanas: te manda a Vicki, en la habitación 10.",
+    "Paga 50 $ a Vicki por unas pastillas y llévaselas a Jason: son Zombix normales, no calmantes.",
+    "Vuelve a la 10 y reduce a Vicki, que acepta ayudarte con un conocido.",
+    "Ve en su coche a Port Gellhorn; parad en el club Delights, donde cobra de Frankie Delight.",
+    "Busca a Dunk, su camello: ni en su caravana ni en el astillero; está vendiendo en el lavadero de coches.",
+    "En el lavadero, Dunk se escapa y te deja con los Kolts.",
+    "Persíguelo hasta una granja donde se estrella. Ya no tiene calmantes, pero su proveedor, «Doctor Bill», sí."
+   ],
+   "decisiones": [
+    "Con los Kolts, elige calmar los ánimos dos veces: evitas la pelea y ganas reputación profesional (recomendado)."
+   ],
+   "recompensas": [
+    "Vicki te devuelve los 50 $ por BuckMe."
+   ]
+  },
+  "Pick Up a Gun": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-pick-up-a-gun-walkthrough/",
+   "pasos": [
+    "Opcional, con Lucia, tras «Viaje de chicas».",
+    "Entra en Gellhorn Outfitters (Ammu-Nation de Port Gellhorn).",
+    "Compra un arma o saca una de las tuyas del armero verde."
+   ],
+   "consejos": [
+    "El 100 % pide 100 misiones opcionales."
+   ]
+  },
+  "Moses": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-moses-take-a-vehicle-to-moses-walkthrough/",
+   "pasos": [
+    "Con Lucia, tras «Viaje de chicas»: lleva un coche al garaje de Moses en Port Gellhorn.",
+    "En el patio trasero hay 3 vehículos: escanéalos con WAiNK para ver si llevan rastreador (ninguno, estándar o avanzado).",
+    "Coge la Slim Jim, que abre coches sin que salte la alarma, y úsala en el Montagne XL moviendo el stick hasta que la barra se ponga rosa.",
+    "Vuelve con Moses: si tu coche no tiene rastreador, cámbiale el color y regístralo; si lo tiene, busca otro.",
+    "Si no llevas uno válido, escanea coches en la avenida principal de Port Gellhorn (Moses no acepta los robados demasiado cerca de su garaje).",
+    "Elige color y pulsa «Registrar» para que sea el coche personal de Lucia."
+   ],
+   "consejos": [
+    "Rastreador estándar: avisa a la policía en el lugar del robo. Avanzado: llama a la policía si conduces despacio (necesitarás el clonador de llaves del capítulo 3).",
+    "Vender a Moses coches sin rastreador es ahora la forma más rápida de ganar dinero (el garaje cierra 1–2 minutos tras cada venta)."
+   ],
+   "recompensas": [
+    "Slim Jim.",
+    "App Scooter Bros: te traen tu coche personal donde estés.",
+    "Coche registrado gratis para Lucia."
+   ]
+  },
+  "New Look": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-new-look-walkthrough/",
+   "pasos": [
+    "Con Lucia, tras «Viaje de chicas».",
+    "Ve a la peluquería Pearl House de Port Gellhorn y compra cualquier peinado."
+   ],
+   "consejos": [
+    "Si te falta dinero, atraca a alguien o vacía la caja de otra tienda."
+   ]
+  },
+  "How Do I Look?": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-how-do-i-look-walkthrough/",
+   "pasos": [
+    "Con Lucia, tras «Viaje de chicas».",
+    "En Bargain World, al sur de Port Gellhorn, compra una prenda de arriba y un pantalón o pantalón corto."
+   ]
+  },
+  "Got Pills?": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-painkiller-supplier-walkthrough/",
+   "pasos": [
+    "Misión de espera con Lucia tras «Viaje de chicas» (PowerPyx la llama «Painkiller Supplier»); sin marcador.",
+    "Sigue con otras misiones («Hazte con un arma», «Moses», «Cambio de imagen», «¿Qué tal estoy?», «Persiguiendo ambulancias»): Dunk llama a los pocos días.",
+    "Tras su llamada pasa a llamarse «Dunk Will Be in Touch»; con la segunda llamada empieza «Donde las Dunk, las toman»."
+   ]
+  },
+  "Daily Driver": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-daily-driver-steal-the-crawler-for-moses-walkthrough/",
+   "pasos": [
+    "Con Lucia, poco después de «Moses»: te manda la foto de un Canis Crawler del 82 de unos clientes que no le pagaron.",
+    "Busca el jeep blanco en la zona marcada, junto al antiguo edificio de Trader's Union. Hay enemigos: elimínalos o corre al coche.",
+    "Llévalo al garaje de Moses."
+   ],
+   "recompensas": [
+    "1.250 $ (+500 $ si llega en buen estado).",
+    "Moses te regala el garaje de Port Gellhorn.",
+    "App Vice City Real Estate para comprar garajes."
+   ]
+  },
+  "Ambulance Chaser": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-ambulance-chaser-move-the-ambulance-walkthrough/",
+   "pasos": [
+    "Con Lucia, al salir por primera vez de la habitación tras «¿Qué hay en la bolsa?».",
+    "La ambulancia está en un granero al este del motel: sube por las escaleras de detrás. Unos adictos se la están llevando.",
+    "Coge el quad del granero y persigue la ambulancia sin estrellarte; se para sola al chocar con un árbol al sur.",
+    "Coge el bidón rojo de detrás de la ambulancia y rocíala de gasolina.",
+    "Prende la gasolina (o lanza el bidón y dispárale).",
+    "La explosión avisa a la policía: vete de inmediato."
+   ]
+  },
+  "Slam Dunk": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-slam-dunk-walkthrough/",
+   "pasos": [
+    "Con Lucia, tras la segunda llamada de Dunk: empieza en su caravana de Port Gellhorn.",
+    "Esperad al Dr. Bill detrás de un contenedor junto a la tienda; Dunk lo obliga a punta de pistola a subir al coche. Bill trataba antes con los Kolts.",
+    "Conduce al muelle de los Kolts y sigue al que camina delante del coche. Al ver a Bill, sospechan y disparan: da marcha atrás y despístalos.",
+    "Bill llama a Declan, su contacto, salta del coche y se desmaya: recógelo (va al maletero).",
+    "Ve a la pista de aterrizaje al suroeste de Port Gellhorn. Los Kolts matan a Bill y van a por ti.",
+    "Acaba con todos (algunos dentro de los edificios), siempre a cubierto; en el edificio central, Dunk coge las pastillas.",
+    "Vuelve a la caravana de Dunk; Lucia lleva los calmantes a Jason."
+   ],
+   "consejos": [
+    "Cúrate con Zombix si te hace falta."
+   ],
+   "recompensas": [
+    "Dunk pasa a ser perista.",
+    "Al día siguiente te manda 1.700 $ por BuckMe y marca 2 sitios para robar.",
+    "Unos 1.000 $ si registras el cuerpo de Bill."
+   ]
+  },
+  "Breakfast Run": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-breakfast-run-check-on-jason-walkthrough/",
+   "pasos": [
+    "Con Lucia, tras «Donde las Dunk, las toman» y la llamada de Jason (medio día de juego).",
+    "Una escena adelanta el tiempo hasta que Jason se recupera. Empezáis a atracar tiendas: primero Hank's Waffles.",
+    "Encañona al personal, amenázalos y coge el dinero del mostrador (tienes 1 minuto, de sobra).",
+    "Repite en la licorería y en la tienda de segunda mano; Jason y Lucia atracan dos más.",
+    "Huye de la policía con dos estrellas; los caminos de tierra ayudan.",
+    "Por la mañana, Vicki viene a por su portátil y empieza «Pausa para el café»."
+   ],
+   "recompensas": [
+    "Trofeo de bronce «Trust».",
+    "Coche personal para los dos.",
+    "Jason vuelve a ser jugable."
+   ]
+  },
+  "Coffee Break": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-coffee-break-walkthrough/",
+   "pasos": [
+    "Con los dos, justo después de «Desayuno turbulento», al aparecer fuera del motel.",
+    "Ve a la cocina del motel (esquina sur); por el camino, Wyman te recomienda el Mud Club.",
+    "Compra un café a Lucia en la máquina (2 $): planean mudarse a Vice City con Dre'Quan, amigo de Jason del instituto.",
+    "Se marcan a la vez «Paletos sobre ruedas», «Atraca empeños Avery», «Atraca la bolera Kingpin» y «Recupera el coche de Lucía», en el orden que quieras.",
+    "Interactúa con tu compañero para desbloquear el cambio de personaje y las órdenes."
+   ],
+   "recompensas": [
+    "Puedes cambiar libremente entre Jason y Lucia."
+   ]
   }
  }
 }

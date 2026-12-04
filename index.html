@@ -1124,7 +1124,26 @@ function editName(id){
 document.addEventListener("click",e=>{const b=e.target.closest("[data-pick]");if(b){const i=$("#nmin");if(i){i.value=b.dataset.pick;i.focus()}}});
 document.addEventListener("keydown",e=>{if(e.target.id==="nmin"&&e.key==="Enter"){e.preventDefault();document.querySelector("[data-savename]")?.click()}else if(e.key==="Escape"&&$("#modal"))closeModal()});
 function prevMain(v){return (S.data.misiones?.misiones||[]).filter(m=>m.tipo==="principal"&&m.capitulo<v)}
-function tickPrev(v){let n=0;prevMain(v).forEach(m=>{if(!done[m.id]){done[m.id]=1;n++}});if(n)store.set("done",done);return n}
+function tickPrev(v){if(!S.data.misiones)return 0;let n=0;prevMain(v).forEach(m=>{if(!done[m.id]){done[m.id]=1;n++}});if(n)store.set("done",done);store.set("capAplicado",v);return n}
+// Al abrir la app: si el capítulo guardado aún no se ha aplicado (p. ej. se eligió antes de la v10), marca ya las principales anteriores
+function syncCap(){if(S.data.misiones&&store.get("capAplicado",-1)!==cap)tickPrev(cap)}
+/* ---------- Modo reset ---------- */
+function resetCard(){return `<div class="card" style="margin-bottom:16px"><div class="k">Restablecer</div><p class="where" style="margin:0">Si lo marcado no cuadra con el capítulo por el que vas, arréglalo aquí. Antes de borrar nada puedes guardar una copia con «Copiar todo mi progreso» en <a href="#fuentes">Fuentes y ajustes</a>.</p>
+  <div class="toolbar" style="margin:8px 0 0">${cap>0?`<button class="btn" id="rsCap">Marcar lo anterior al ${esc(cap>5?"final":CHAPNAME[cap])}</button>`:""}<button class="btn" id="rsHist">Borrar el progreso de la historia</button><button class="btn" id="rsAll">Borrar todo mi progreso</button></div></div>`}
+function askReset(tipo){
+  const capTxt=cap>5?"todos los capítulos":(cap===0?"":"del Prólogo al "+CHAPNAME[cap-1]);
+  const T={cap:["¿Marcar las misiones anteriores?",`Se marcarán como completadas las <b>${prevMain(cap).filter(m=>!done[m.id]).length}</b> misiones principales ${esc(capTxt)} que aún no lo estaban. Las opcionales y lo demás no se tocan.`,"Marcar"],
+    hist:["¿Borrar el progreso de la historia?","Se desmarcarán <b>todas</b> las misiones de Historia y de Opcionales. El capítulo, los trofeos, las secundarias, las armas y lo demás se quedan como están.","Borrar historia"],
+    all:["¿Borrar todo tu progreso?","Se borrará todo lo que has marcado (misiones, secundarias, trofeos, trucos, armas, vehículos, coleccionables y eventos), los contadores, los favoritos, los spoilers destapados y el capítulo, que vuelve al Prólogo. Se conservan tus marcadores del mapa, los nombres que hayas editado, los puntos importados y el tema. <b>No se puede deshacer.</b>","Borrar todo"]}[tipo];
+  const opt=tipo!=="cap"&&cap>0?`<label class="ctrl" style="white-space:normal;margin:0 0 12px;color:var(--text)"><input type="checkbox" id="rsRe" ${tipo==="hist"?"checked":""}> Después, marcar las principales ${esc(capTxt)}${tipo==="all"?" y mantener el capítulo":""}</label>`:"";
+  document.body.insertAdjacentHTML("beforeend",`<div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="mdt"><div class="mbox"><h3 id="mdt">${T[0]}</h3><p>${T[1]}</p>${opt}<div class="toolbar" style="justify-content:flex-end;margin:0"><button class="btn" id="capNo">Cancelar</button><button class="btn primary" id="rsOk" data-t="${tipo}">${T[2]}</button></div></div></div>`);$("#capNo").focus()}
+function doReset(tipo,re){
+  if(tipo==="hist"){(S.data.misiones?.misiones||[]).forEach(m=>{delete done[m.id]});store.set("done",done)}
+  else if(tipo==="all"){const keep=new Set(["leonida:mine","leonida:nombres","leonida:puntos_importados","leonida:tema","leonida:modoAuto"]);if(re)keep.add("leonida:cap");
+    const ks=[];for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k.startsWith("leonida:")&&!keep.has(k))ks.push(k)}ks.forEach(k=>localStorage.removeItem(k));
+    done={};revealed=new Set();forced=new Set();favs={};showSp=false;if(!re)cap=0;$("#cap").value=String(cap);pintaSpo()}
+  if(tipo==="cap"||re)tickPrev(cap);else store.set("capAplicado",cap);
+  closeModal();render()}
 function askCap(v){
   const to=v>5?"el final":"el "+CHAPNAME[v], upto=v>5?"de todos los capítulos":(v===1?"del Prólogo":"desde el Prólogo hasta el "+CHAPNAME[v-1]);
   document.body.insertAdjacentHTML("beforeend",`<div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="mdt"><div class="mbox"><h3 id="mdt">¿Vas por ${esc(to)}?</h3><p>Si sigues, la guía mostrará <b>sin ocultar</b> las misiones de historia ${esc(upto)}: nombres, descripciones, pasos, golpes y contenido relacionado.${v<=5?` Del ${esc(CHAPNAME[v])} solo se verán los nombres de las misiones; sus descripciones seguirán ocultas hasta que las marques como completadas.`:""}${(n=>n?` Además se marcarán como completadas las <b>${n}</b> misiones principales ${esc(upto)} que aún no lo estaban (las opcionales no se tocan).`:"")(prevMain(v).filter(m=>!done[m.id]).length)}</p><div class="toolbar" style="margin:12px 0 0;justify-content:flex-end"><button class="btn" id="capNo">Cancelar</button><button class="btn primary" id="capOk" data-v="${v}">Mostrar y continuar</button></div></div></div>`);
@@ -1300,7 +1319,7 @@ function vFuentes(){
   <div class="card" style="margin-bottom:16px"><div class="k">Mapa oficial</div><h4>${esc(M?.titulo_oficial)}</h4><p class="desc">Imagen publicada por Rockstar Games en <a href="https://www.rockstargames.com/VI/media" target="_blank" rel="noopener">rockstargames.com/VI/media</a> (2.805 × 3.840 px). © Rockstar Games / Take-Two Interactive. Se usa aquí para uso personal y no comercial.</p><p class="where">Cuadrícula de referencia del propio mapa: columnas 1–9, filas A–M.</p><p class="desc">Ubicaciones: ${(S.data.puntos||[]).length.toLocaleString("es-ES")} puntos del <a href="https://www.gtabase.com/gta-6/map/" target="_blank" rel="noopener">mapa interactivo de GTABase</a> (© GTABase), copiados el 29/11/2026 solo para uso privado. Se han trasladado al mapa oficial con una transformación afín calculada superponiendo la silueta de tierra de ambos mapas; a la escala del mapa, el desfase debería quedarse en unas decenas de metros del juego.</p></div>
   <div class="card" style="margin-bottom:16px"><div class="k">Ubicaciones privadas</div><p class="desc">${S.puntosImportados?`Tienes ${(S.data.puntos||[]).length.toLocaleString("es-ES")} puntos importados en este dispositivo.`:(S.data.puntos||[]).length?"Los puntos vienen incluidos en esta copia de la app.":"Esta copia no incluye los puntos de GTABase. Importa tu archivo privado <b>puntos.json</b> para verlos en el mapa; se guarda solo en este dispositivo."}</p><div class="toolbar" style="margin:8px 0 0"><label class="btn">Importar puntos.json<input type="file" id="ptsFile" accept=".json,application/json" hidden></label>${S.puntosImportados?'<button class="btn" id="ptsDel">Borrar puntos importados</button>':""}</div></div>
   <div class="tw"><table class="t"><thead><tr><th>Fuente</th><th>Nota</th></tr></thead><tbody>${(Fs?.fuentes||[]).map(f=>`<tr><td><a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.id)}</a></td><td>${esc(f.nota)}</td></tr>`).join("")}</tbody></table></div>
-  <div class="card" style="margin-bottom:16px"><div class="k">Apariencia</div>${selTema()}</div>
+  <div class="card" style="margin-bottom:16px"><div class="k">Apariencia</div>${selTema()}</div>${resetCard()}
   <p class="where">Guía no oficial. No está afiliada a Rockstar Games ni a GTABase. Datos recopilados el 29/11/2026.</p>
   <div class="toolbar" style="margin-top:16px"><button class="btn" id="resetRev">Volver a ocultar todos los spoilers</button><button class="btn" id="copyAll">Copiar todo mi progreso</button><button class="btn" id="pasteAll">Restaurar progreso</button><button class="btn" id="copyMine">Copiar mis marcadores (JSON)</button><button class="btn" id="copyNames">Copiar mis nombres de misiones (JSON)</button><button class="btn" id="pasteNames">Pegar nombres guardados</button></div><p class="where">Has editado ${Object.keys(myNames).length} nombres de misiones.</p>`;
 }
@@ -1352,7 +1371,7 @@ function vInicio(){
   <p class="where" style="margin-top:16px">El progreso se guarda solo en este dispositivo. Puedes copiarlo desde <a href="#fuentes">Fuentes y ajustes</a>.</p>`;
 }
 function vMas(){
-  return `<h2 class="sec">Ajustes rápidos</h2>${ajustesRapidos()}<h2 class="sec">Todas las secciones</h2><div class="tiles">${SECS.map(s=>`<a class="tile" href="#${s[0]}">${esc(s[1])}<small>${esc(s[2])}</small></a>`).join("")}</div>`;
+  return `<h2 class="sec">Ajustes rápidos</h2>${ajustesRapidos()}${resetCard()}<h2 class="sec">Todas las secciones</h2><div class="tiles">${SECS.map(s=>`<a class="tile" href="#${s[0]}">${esc(s[1])}<small>${esc(s[2])}</small></a>`).join("")}</div>`;
 }
 
 /* ---------- Trofeos ---------- */
@@ -1597,7 +1616,7 @@ document.addEventListener("change",e=>{
   else if(t.id==="hideFound"){store.set("hideFound",t.checked);drawLayers()}
   else if(t.id==="onlyMain"){store.set("onlyMain",t.checked);render()}
   else if(t.id==="armOrd"){store.set("armOrd",t.value);render()}
-  else if(t.id==="cap"){const v=+t.value; if(v>cap&&!showSp){t.value=String(cap);askCap(v)}else{if(v>cap)tickPrev(v);cap=v;store.set("cap",cap);render()}}
+  else if(t.id==="cap"){const v=+t.value; if(v>cap&&!showSp){t.value=String(cap);askCap(v)}else{if(v>cap)tickPrev(v);else store.set("capAplicado",v);cap=v;store.set("cap",cap);render()}}
   else if(t.id==="modoAuto"){modoAuto=t.checked;store.set("modoAuto",modoAuto);render()}
   else if(t.id==="ptsFile"&&t.files[0]){t.files[0].text().then(txt=>{const a=JSON.parse(txt);if(!Array.isArray(a)||!Array.isArray(a[0]))throw 0;store.set("puntos_importados",a);if(store.get("puntos_importados",null)==null)throw new Error("sin espacio");S.data.puntos=a;S.puntosImportados=true;render()}).catch(err=>alertBox("No se pudo importar: el archivo no es un puntos.json válido o no hay espacio en el navegador."))}
 });
@@ -1631,6 +1650,10 @@ document.addEventListener("click",async e=>{
   else if(t.id==="capOk"){cap=+t.dataset.v;tickPrev(cap);store.set("cap",cap);$("#cap").value=String(cap);closeModal();render()}
   else if(t.id==="capNo"){closeModal()}
   else if(t.id==="spo"||t.id==="spoToggle"){if(showSp){showSp=false;store.set("sp",false);pintaSpo();render()}else askSpo()}
+  else if(t.id==="rsCap")askReset("cap");
+  else if(t.id==="rsHist")askReset("hist");
+  else if(t.id==="rsAll")askReset("all");
+  else if(t.id==="rsOk")doReset(t.dataset.t,!!$("#rsRe")?.checked);
   else if(t.id==="spoOk"){showSp=true;store.set("sp",true);closeModal();pintaSpo();render()}
   else if(t.dataset.tema){tema=t.dataset.tema;store.set("tema",tema);aplicarTema();render()}
   else if(t.id==="copyNames"){const txt=JSON.stringify(myNames,null,1);try{await navigator.clipboard.writeText(txt);t.textContent="Copiado"}catch(err){t.insertAdjacentHTML("afterend",`<textarea readonly style="width:100%;height:120px;margin-top:8px">${esc(txt)}</textarea>`)}}
@@ -1647,7 +1670,7 @@ document.addEventListener("click",async e=>{
 (async function(){
   $("#cap").value=String(cap); pintaSpo();
   S.route=(location.hash||"#inicio").slice(1); render();
-  await load(); render();
+  await load(); syncCap(); render();
 })();
 </script>
 

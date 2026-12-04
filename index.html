@@ -961,7 +961,7 @@ const ROWY=[205,455,745,1040,1330,1625,1915,2210,2500,2790,3085,3375,3640];
 const ROWS="ABCDEFGHIJKLM";
 const FRAME={x0:92,x1:2713,y0:92,y1:3748};
 const GB="https://www.gtabase.com/gta-6/map/?feature=";
-const TABS=[["inicio","Inicio"],["mapa","Mapa"],["historia","Historia"],["opcionales","Opcionales"],["golpes","Golpes"],["secundarias","Extraños y locos"],["actividades","100 %"],["trofeos","Trofeos"],["trucos","Trucos"],["dinero","Dinero"],["eventos","Eventos"],["armas","Armas"],["vehiculos","Vehículos"],["personajes","Personajes"],["finales","Finales"],["fuentes","Fuentes"]];
+const TABS=[["inicio","Inicio"],["mapa","Mapa"],["historia","Historia"],["opcionales","Opcionales"],["golpes","Golpes"],["secundarias","Extraños y locos"],["actividades","100 %"],["trofeos","Trofeos"],["trucos","Trucos"],["dinero","Dinero"],["eventos","Eventos"],["armas","Armas"],["vehiculos","Vehículos"],["personajes","Personajes"],["finales","Finales"],["fuentes","Fuentes"],["actualizar","Actualizar"]];
 const ICO={inicio:'<path d="M3 11 12 3l9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',mapa:'<path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2zM9 4v14M15 6v14"/>',historia:'<path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h11"/>',trucos:'<path d="M6 9h4M8 7v4M15 9h.01M18 11h.01M7 5h10a5 5 0 0 1 5 5v1a5 5 0 0 1-9 3h-2a5 5 0 0 1-9-3v-1a5 5 0 0 1 5-5z"/>',mas:'<path d="M4 6h16M4 12h16M4 18h16"/>'};
 const BNAV=[["inicio","Inicio"],["mapa","Mapa"],["historia","Historia"],["trucos","Trucos"],["mas","Más"]];
 const CHAPNAME=["Prólogo","Capítulo 1","Capítulo 2","Capítulo 3","Capítulo 4","Capítulo 5"];
@@ -1259,7 +1259,7 @@ function progreso(){
   const P=k=>r.find(x=>x.k===k).p, global=Math.round((P("historia")+P("secundarias")+P("actividades")+P("trofeos"))/4);
   return {r,global};
 }
-const SECS=[["mapa","Mapa","Ubicaciones sobre el mapa oficial"],["historia","Historia","Trama principal con pasos"],["opcionales","Opcionales","Opcionales y encargos"],["golpes","Golpes","Los dos grandes golpes"],["secundarias","Extraños y locos","Misiones secundarias"],["actividades","100 %","Lista de compleción"],["trofeos","Trofeos","Los 55 y la hoja de ruta"],["trucos","Trucos","Los 61 códigos"],["dinero","Dinero","Cómo ganarlo por capítulo"],["eventos","Eventos","Eventos aleatorios"],["armas","Armas","Precios y variantes"],["vehiculos","Vehículos","Escaneo y los más rápidos"],["personajes","Personajes","Quién es quién"],["finales","Finales","Con spoilers"],["fuentes","Fuentes y ajustes","Copias, importación y créditos"]];
+const SECS=[["mapa","Mapa","Ubicaciones sobre el mapa oficial"],["historia","Historia","Trama principal con pasos"],["opcionales","Opcionales","Opcionales y encargos"],["golpes","Golpes","Los dos grandes golpes"],["secundarias","Extraños y locos","Misiones secundarias"],["actividades","100 %","Lista de compleción"],["trofeos","Trofeos","Los 55 y la hoja de ruta"],["trucos","Trucos","Los 61 códigos"],["dinero","Dinero","Cómo ganarlo por capítulo"],["eventos","Eventos","Eventos aleatorios"],["armas","Armas","Precios y variantes"],["vehiculos","Vehículos","Escaneo y los más rápidos"],["personajes","Personajes","Quién es quién"],["finales","Finales","Con spoilers"],["fuentes","Fuentes y ajustes","Copias, importación y créditos"],["actualizar","Actualizar la app","Cargar la última versión"]];
 function vInicio(){
   const {r,global}=progreso(); const last=store.get("last",null); const sec=SECS.find(s=>s[0]===last);
   const F=Object.entries(favs).sort((a,b)=>(b[1].f||0)-(a[1].f||0));
@@ -1438,8 +1438,60 @@ function finishPlace(x,y){
   store.set("mine",mine); S.placing=null; $("#placing").hidden=true; drawLayers();
 }
 
+/* ---------- Actualizaciones ---------- */
+const SWOK="serviceWorker" in navigator && location.protocol!=="file:";
+async function swReg(){try{return SWOK?await navigator.serviceWorker.getRegistration():null}catch(e){return null}}
+async function versionInstalada(){
+  // Pregunta al service worker que controla la página; si no contesta, usa la copia guardada más antigua
+  const c=SWOK&&navigator.serviceWorker.controller;
+  if(c){const v=await new Promise(res=>{const ch=new MessageChannel();const t=setTimeout(()=>res(null),1500);ch.port1.onmessage=e=>{clearTimeout(t);res(e.data)};try{c.postMessage({type:"VERSION"},[ch.port2])}catch(e){res(null)}});if(v)return v}
+  try{const k=(await caches.keys()).filter(x=>x.startsWith("leonida-")).sort((a,b)=>parseInt(a.slice(9))-parseInt(b.slice(9)));return k[0]||null}catch(e){return null}
+}
+function esperaInstalada(reg,ms=15000){return new Promise(res=>{const w=reg.installing;if(!w)return res();const t=setTimeout(res,ms);w.addEventListener("statechange",()=>{if(w.state==="installed"||w.state==="redundant"){clearTimeout(t);res()}})})}
+function avisoAct(){
+  if($("#updScreen")||!S.regWaiting)return;
+  document.body.insertAdjacentHTML("beforeend",`<div id="updScreen" class="modal" role="alertdialog" aria-modal="true" aria-labelledby="updT"><div class="mbox"><div class="where" style="font-size:13px;font-weight:600;color:var(--secondary)">Actualización</div><h3 id="updT">Hay una versión nueva de la guía</h3><p>Pulsa «Actualizar ahora» para cargarla. Tu progreso, tus favoritos y tus marcadores se conservan.</p><div class="toolbar" style="margin:12px 0 0;justify-content:flex-end"><button class="btn" id="updLater">Más tarde</button><button class="btn primary" id="updNow">Actualizar ahora</button></div></div></div>`);
+  $("#updNow").focus();
+}
+function aplicarAct(){
+  const w=S.regWaiting;
+  if(w){S.recargando=true;w.postMessage({type:"SKIP_WAITING"});setTimeout(()=>location.reload(),4000)}else location.reload();
+}
+async function buscarAct(){
+  const reg=await swReg(); if(!reg)return "sin";
+  try{await reg.update()}catch(e){return "error"}
+  await esperaInstalada(reg);
+  if(reg.waiting){S.regWaiting=reg.waiting;return "nueva"}
+  return "al-dia";
+}
+async function forzarAct(){
+  try{const regs=SWOK?await navigator.serviceWorker.getRegistrations():[];await Promise.all(regs.map(r=>r.unregister()));const ks=await caches.keys();await Promise.all(ks.filter(k=>k.startsWith("leonida-")).map(k=>caches.delete(k)))}catch(e){}
+  location.reload();
+}
+function vigilarAct(reg){
+  if(!reg)return;
+  if(reg.waiting&&navigator.serviceWorker.controller){S.regWaiting=reg.waiting;avisoAct()}
+  reg.addEventListener("updatefound",()=>{const w=reg.installing;if(!w)return;w.addEventListener("statechange",()=>{if(w.state==="installed"&&navigator.serviceWorker.controller){S.regWaiting=w;avisoAct();if(S.route==="actualizar")render()}})});
+}
+if(SWOK){
+  navigator.serviceWorker.addEventListener("controllerchange",()=>{if(S.recargando)location.reload()});
+  window.addEventListener("load",async()=>{const reg=await (navigator.serviceWorker.ready.catch(()=>null));vigilarAct(reg||await swReg());});
+  // Mira si hay versión nueva al volver a la app y cada 30 minutos
+  document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")swReg().then(r=>r&&r.update().catch(()=>{}))});
+  setInterval(()=>swReg().then(r=>r&&r.update().catch(()=>{})),30*60*1000);
+}
+function vActualizar(){
+  const w=!!S.regWaiting;
+  setTimeout(async()=>{const v=await versionInstalada();const el=$("#verInst");if(el)el.textContent=v?v.replace("leonida-v","versión "):"desconocida"},0);
+  return `<h2 class="sec">Actualizar la app</h2><p class="lede">La guía se guarda en el móvil para funcionar sin conexión. Cuando publico cambios, aquí puedes cargarlos sin cerrar la app. Tu progreso, tus favoritos y tus marcadores no se tocan.</p>
+  <article class="card" style="margin-bottom:12px"><div class="k">Versión instalada</div><div class="stat"><b id="verInst">…</b></div>
+  ${w?`<p class="desc"><b>Hay una versión nueva lista.</b></p><div class="toolbar" style="margin:8px 0 0"><button class="btn primary" id="updNow">Actualizar ahora</button></div>`:`<div class="toolbar" style="margin:8px 0 0"><button class="btn primary" id="updCheck">Buscar actualizaciones</button></div>`}
+  <p class="where" id="updMsg" aria-live="polite">${SWOK?"":"Este navegador no permite la instalación sin conexión; basta con recargar la página."}</p></article>
+  <details class="note"><summary>¿Sigue sin cambiar?</summary><p>Si después de actualizar sigues viendo lo de antes, pulsa este botón. Borra la copia guardada de la app (no tu progreso) y la vuelve a descargar. Necesita conexión.</p><button class="btn" id="updForce">Forzar la descarga de nuevo</button></details>`;
+}
+
 /* ---------- Router ---------- */
-const VIEWS={inicio:vInicio,opcionales:vOpcionales,mas:vMas,trofeos:vTrofeos,trucos:vTrucos,dinero:vDinero,mapa:vMapa,historia:vHistoria,golpes:vGolpes,secundarias:vSecundarias,actividades:vActividades,eventos:vEventos,armas:vArmas,vehiculos:vVehiculos,personajes:vPersonajes,finales:vFinales,fuentes:vFuentes};
+const VIEWS={inicio:vInicio,actualizar:vActualizar,opcionales:vOpcionales,mas:vMas,trofeos:vTrofeos,trucos:vTrucos,dinero:vDinero,mapa:vMapa,historia:vHistoria,golpes:vGolpes,secundarias:vSecundarias,actividades:vActividades,eventos:vEventos,armas:vArmas,vehiculos:vVehiculos,personajes:vPersonajes,finales:vFinales,fuentes:vFuentes};
 function render(keepFocus){
   const r=VIEWS[S.route]?S.route:"inicio";
   $("#tabs").innerHTML=TABS.map(([k,n])=>`<a href="#${k}" ${k===r?'aria-current="page"':""}>${n}</a>`).join("");
@@ -1479,6 +1531,11 @@ document.addEventListener("click",async e=>{
   if(t.id==="allOff"){setCatVis(new Set());drawLayers();return}
   if(t.dataset.cnt){const k="cnt:"+t.dataset.cnt;store.set(k,Math.max(0,store.get(k,0)+ +t.dataset.d));render()}
   else if(t.id==="addPin"){$("#mapwrap")?.classList.remove("open");startPlace()}
+  else if(t.id==="updNow")aplicarAct();
+  else if(t.id==="updLater"){$("#updScreen")?.remove()}
+  else if(t.id==="updForce"){t.disabled=true;t.textContent="Descargando…";forzarAct()}
+  else if(t.id==="updCheck"){t.disabled=true;t.textContent="Buscando…";const m=$("#updMsg");const r=await buscarAct();
+    if(r==="nueva"){render();avisoAct()}else{t.disabled=false;t.textContent="Buscar actualizaciones";if(m)m.textContent=r==="al-dia"?"Ya tienes la última versión.":r==="sin"?"La app no está instalada para usarse sin conexión; recarga la página para ver lo último.":"No se ha podido comprobar. ¿Tienes conexión?"}}
   else if(t.id==="sheetOpen"){$("#mapwrap").classList.add("open")}
   else if(t.id==="sheetClose"){$("#mapwrap").classList.remove("open")}
   else if(t.dataset.fav)toggleFav(t);

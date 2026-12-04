@@ -1,11 +1,16 @@
 // Service worker: la guía funciona sin conexión.
 // Sube VERSION cada vez que cambies index.html o datos/ para que el móvil coja la versión nueva.
-const VERSION = 'leonida-v11';
+const VERSION = 'leonida-v12';
 const DATOS = ['misiones','golpes','extranos_y_locos','finales','armas','vehiculos','actividades_coleccionables','eventos_aleatorios','personajes','zonas_leonida','mapa_oficial','fuentes','capas','pasos_misiones','trucos','trofeos','dinero'].map(n => 'datos/' + n + '.json');
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png', 'mapa-leonida.jpg', ...DATOS];
 
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
+  // La versión nueva espera a que pulses «Actualizar» en la app (salvo en la primera instalación).
+  e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL)));
+});
+self.addEventListener('message', e => {
+  if (e.data && e.data.type === 'SKIP_WAITING') self.skipWaiting();
+  if (e.data && e.data.type === 'VERSION' && e.ports[0]) e.ports[0].postMessage(VERSION);
 });
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys()

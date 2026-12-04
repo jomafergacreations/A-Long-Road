@@ -15,7 +15,7 @@
 <title>Guía de Leonida</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,400;0,600;1,600&family=Martian+Mono:wght@500&family=Mr+Dafoe&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;600&family=Mr+Dafoe&display=swap">
 <style>
 /* required styles */
 
@@ -679,300 +679,275 @@ svg.leaflet-image-layer.leaflet-interactive path {
 		}
 	}
 
-/* Lenguaje de diseño «Vice» v1.0: atardecer en Miami, neón de los 80. Solo tema nocturno. */
+/* Diseño «Vice sencillo» v2: mismos colores de noche y neón, sin brillos ni animaciones de adorno. Pensado primero para el móvil. */
 :root{
-  --bg:#1A0B2E; --surface:#26113F; --surface-2:#341858; --input-bg:#1F0D36;
-  --text:#FFF1F8; --text-muted:#C9A7D6;
-  --primary:#FF3EA5; --primary-hover:#FF66B8; --primary-text:#1A0B2E;
-  --secondary:#16E0D0; --secondary-text:#1A0B2E; --accent:#FF9E3D;
-  --border:rgba(255,62,165,0.25); --border-strong:rgba(255,241,248,0.28);
-  --success:#3FE0A0; --warning:#FFC23D; --danger:#FF5A5F; --thumb:#FFF1F8;
-  --radius-sm:12px; --radius:18px; --radius-lg:24px; --radius-pill:999px; --border-width:1px;
-  --shadow:0 14px 40px rgba(10,2,20,0.55);
-  --shadow-lg:0 0 0 1px rgba(255,62,165,0.45),0 18px 50px rgba(255,62,165,0.30);
-  --btn-shadow:0 0 18px rgba(255,62,165,0.55);
-  --focus-ring:0 0 0 3px rgba(22,224,208,0.60);
-  --font-display:'Mr Dafoe','Brush Script MT',cursive;
-  --font-body:'Kanit',system-ui,sans-serif;
-  --font-mono:'Martian Mono',ui-monospace,monospace;
-  --display-weight:400; --display-tracking:0;
-  --ease:cubic-bezier(0.25,1,0.5,1); --duration:280ms;
-  /* Derivados */
-  --sunset:linear-gradient(90deg,var(--primary),var(--accent));
-  --glow:0 0 6px rgba(255,62,165,.85),0 0 18px rgba(255,62,165,.55),0 0 34px rgba(255,62,165,.35);
-  /* Alias de los nombres que ya usa el código */
-  --panel:var(--surface); --ink:var(--text); --muted:var(--text-muted); --line:var(--border);
-  --sea:var(--secondary); --sun:var(--primary); --sun-ink:var(--primary-text); --gold:var(--warning);
-  --ok:var(--success); --chip:var(--surface-2); --veil:var(--surface-2);
+  --bg:#1A0B2E; --surface:#25113D; --surface-2:#331A54; --input-bg:#1F0D36;
+  --text:#FFF1F8; --text-muted:#C4A6D2;
+  --primary:#FF3EA5; --primary-text:#1A0B2E; --secondary:#16E0D0; --accent:#FF9E3D;
+  --border:rgba(255,241,248,.12); --border-strong:rgba(255,241,248,.26);
+  --success:#3FE0A0; --warning:#FFC23D; --danger:#FF5A5F;
+  --radius-sm:10px; --radius:14px; --radius-lg:18px; --radius-pill:999px;
+  --font-body:'Kanit',system-ui,-apple-system,sans-serif; --font-brand:'Mr Dafoe','Brush Script MT',cursive;
+  --ease:cubic-bezier(.25,1,.5,1); --duration:200ms;
+  --nav-h:64px; --safe-b:env(safe-area-inset-bottom,0px);
   color-scheme:dark;
 }
 *{box-sizing:border-box}
 html,body{height:100%}
-html{background:var(--bg)}
-body{margin:0;background:linear-gradient(180deg,var(--bg) 0%,var(--bg) 35%,var(--surface) 100%) fixed;color:var(--text);font-family:var(--font-body);font-size:16px;line-height:1.6;font-weight:400}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:1001;background:var(--bg)}
+html{background:var(--bg);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font-body);font-size:16px;line-height:1.55;-webkit-tap-highlight-color:transparent}
 a{color:var(--secondary);text-underline-offset:2px}
 button,select,input,textarea{font:inherit;color:inherit}
 :focus{outline:none}
-:focus-visible{outline:none;box-shadow:var(--focus-ring)!important;border-radius:var(--radius-sm)}
+:focus-visible{outline:2px solid var(--secondary);outline-offset:2px;border-radius:var(--radius-sm)}
 .app{display:flex;flex-direction:column;min-height:100%}
 
-/* ---------- Cabecera con el efecto «Atardecer» ---------- */
-header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:1000;overflow:hidden;isolation:isolate;
-  background:linear-gradient(180deg,var(--bg),var(--surface));border-bottom:1px solid var(--border);box-shadow:var(--shadow);
-  padding-block:10px 0;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-.sunset{position:absolute;z-index:-1;right:0;top:0;bottom:0;width:min(460px,70%);pointer-events:none;opacity:.55;
-  -webkit-mask-image:linear-gradient(90deg,transparent,#000 45%);mask-image:linear-gradient(90deg,transparent,#000 45%)}
-.sunset .sun{position:absolute;left:50%;bottom:26px;width:120px;height:120px;margin-left:-60px;border-radius:50%;
-  background:linear-gradient(180deg,var(--accent) 0%,var(--primary) 85%);
-  -webkit-mask-image:repeating-linear-gradient(180deg,#000 0 12px,transparent 12px 16px);mask-image:repeating-linear-gradient(180deg,#000 0 12px,transparent 12px 16px);
-  filter:drop-shadow(0 0 18px rgba(255,62,165,.6));animation:breathe 6s var(--ease) infinite}
-.sunset .floor{position:absolute;left:-20%;right:-20%;bottom:-10%;height:42%;transform-origin:50% 0;transform:perspective(160px) rotateX(58deg);
-  background:linear-gradient(transparent 0 calc(100% - 2px),rgba(255,62,165,.7) 0) 0 0/100% 22px,
-             linear-gradient(90deg,transparent 0 calc(100% - 2px),rgba(22,224,208,.55) 0) 0 0/34px 100%,
-             linear-gradient(180deg,var(--surface-2),var(--bg));
-  animation:grid 1.6s linear infinite}
-.sunset .palm{position:absolute;left:12%;bottom:8%;width:92px;height:auto;color:#0E0419}
-@keyframes breathe{0%,100%{transform:scale(1);opacity:.92}50%{transform:scale(1.05);opacity:1}}
-@keyframes grid{to{background-position:0 22px,0 0,0 0}}
-.top-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
-.brand{display:flex;align-items:center;gap:12px;margin-right:auto}
-.brand .logo{flex:none;width:40px;height:40px;border-radius:10px;filter:drop-shadow(0 0 8px rgba(255,62,165,.45))}
-.brand h1{font-family:var(--font-display);font-weight:var(--display-weight);font-size:40px;line-height:1.05;margin:0;color:var(--text);text-shadow:var(--glow);letter-spacing:var(--display-tracking)}
-.brand h1 span{color:var(--primary-hover)}
-.brand small{font-size:12px;line-height:1.3;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--text-muted)}
-.ctrl{display:flex;align-items:center;gap:10px;font-size:12px;font-weight:600;font-style:italic;letter-spacing:.1em;text-transform:uppercase;color:var(--secondary)}
-select,.search,.nmedit input,textarea{background:var(--input-bg);border:1px solid var(--border-strong);border-radius:var(--radius-sm);color:var(--text);
-  transition:border-color var(--duration) var(--ease),box-shadow var(--duration) var(--ease)}
-select:focus,.search:focus,.nmedit input:focus,textarea:focus{border-color:var(--secondary);box-shadow:var(--focus-ring)}
-.ctrl select{min-height:44px;padding:0 12px;font-size:15px;font-style:normal;letter-spacing:0;text-transform:none;font-weight:400}
+/* ---------- Cabecera compacta ---------- */
+header.top{position:sticky;top:0;z-index:1000;background:var(--bg);border-bottom:1px solid var(--border);
+  padding:calc(env(safe-area-inset-top,0px) + 8px) max(14px,env(safe-area-inset-right,0px)) 8px max(14px,env(safe-area-inset-left,0px))}
+.top-row{display:flex;align-items:center;gap:10px;flex-wrap:nowrap}
+.brand{display:flex;align-items:center;gap:8px;margin-right:auto;min-width:0;text-decoration:none;color:var(--text)}
+.brand .logo{flex:none;width:32px;height:32px;border-radius:8px}
+.brand h1{font-family:var(--font-brand);font-weight:400;font-size:28px;line-height:1;margin:0;color:var(--text);white-space:nowrap}
+.brand h1 span{color:var(--primary)}
+.ctrl{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--text-muted);white-space:nowrap}
+.ctrl select{min-height:40px;padding:0 8px;font-size:14px}
+.top .ctrl select{max-width:150px}
+select,.search,.nmedit input,textarea{background:var(--input-bg);border:1px solid var(--border-strong);border-radius:var(--radius-sm);color:var(--text)}
+select:focus,.search:focus,.nmedit input:focus,textarea:focus{border-color:var(--secondary)}
 select option{background:var(--surface);color:var(--text)}
-.switch{display:inline-flex;align-items:center;gap:10px;cursor:pointer;user-select:none;min-height:44px}
-.switch input{appearance:none;width:46px;height:26px;border-radius:var(--radius-pill);background:var(--surface-2);border:1px solid var(--border-strong);position:relative;cursor:pointer;margin:0;
-  transition:background-color var(--duration) var(--ease),box-shadow var(--duration) var(--ease)}
-.switch input::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:var(--thumb);transition:left var(--duration) var(--ease)}
-.switch input:checked{background:var(--primary);border-color:var(--primary);box-shadow:var(--btn-shadow)}
-.switch input:checked::after{left:23px}
+.switch{display:inline-flex;align-items:center;gap:8px;cursor:pointer;user-select:none;min-height:40px}
+.switch input{appearance:none;width:42px;height:24px;border-radius:var(--radius-pill);background:var(--surface-2);border:1px solid var(--border-strong);position:relative;cursor:pointer;margin:0;flex:none;transition:background-color var(--duration) var(--ease)}
+.switch input::after{content:"";position:absolute;top:2px;left:2px;width:18px;height:18px;border-radius:50%;background:var(--text);transition:left var(--duration) var(--ease)}
+.switch input:checked{background:var(--primary);border-color:var(--primary)}
+.switch input:checked::after{left:20px}
+
+/* Pestañas: arriba en pantallas grandes, barra inferior en el móvil */
 nav.tabs{display:flex;gap:2px;overflow-x:auto;margin-top:6px;scrollbar-width:none}
 nav.tabs::-webkit-scrollbar{display:none}
-nav.tabs a{flex:none;position:relative;text-decoration:none;color:var(--text-muted);font-weight:600;font-style:italic;font-size:14px;letter-spacing:.08em;text-transform:uppercase;
-  display:flex;align-items:center;min-height:44px;padding:0 14px;transition:color var(--duration) var(--ease)}
-nav.tabs a::after{content:"";position:absolute;left:10px;right:10px;bottom:0;height:3px;border-radius:3px;background:var(--sunset);transform:scaleX(0);transition:transform var(--duration) var(--ease)}
+nav.tabs a{flex:none;text-decoration:none;color:var(--text-muted);font-weight:600;font-size:14px;display:flex;align-items:center;min-height:40px;padding:0 12px;border-radius:var(--radius-pill)}
 nav.tabs a:hover{color:var(--text)}
-nav.tabs a[aria-current="page"]{color:var(--text)}
-nav.tabs a[aria-current="page"]::after{transform:scaleX(1)}
+nav.tabs a[aria-current="page"]{color:var(--primary-text);background:var(--primary)}
+nav.bottom{display:none}
+@media (max-width:899px){
+  nav.tabs{display:none}
+  nav.bottom{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:1500;background:var(--surface);border-top:1px solid var(--border);
+    padding:0 env(safe-area-inset-right,0px) var(--safe-b) env(safe-area-inset-left,0px)}
+  nav.bottom a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;height:var(--nav-h);text-decoration:none;color:var(--text-muted);font-size:11px;font-weight:600}
+  nav.bottom a svg{width:24px;height:24px}
+  nav.bottom a[aria-current="page"]{color:var(--primary)}
+  main{padding-bottom:calc(var(--nav-h) + var(--safe-b) + 24px)!important}
+  .ctrl .lbl{display:none}
+}
+@media (max-width:420px){.brand h1{font-size:24px}.top .ctrl select{max-width:118px}.switch .lbl{display:none}}
 
-/* ---------- Estructura y tipografía ---------- */
-main{flex:1;padding-block:22px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));width:100%;max-width:1200px;margin:0 auto}
-main.full{max-width:none;padding:0}
-h2.sec{font-family:var(--font-display);font-weight:var(--display-weight);font-size:40px;line-height:1.05;margin:0 0 8px;color:var(--text);text-shadow:var(--glow);text-wrap:balance}
-p.lede{color:var(--text-muted);margin:0 0 18px;max-width:70ch}
-.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 16px}
-.search{flex:1 1 220px;min-width:0;min-height:44px;padding:0 16px}
+/* ---------- Estructura ---------- */
+main{flex:1;padding:18px max(14px,env(safe-area-inset-right,0px)) 48px max(14px,env(safe-area-inset-left,0px));width:100%;max-width:1100px;margin:0 auto}
+main.full{max-width:none;padding:0!important}
+h2.sec{font-weight:600;font-size:26px;line-height:1.15;margin:0 0 6px;color:var(--text)}
+h3.sub{font-weight:600;font-size:18px;margin:22px 0 8px}
+p.lede{color:var(--text-muted);margin:0 0 14px;max-width:70ch;font-size:15px}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 14px}
+.search{flex:1 1 200px;min-width:0;min-height:44px;padding:0 14px;font-size:16px}
 .search::placeholder,textarea::placeholder,.nmedit input::placeholder{color:var(--text-muted);opacity:.8}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 0 12px;padding-bottom:2px}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:36px;padding:0 14px;border-radius:var(--radius-pill);border:1px solid var(--border-strong);background:transparent;color:var(--text);font-size:14px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--secondary);border-color:var(--secondary);color:var(--primary-text);font-weight:600}
 
 /* Insignias */
-.pill{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:600;line-height:1.3;letter-spacing:.06em;text-transform:uppercase;padding:3px 10px;border-radius:var(--radius-pill);
-  background:rgba(255,241,248,.1);color:var(--text);white-space:nowrap}
+.pill{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:600;line-height:1.3;padding:2px 9px;border-radius:var(--radius-pill);background:rgba(255,241,248,.08);color:var(--text);white-space:nowrap}
 .pill.j{background:rgba(255,158,61,.16);color:var(--accent)}
-.pill.l{background:rgba(22,224,208,.16);color:var(--secondary)}
-.pill.a{background:rgba(255,62,165,.16);color:var(--primary-hover)}
-.pill.warn{background:rgba(255,194,61,.16);color:var(--warning)}
-.pill.heist{background:rgba(255,62,165,.16);color:var(--primary-hover)}
-.pill.src{background:transparent;border:1px dashed var(--border-strong);color:var(--text-muted)}
-.pill.mine{background:rgba(22,224,208,.16);color:var(--secondary)}
+.pill.l,.pill.mine{background:rgba(22,224,208,.14);color:var(--secondary)}
+.pill.a,.pill.heist{background:rgba(255,62,165,.16);color:#FF7CC0}
+.pill.warn{background:rgba(255,194,61,.14);color:var(--warning)}
+.pill.ok{background:rgba(63,224,160,.14);color:var(--success)}
+.pill.src{background:transparent;border:1px dashed var(--border-strong);color:var(--text-muted);white-space:normal}
+.pill.oro{background:rgba(255,194,61,.18);color:var(--warning)}
+.pill.plata{background:rgba(220,220,240,.14);color:#DCDCF0}
+.pill.bronce{background:rgba(205,127,50,.2);color:#E8A56A}
+.pill.platino{background:rgba(22,224,208,.16);color:var(--secondary)}
 
-/* Capítulos */
-.chap{margin:0 0 22px}
-.chap-h{display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--border);padding:4px 0 8px;margin-bottom:6px;min-height:44px}
-.chap-h h3{font-family:var(--font-display);font-weight:var(--display-weight);font-size:34px;line-height:1.05;margin:0;color:var(--text);text-shadow:var(--glow)}
-.chap-h .count,.prog,.num,.gridlbl,.layer .c,details.fold summary .count{font-family:var(--font-mono);font-weight:500;font-variant-numeric:tabular-nums}
-.chap-h .count{font-size:12px;color:var(--text-muted)}
-.bar{height:6px;background:var(--surface-2);border-radius:var(--radius-pill);flex:1;max-width:200px;overflow:hidden}
-.bar i{display:block;height:100%;background:var(--sunset);border-radius:inherit;box-shadow:0 0 10px rgba(255,62,165,.6)}
+/* Listas y capítulos */
+.chap{margin:0 0 14px}
+.chap-h{display:flex;align-items:center;gap:10px;padding:8px 0;min-height:48px}
+.chap-h h3{font-weight:600;font-size:19px;line-height:1.2;margin:0}
+.count,.prog,.num,.gridlbl,.layer .c{font-variant-numeric:tabular-nums}
+.chap-h .count{font-size:13px;color:var(--text-muted)}
+.bar{height:6px;background:var(--surface-2);border-radius:var(--radius-pill);flex:1;max-width:180px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--primary);border-radius:inherit;transition:width .4s var(--ease)}
+.bar.big{height:10px;max-width:none}
 ul.list{list-style:none;margin:0;padding:0}
-.item{display:grid;grid-template-columns:30px 1fr auto;gap:4px 12px;align-items:start;padding:14px 6px;border-bottom:1px solid rgba(255,241,248,.08);border-radius:var(--radius-sm)}
+.item{display:grid;grid-template-columns:28px 1fr auto;gap:2px 10px;align-items:start;padding:12px 4px;border-bottom:1px solid var(--border)}
 .item.done .name{color:var(--text-muted);text-decoration:line-through;text-decoration-color:var(--success)}
-.num{font-size:12px;color:var(--text-muted);padding-top:4px;text-align:right}
+.num{font-size:12px;color:var(--text-muted);padding-top:3px;text-align:right}
 .body{min-width:0}
 .name{font-weight:600}
-.meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
-.desc{margin:8px 0 0;color:var(--text);max-width:75ch}
-.where{font-size:14px;color:var(--text-muted);margin-top:4px}
+.meta{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px}
+.desc{margin:6px 0 0;max-width:75ch}
+.where{font-size:14px;color:var(--text-muted);margin-top:3px}
 .where b{color:var(--text);font-weight:600}
-.acts{display:flex;gap:8px;align-items:center}
-.chk{appearance:none;width:28px;height:28px;margin:8px;border:2px solid var(--text-muted);border-radius:8px;cursor:pointer;display:grid;place-content:center;background:var(--input-bg);
-  transition:background-color var(--duration) var(--ease),border-color var(--duration) var(--ease)}
-.chk:hover{border-color:var(--secondary)}
-.chk:checked{background:var(--success);border-color:var(--success);box-shadow:0 0 12px rgba(63,224,160,.45)}
+.acts{display:flex;gap:4px;align-items:center}
+.chk{appearance:none;width:28px;height:28px;margin:8px;border:2px solid var(--text-muted);border-radius:8px;cursor:pointer;display:grid;place-content:center;background:var(--input-bg);flex:none}
+.chk:checked{background:var(--success);border-color:var(--success)}
 .chk:checked::after{content:"";width:7px;height:13px;border:solid var(--bg);border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.fav{flex:none;width:40px;height:40px;border:0;background:transparent;color:var(--text-muted);font-size:22px;line-height:1;cursor:pointer;border-radius:50%;padding:0}
+.fav[aria-pressed="true"]{color:var(--warning)}
 
 /* Botones */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border-radius:var(--radius-pill);cursor:pointer;text-decoration:none;
-  font-family:var(--font-body);font-size:15px;font-weight:600;font-style:italic;letter-spacing:.06em;text-transform:uppercase;line-height:1.2;
-  background:transparent;color:var(--secondary);border:1px solid var(--secondary);
-  transition:background-color var(--duration) var(--ease),color var(--duration) var(--ease),box-shadow var(--duration) var(--ease),transform var(--duration) var(--ease)}
-.btn:hover{background:rgba(22,224,208,.12)}
-.btn:active{transform:scale(.96)}
-.btn.primary,.btn.sun{background:var(--sunset);color:var(--primary-text);border-color:transparent;box-shadow:var(--btn-shadow)}
-.btn.primary:hover,.btn.sun:hover{background:linear-gradient(90deg,var(--primary-hover),var(--accent));box-shadow:0 0 26px rgba(255,62,165,.7)}
-.btn.secondary{background:var(--secondary);color:var(--secondary-text);border-color:var(--secondary)}
-.btn.small{font-size:13px;padding:0 14px}
-.btn.tiny{min-height:32px;min-width:32px;padding:0 8px;font-size:13px;font-style:normal;letter-spacing:0;vertical-align:middle;position:relative;border-color:var(--border-strong);color:var(--text-muted)}
-.btn.tiny::before{content:"";position:absolute;inset:-6px}
-.btn.tiny:hover{color:var(--secondary);border-color:var(--secondary)}
-.btn:disabled{opacity:.55;cursor:wait;box-shadow:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 16px;border-radius:var(--radius-pill);cursor:pointer;text-decoration:none;
+  font-size:15px;font-weight:600;line-height:1.2;background:transparent;color:var(--secondary);border:1px solid var(--secondary)}
+.btn:active{transform:scale(.97)}
+.btn.primary,.btn.sun{background:var(--primary);color:var(--primary-text);border-color:var(--primary)}
+.btn.secondary{background:var(--secondary);color:var(--primary-text);border-color:var(--secondary)}
+.btn.small{font-size:14px;padding:0 12px;min-height:38px}
+.btn.tiny{min-height:30px;min-width:30px;padding:0 8px;font-size:13px;vertical-align:middle;position:relative;border-color:var(--border-strong);color:var(--text-muted)}
+.btn.tiny::before{content:"";position:absolute;inset:-7px}
+.btn:disabled{opacity:.55;cursor:wait}
 
 /* Spoilers */
 .sp{position:relative;border-radius:var(--radius-sm)}
-.sp.hide{background:repeating-linear-gradient(135deg,var(--surface-2) 0 10px,#2E1550 10px 20px);border:1px dashed rgba(255,62,165,.35);color:transparent;cursor:pointer;user-select:none;-webkit-user-select:none;min-height:30px}
+.sp.hide{background:repeating-linear-gradient(135deg,var(--surface-2) 0 10px,#2C1549 10px 20px);border:1px dashed rgba(255,62,165,.4);color:transparent;cursor:pointer;user-select:none;-webkit-user-select:none;min-height:30px}
 .sp.hide *{visibility:hidden}
-.sp.hide::after{content:"Spoiler · toca para ver";visibility:visible;position:absolute;inset:0;display:flex;align-items:center;padding:0 12px;font-size:12px;font-weight:600;font-style:italic;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted);white-space:nowrap;overflow:hidden}
+.sp.hide::after{content:"Spoiler · toca para ver";visibility:visible;position:absolute;inset:0;display:flex;align-items:center;padding:0 12px;font-size:13px;font-weight:600;color:var(--text-muted);white-space:nowrap;overflow:hidden}
 span.sp.hide{display:inline-block;min-width:13em;vertical-align:middle}
 .sp.hide.nm::after{content:"Misión oculta · toca para ver"}
-.sp.hide:hover{border-color:var(--primary)}
-.sp.hide:hover::after{color:var(--text)}
 
 /* Tarjetas */
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px;align-items:start}
-.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:18px 20px;min-width:0;box-shadow:var(--shadow);
-  transition:transform var(--duration) var(--ease),box-shadow var(--duration) var(--ease)}
-@media (hover:hover){.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}}
-.card h4{margin:2px 0 8px;font-family:var(--font-display);font-weight:var(--display-weight);font-size:32px;line-height:1.05;color:var(--text);text-shadow:var(--glow)}
-.card .k{font-size:12px;font-weight:600;line-height:1.3;color:var(--secondary);text-transform:uppercase;letter-spacing:.12em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px;align-items:start}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:14px 16px;min-width:0}
+.card h4{margin:2px 0 6px;font-weight:600;font-size:19px;line-height:1.25}
+.card .k{font-size:13px;font-weight:600;color:var(--secondary)}
 .prog{font-size:13px}
+.stat{display:flex;align-items:baseline;gap:8px;margin:2px 0 6px}
+.stat b{font-size:30px;line-height:1;font-weight:600;white-space:nowrap;flex:none}
+.stat span{color:var(--text-muted);font-size:14px}
+.prow{display:grid;grid-template-columns:1fr auto;gap:4px 10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--border);text-decoration:none;color:var(--text)}
+.prow:last-child{border-bottom:0}.prow .pn{font-weight:600;display:flex;flex-direction:column}.prow .pn small{font-weight:400;color:var(--text-muted);font-size:13px}.prow b{font-size:20px;font-variant-numeric:tabular-nums}.prow .bar{grid-column:1/-1;max-width:none}
+a.card{display:block;text-decoration:none;color:var(--text)}
+a.card:active{transform:scale(.99)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.tile{display:flex;flex-direction:column;gap:6px;justify-content:center;min-height:84px;padding:12px 14px;border-radius:var(--radius);background:var(--surface);border:1px solid var(--border);text-decoration:none;color:var(--text);font-weight:600}
+.tile small{color:var(--text-muted);font-weight:400;font-size:13px}
+.seq{display:flex;flex-wrap:wrap;gap:4px;margin:8px 0 2px}
+.seq i{font-style:normal;display:grid;place-items:center;width:34px;height:34px;border-radius:8px;background:var(--surface-2);font-size:18px;font-weight:600;color:var(--text)}
 
 /* Avisos */
-.note{background:rgba(22,224,208,.12);border:1px solid rgba(22,224,208,.3);border-radius:var(--radius);padding:12px 16px;margin:0 0 18px;max-width:80ch;font-size:15px}
-.note.warn{background:rgba(255,194,61,.12);border-color:rgba(255,194,61,.3)}
+.note{background:rgba(22,224,208,.08);border:1px solid rgba(22,224,208,.28);border-radius:var(--radius);padding:10px 14px;margin:0 0 14px;max-width:80ch;font-size:15px}
+.note.warn{background:rgba(255,194,61,.08);border-color:rgba(255,194,61,.3)}
 .note.warn b,.note.warn strong{color:var(--warning)}
+details.note>summary{cursor:pointer;font-weight:600;min-height:32px;display:flex;align-items:center}
 
 /* Editor de nombres */
-.nmedit{margin:8px 0;padding:12px 14px;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface-2);display:grid;gap:8px}
-.nmedit label{font-size:12px;font-weight:600;font-style:italic;letter-spacing:.1em;text-transform:uppercase;color:var(--secondary)}
+.nmedit{margin:8px 0;padding:12px;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface-2);display:grid;gap:8px}
+.nmedit label{font-size:13px;font-weight:600;color:var(--secondary)}
 .nmedit input{min-height:44px;padding:0 12px;width:100%}
 textarea{padding:10px 12px}
 
 /* Ventanas modales */
-.modal{position:fixed;inset:0;background:rgba(10,2,20,.72);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);display:grid;place-items:center;z-index:5000;padding:16px}
-.mbox{background:var(--surface);color:var(--text);max-width:480px;width:100%;border-radius:var(--radius-lg);padding:22px 24px;border:1px solid var(--border);box-shadow:var(--shadow-lg)}
-.mbox h3{margin:0 0 10px;font-family:var(--font-display);font-weight:var(--display-weight);font-size:34px;line-height:1.05;text-shadow:var(--glow)}
-.mbox p{color:var(--text)}
+.modal{position:fixed;inset:0;background:rgba(10,2,20,.75);display:grid;place-items:end center;z-index:5000;padding:12px 12px calc(12px + var(--safe-b))}
+@media (min-width:600px){.modal{place-items:center}}
+.mbox{background:var(--surface);color:var(--text);max-width:480px;width:100%;border-radius:var(--radius-lg);padding:18px 18px;border:1px solid var(--border)}
+.mbox h3{margin:0 0 8px;font-weight:600;font-size:21px;line-height:1.2}
+.spbox .where{font-size:13px;font-weight:600;color:var(--secondary)}
 
 /* Guía paso a paso */
-.det{margin:8px 0 0}
-.det summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--secondary);min-height:32px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
-.det .dt{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:var(--accent);margin:12px 0 4px}
-.steps{margin:0;padding-left:24px;font-size:15px;line-height:1.6}.steps li{margin:3px 0}.steps li::marker{color:var(--primary);font-family:var(--font-mono);font-size:12px}
+.det{margin:6px 0 0}
+.det summary{cursor:pointer;font-weight:600;font-size:15px;color:var(--secondary);min-height:40px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.det .dt{font-size:13px;font-weight:600;color:var(--accent);margin:10px 0 4px}
+.steps{margin:0;padding-left:22px;font-size:15px}.steps li{margin:4px 0}.steps li::marker{color:var(--primary);font-size:13px}
 
 /* Tablas y plegables */
 table.t{width:100%;border-collapse:collapse;font-size:15px}
-table.t td,table.t th{text-align:left;padding:10px 10px;border-bottom:1px solid rgba(255,241,248,.08)}
-table.t th{font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:var(--secondary)}
+table.t td,table.t th{text-align:left;padding:9px 8px;border-bottom:1px solid var(--border);vertical-align:top}
+table.t th{font-size:13px;font-weight:600;color:var(--secondary)}
 .tw{overflow-x:auto}
 details.fold{border-bottom:1px solid var(--border)}
-details.fold summary{cursor:pointer;min-height:44px;padding:10px 0;font-weight:600;font-size:18px;line-height:1.3;letter-spacing:.08em;text-transform:uppercase;list-style:none;display:flex;gap:10px;align-items:center}
+details.fold summary{cursor:pointer;min-height:48px;padding:8px 0;font-weight:600;font-size:17px;line-height:1.3;list-style:none;display:flex;gap:10px;align-items:center}
 details.fold summary::-webkit-details-marker{display:none}
-details.fold summary::before{content:"";width:9px;height:9px;border-right:2.5px solid var(--primary);border-bottom:2.5px solid var(--primary);transform:rotate(-45deg);transition:transform var(--duration) var(--ease);flex:none}
-details.fold[open] summary::before{transform:rotate(45deg)}
-details.fold summary .count{font-size:12px;color:var(--text-muted);letter-spacing:0}
-.cols{columns:3 220px;column-gap:24px;padding:0 0 12px}
-.cols li{break-inside:avoid;padding:2px 0}
+details.fold summary::before,details.fold-chap .chev{content:"";width:9px;height:9px;border-right:2.5px solid var(--primary);border-bottom:2.5px solid var(--primary);transform:rotate(-45deg);transition:transform var(--duration) var(--ease);flex:none}
+details.fold[open] summary::before,details.fold-chap[open] .chev{transform:rotate(45deg)}
+details.fold summary .count{font-size:13px;color:var(--text-muted);font-weight:400}
+details.fold-chap>summary{list-style:none;cursor:pointer;user-select:none;-webkit-user-select:none}
+details.fold-chap>summary::-webkit-details-marker{display:none}
+details.fold-chap .chev{display:block;margin-right:2px}
+.cols{columns:3 240px;column-gap:20px;padding:0 0 10px}
+.cols li{break-inside:avoid}
 
-/* Mapa */
-.mapwrap{display:grid;grid-template-columns:330px 1fr;height:calc(100vh - 130px);height:calc(100dvh - 130px - env(safe-area-inset-top,0px));min-height:420px}
-.side{background:var(--surface);border-right:1px solid var(--border);overflow:auto;padding:16px 18px;min-width:0}
+/* ---------- Mapa ---------- */
+.mapwrap{display:grid;grid-template-columns:320px 1fr;height:calc(100dvh - 104px);min-height:420px}
+.side{background:var(--surface);border-right:1px solid var(--border);overflow:auto;padding:14px 16px;min-width:0}
+.side h2.sec{font-size:20px}
+.side h3{font-size:15px;font-weight:600;color:var(--secondary);margin:14px 0 6px}
 #map{height:100%;background:var(--bg)}
+.mapbtn{display:none}
+@media (max-width:899px){
+  .mapwrap{display:block;position:relative;height:calc(100dvh - 57px - env(safe-area-inset-top,0px) - var(--nav-h) - var(--safe-b));min-height:0}
+  .mapwrap>div{height:100%}
+  .side{position:absolute;z-index:1100;left:0;right:0;bottom:0;max-height:72%;border-right:0;border-top:1px solid var(--border-strong);border-radius:var(--radius-lg) var(--radius-lg) 0 0;
+    transform:translateY(100%);transition:transform var(--duration) var(--ease);box-shadow:0 -10px 30px rgba(0,0,0,.45)}
+  .mapwrap.open .side{transform:none}
+  .mapbtn{display:inline-flex;position:absolute;z-index:1050;left:50%;bottom:14px;transform:translateX(-50%);box-shadow:0 6px 20px rgba(0,0,0,.5)}
+  .mapwrap.open .mapbtn{display:none}
+  .sheet-close{display:inline-flex!important}
+}
+.sheet-close{display:none!important;position:sticky;top:0;float:right;z-index:2}
 .leaflet-container{font-family:var(--font-body);background:var(--bg)}
-.side h3{font-size:14px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--secondary);margin:16px 0 6px}
-.layer{display:flex;align-items:center;gap:10px;padding:4px 0;font-size:15px;min-height:36px}
-.layer .dot{width:12px;height:12px;border-radius:50%;flex:none;box-shadow:0 0 6px currentColor}
-.layer .c{margin-left:auto;font-size:12px;color:var(--text-muted)}
-.placing{position:absolute;z-index:999;top:12px;left:50%;transform:translateX(-50%);background:var(--surface);color:var(--text);border:1px solid var(--primary);font-weight:600;padding:8px 14px;border-radius:var(--radius);box-shadow:var(--shadow-lg);display:flex;gap:10px;align-items:center;max-width:calc(100% - 24px)}
+.layer{display:flex;align-items:center;gap:10px;padding:4px 0;font-size:15px;min-height:40px}
+.layer input[type=checkbox]{width:20px;height:20px;accent-color:var(--primary);flex:none}
+.layer .dot{width:12px;height:12px;border-radius:50%;flex:none}
+.layer .c{margin-left:auto;font-size:13px;color:var(--text-muted)}
+.placing{position:absolute;z-index:999;top:10px;left:50%;transform:translateX(-50%);background:var(--surface);color:var(--text);border:1px solid var(--primary);font-weight:600;padding:8px 12px;border-radius:var(--radius);display:flex;gap:8px;align-items:center;max-width:calc(100% - 20px);flex-wrap:wrap}
 .placing input{background:var(--input-bg)!important;color:var(--text)!important;border:1px solid var(--border-strong)!important;min-height:40px;border-radius:var(--radius-sm)!important}
-.pin{width:22px;height:22px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);border:2px solid var(--text);box-shadow:0 0 10px rgba(255,62,165,.7)}
-.gridlbl{font-size:12px;color:var(--text-muted)}
+.placing[hidden]{display:none}
+.pin{width:22px;height:22px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);border:2px solid var(--text)}
+.gridlbl{font-size:13px;color:var(--text-muted)}
 .empty{color:var(--text-muted);font-size:15px;padding:8px 0}
-.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:var(--surface);color:var(--text);box-shadow:var(--shadow-lg)}
+.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:var(--surface);color:var(--text)}
 .leaflet-popup-content-wrapper{border-radius:var(--radius)}
 .leaflet-popup-content{font-size:14px;line-height:1.5}
-.leaflet-container a.leaflet-popup-close-button{color:var(--text-muted);width:32px;height:32px;font-size:22px}
-.leaflet-bar a,.leaflet-bar a:hover{background:var(--surface);color:var(--text);border-bottom-color:var(--border);width:36px;height:36px;line-height:36px}
-.leaflet-bar{border:1px solid var(--border)!important;border-radius:var(--radius-sm)!important;overflow:hidden;box-shadow:var(--shadow)!important}
-.leaflet-control-attribution{background:rgba(26,11,46,.8)!important;color:var(--text-muted)}
+.leaflet-container a.leaflet-popup-close-button{color:var(--text-muted);width:36px;height:36px;font-size:24px}
+.leaflet-bar a,.leaflet-bar a:hover{background:var(--surface);color:var(--text);border-bottom-color:var(--border);width:40px;height:40px;line-height:40px}
+.leaflet-bar{border:1px solid var(--border-strong)!important;border-radius:var(--radius-sm)!important;overflow:hidden}
+.leaflet-control-attribution{background:rgba(26,11,46,.8)!important;color:var(--text-muted);font-size:10px}
 .leaflet-control-attribution a{color:var(--secondary)}
 
 /* Ojo de spoilers */
-.eye{flex:none;display:inline-grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid var(--secondary);background:transparent;color:var(--secondary);cursor:pointer;padding:0;
-  transition:transform var(--duration) var(--ease),background-color var(--duration) var(--ease),color var(--duration) var(--ease),border-color var(--duration) var(--ease)}
-.eye:hover{background:rgba(22,224,208,.12)}.eye:active{transform:scale(.9)}
+.eye{flex:none;display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;border:1px solid var(--secondary);background:transparent;color:var(--secondary);cursor:pointer;padding:0}
 .eye.off{color:var(--text-muted);border-color:var(--border-strong)}
-.eye svg{transition:transform var(--duration) var(--ease)}.eye.off svg{transform:scaleY(.82)}
-.card.has-eye{position:relative}.card.has-eye>.eye{position:absolute;top:12px;right:12px}.card.has-eye>.k{min-height:40px;padding-right:52px;display:flex;align-items:center}
-.placing[hidden]{display:none}
-.spbox .where{text-transform:uppercase;letter-spacing:.12em;font-size:12px;font-weight:600;color:var(--secondary)}
+.hd{display:flex;gap:6px;align-items:flex-start}.hd>h4,.hd>.hdt{flex:1;min-width:0}
+.card.has-eye{position:relative}.card.has-eye>.eye{position:absolute;top:10px;right:10px}.card.has-eye>.k{min-height:40px;padding-right:48px;display:flex;align-items:center}
 
-@media (max-width:760px){
-  .mapwrap{grid-template-columns:1fr;grid-template-rows:55vh auto;height:auto}
-  .side{border-right:0;border-top:1px solid var(--border);order:2}
-  .brand small{display:none}
-  .brand h1{font-size:34px}
-  h2.sec{font-size:36px}
-  .item{grid-template-columns:22px 1fr;}
-  .item .acts{grid-column:2}
-  .sunset{width:80%;opacity:.35}
+@media (max-width:600px){
+  .item{grid-template-columns:22px 1fr}
+  .item .acts{grid-column:2;justify-content:flex-end;margin-top:-4px}
+  .item.compact{grid-template-columns:1fr auto}
+  .item.compact .acts{grid-column:auto;margin:0}
+  .grid{grid-template-columns:1fr}
+  .cols{columns:1}
 }
 
-/* ---------- Animaciones ---------- */
-@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-@keyframes fadeIn{from{opacity:0}to{opacity:1}}
-@keyframes popIn{from{opacity:0;transform:translateY(8px) scale(.97)}to{opacity:1;transform:none}}
-@keyframes unveil{from{filter:blur(6px);opacity:.3}to{filter:none;opacity:1}}
-@keyframes check{0%{transform:scale(1)}40%{transform:scale(1.2)}100%{transform:scale(1)}}
-@keyframes shimmer{to{background-position:200% 0}}
-#main.enter>*{animation:fadeUp var(--duration) var(--ease) both}
-#main.enter>*:nth-child(2){animation-delay:.04s}#main.enter>*:nth-child(3){animation-delay:.08s}#main.enter>*:nth-child(4){animation-delay:.12s}#main.enter>*:nth-child(n+5){animation-delay:.16s}
-#main.enter .grid>.card{animation:popIn var(--duration) var(--ease) both}
-#main.enter .grid>.card:nth-child(2){animation-delay:.05s}#main.enter .grid>.card:nth-child(3){animation-delay:.1s}#main.enter .grid>.card:nth-child(4){animation-delay:.15s}#main.enter .grid>.card:nth-child(n+5){animation-delay:.2s}
-.item{transition:background-color var(--duration) var(--ease)}
-@media (hover:hover){.item:hover{background:rgba(255,62,165,.05)}}
-.item .name{transition:color var(--duration) var(--ease)}
-.chk:checked{animation:check var(--duration) var(--ease)}
-.bar i{transition:width .5s var(--ease)}
-.sp.revealed{animation:unveil var(--duration) var(--ease)!important}
-.sp.hide{transition:border-color var(--duration) var(--ease)}
-details.fold-chap>summary{list-style:none;cursor:pointer;user-select:none;-webkit-user-select:none}
-details.fold-chap>summary::-webkit-details-marker{display:none}
-details.fold-chap .chev{width:10px;height:10px;border-right:2.5px solid var(--primary);border-bottom:2.5px solid var(--primary);transform:rotate(-45deg);transition:transform var(--duration) var(--ease);align-self:center;flex:none;margin-right:2px;filter:drop-shadow(0 0 4px rgba(255,62,165,.7))}
-details.fold-chap[open] .chev{transform:rotate(45deg)}
-details.fold-chap[open]>ul{animation:fadeUp var(--duration) var(--ease)}
-details.fold-chap:not([open]){margin-bottom:6px}
-.det[open]>*:not(summary){animation:fadeUp var(--duration) var(--ease)}
-.modal{animation:fadeIn var(--duration) var(--ease)}.modal .mbox{animation:popIn var(--duration) var(--ease)}
-.nmedit{animation:fadeUp var(--duration) var(--ease)}
-.leaflet-popup{animation:popIn var(--duration) var(--ease)}
-.skeleton{border-radius:var(--radius-sm);background:linear-gradient(90deg,var(--surface-2) 0%,rgba(255,62,165,.16) 50%,var(--surface-2) 100%) 0 0/200% 100%;animation:shimmer 1.4s linear infinite}
-@media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{transition:none!important;animation:none!important}
-  .card:hover{transform:none!important}
-}
+/* Movimiento mínimo */
+.sp.revealed{animation:unveil var(--duration) var(--ease)}
+@keyframes unveil{from{opacity:.3}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
 </style>
 
 <div class="app">
 <header class="top">
-  <div class="sunset" aria-hidden="true"><div class="sun"></div><div class="floor"></div><svg class="palm" viewBox="0 0 100 120"><path fill="currentColor" d="M52 118c-2-30 1-58 8-82l4 1c-6 24-9 51-7 81z"/><path fill="currentColor" d="M61 36c-10-10-26-12-40-4 13-2 25 1 34 9zM61 36c-4-14-16-22-31-22 12 4 21 12 26 24zM61 36c6-13 19-19 33-17-12 2-22 9-28 20zM61 36c12-5 26-1 35 10-11-5-23-6-33-3zM61 36c-12 1-23 10-27 23 7-10 17-16 29-17zM61 36c8 6 13 17 11 29-3-10-8-18-15-24z"/></svg></div>
   <div class="top-row">
-    <div class="brand"><img class="logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB4bWxuczpjMnBhPSJodHRwOi8vYzJwYS5vcmcvbWFuaWZlc3QiPgogIDxkZWZzPgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJuaWdodCIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzFBMEIyRSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzM0MTg1OCIvPjwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9InN1biIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI0ZGOUUzRCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI0ZGM0VBNSIvPjwvbGluZWFyR3JhZGllbnQ+CiAgICA8Y2xpcFBhdGggaWQ9InBpbiI+PHBhdGggZD0iTTI1NiA5MmMtNjYgMC0xMTggNTEtMTE4IDExNiAwIDg2IDExOCAyMTIgMTE4IDIxMnMxMTgtMTI2IDExOC0yMTJjMC02NS01Mi0xMTYtMTE4LTExNnoiLz48L2NsaXBQYXRoPgogICAgPGZpbHRlciBpZD0iZ2xvdyIgeD0iLTMwJSIgeT0iLTMwJSIgd2lkdGg9IjE2MCUiIGhlaWdodD0iMTYwJSI+PGZlR2F1c3NpYW5CbHVyIHN0ZERldmlhdGlvbj0iNyIgcmVzdWx0PSJiIi8+PGZlTWVyZ2U+PGZlTWVyZ2VOb2RlIGluPSJiIi8+PGZlTWVyZ2VOb2RlIGluPSJTb3VyY2VHcmFwaGljIi8+PC9mZU1lcmdlPjwvZmlsdGVyPgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9IjExMiIgZmlsbD0idXJsKCNuaWdodCkiLz4KICA8ZyBjbGlwLXBhdGg9InVybCgjcGluKSI+CiAgICA8cmVjdCB4PSIxMzAiIHk9Ijg4IiB3aWR0aD0iMjUyIiBoZWlnaHQ9IjM0MCIgZmlsbD0iIzFGMEQzNiIvPgogICAgPGNpcmNsZSBjeD0iMjU2IiBjeT0iMjI2IiByPSI3OCIgZmlsbD0idXJsKCNzdW4pIi8+CiAgICA8ZyBmaWxsPSIjMUYwRDM2Ij48cmVjdCB4PSIxNzAiIHk9IjIzMiIgd2lkdGg9IjE3MiIgaGVpZ2h0PSI3Ii8+PHJlY3QgeD0iMTcwIiB5PSIyNTIiIHdpZHRoPSIxNzIiIGhlaWdodD0iMTAiLz48cmVjdCB4PSIxNzAiIHk9IjI3NiIgd2lkdGg9IjE3MiIgaGVpZ2h0PSIxMyIvPjwvZz4KICAgIDxyZWN0IHg9IjEzMCIgeT0iMzA0IiB3aWR0aD0iMjUyIiBoZWlnaHQ9IjEzMCIgZmlsbD0iIzFBMEIyRSIvPgogICAgPGcgc3Ryb2tlPSIjMTZFMEQwIiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iLjkiPjxwYXRoIGQ9Ik0yMDAgMzMwaDExMiIvPjxwYXRoIGQ9Ik0yMjYgMzU0aDYwIi8+PHBhdGggZD0iTTI0NiAzNzZoMjAiLz48L2c+CiAgPC9nPgogIDxwYXRoIGQ9Ik0yNTYgOTJjLTY2IDAtMTE4IDUxLTExOCAxMTYgMCA4NiAxMTggMjEyIDExOCAyMTJzMTE4LTEyNiAxMTgtMjEyYzAtNjUtNTItMTE2LTExOC0xMTZ6IiBmaWxsPSJub25lIiBzdHJva2U9IiNGRjNFQTUiIHN0cm9rZS13aWR0aD0iMTIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGZpbHRlcj0idXJsKCNnbG93KSIvPgo8bWV0YWRhdGE+PGMycGE6bWFuaWZlc3Q+QUFBV2dtcDFiV0lBQUFBZWFuVnRaR015Y0dFQUVRQVFnQUFBcWdBNG0zRURZekp3WVFBQUFCWmNhblZ0WWdBQUFFZHFkVzFrWXpKdFlRQVJBQkNBQUFDcUFEaWJjUU4xY200Nll6SndZVG81WVRJNU5EVmpZeTFqWmpBM0xUUXpaVEV0T1dObE55MWhOVFEzWXpkaFpEaGxOVElBQUFBRGwycDFiV0lBQUFBcGFuVnRaR015WVhNQUVRQVFnQUFBcWdBNG0zRURZekp3WVM1aGMzTmxjblJwYjI1ekFBQUFBTHhxZFcxaUFBQUFSR3AxYldSalltOXlBQkVBRUlBQUFLb0FPSnR4RTJNeWNHRXVhVzVuY21Wa2FXVnVkQzUyTXdBQUFBQVlZekp6YUIreXQ0YzJiNzRYRko4NWdMV3JUNVlBQUFCd1kySnZjcU5wWkdNNlptOXliV0YwYldsdFlXZGxMM04yWnl0NGJXeHFhVzV6ZEdGdVkyVkpSSGdzZUcxd09tbHBaRHBsTnpWa01qZzBPUzFqTmpnMUxUUmlOV0l0T1RWa05pMDJZamt4T1dKbFlURTRaRFpzY21Wc1lYUnBiMjV6YUdsd2FIQmhjbVZ1ZEU5bUFBQUI0bXAxYldJQUFBQkJhblZ0WkdOaWIzSUFFUUFRZ0FBQXFnQTRtM0VUWXpKd1lTNWhZM1JwYjI1ekxuWXlBQUFBQUJoak1uTm9MOUhKR2Fva0tNQ3RsUlhwU0tPT2tnQUFBWmxqWW05eW9tZGhZM1JwYjI1emdxSm1ZV04wYVc5dWEyTXljR0V1YjNCbGJtVmthbkJoY21GdFpYUmxjbk9oYTJsdVozSmxaR2xsYm5SemdhSmpkWEpzZUMxelpXeG1JMnAxYldKbVBXTXljR0V1WVhOelpYSjBhVzl1Y3k5ak1uQmhMbWx1WjNKbFpHbGxiblF1ZGpOa2FHRnphRmdnQlliUmwxSXRxVnFQOEdQVHEyNE1jWkJHQlpBdGVnS1cxamNPN1drL1E3aWtabUZqZEdsdmJuZ2RZMjl0TG1GdWRHaHliM0JwWXk1amJHRjFaR1V1Y0hKdmRtbGtaV1JxY0dGeVlXMWxkR1Z5YzZGNEgyTnZiUzVoYm5Sb2NtOXdhV011YjNKcFoybHVMV052Ym1acFpHVnVZMlZuZFc1cmJtOTNibXRrWlhOamNtbHdkR2x2Ym5obVEyeGhkV1JsSUhCeWIzWnBaR1ZrSUhSb2FYTWdabWxzWlNCaGRDQjBhR1VnY21WeGRXVnpkQ0J2WmlCaElIVnpaWElnWVc1a0lHMWhlU0JvWVhabElHTnlaV0YwWldRZ2IzSWdiVzlrYVdacFpXUWdkR2hsSUdacGJHVWdZMjl1ZEdWdWRITXViWE52Wm5SM1lYSmxRV2RsYm5TaFpHNWhiV1ZtUTJ4aGRXUmxjbUZzYkVGamRHbHZibk5KYm1Oc2RXUmxaUFVBQUFESWFuVnRZZ0FBQUVCcWRXMWtZMkp2Y2dBUkFCQ0FBQUNxQURpYmNSTmpNbkJoTG1oaGMyZ3VaR0YwWVFBQUFBQVlZekp6YUlyREl2bEV0M1BvdER5Mkk2TzhtcllBQUFDQVkySnZjcVZqWVd4blpuTm9ZVEkxTm1Od1lXUk1BQUFBQUFBQUFBQUFBQUFBWkdoaGMyaFlJRk1RQUNRNkNwMWwzTE0xMmpHWTZabUljZHJVWmNSSWgxMEkzT3dJTDhkK1pHNWhiV1Z1YW5WdFltWWdiV0Z1YVdabGMzUnFaWGhqYkhWemFXOXVjNEdpWlhOMFlYSjBHUVl0Wm14bGJtZDBhQmtlQkFBQUFqNXFkVzFpQUFBQUoycDFiV1JqTW1Oc0FCRUFFSUFBQUtvQU9KdHhBMk15Y0dFdVkyeGhhVzB1ZGpJQUFBQUNEMk5pYjNLbFkyRnNaMlp6YUdFeU5UWnBjMmxuYm1GMGRYSmxlRTF6Wld4bUkycDFiV0ptUFM5ak1uQmhMM1Z5Ympwak1uQmhPamxoTWprME5XTmpMV05tTURjdE5ETmxNUzA1WTJVM0xXRTFORGRqTjJGa09HVTFNaTlqTW5CaExuTnBaMjVoZEhWeVpXcHBibk4wWVc1alpVbEVlQ3g0YlhBNmFXbGtPalV3WmpsaU5UYzFMV00wT1RjdE5HSXdNaTFpTnpVeUxUUmxOMkkwWXpWaE1UUTJabkpqY21WaGRHVmtYMkZ6YzJWeWRHbHZibk9Eb21OMWNteDRMWE5sYkdZamFuVnRZbVk5WXpKd1lTNWhjM05sY25ScGIyNXpMMk15Y0dFdWFXNW5jbVZrYVdWdWRDNTJNMlJvWVhOb1dDQUZodEdYVWkycFdvL3dZOU9yYmd4eGtFWUZrQzE2QXBiV053N3RhVDlEdUtKamRYSnNlQ3B6Wld4bUkycDFiV0ptUFdNeWNHRXVZWE56WlhKMGFXOXVjeTlqTW5CaExtRmpkR2x2Ym5NdWRqSmthR0Z6YUZnZ0dvOFJhLzVaTW1zOUdtelNZcmxySlB5dDVMZjRpdVdMdkJ1QmJNK2RNN21pWTNWeWJIZ3BjMlZzWmlOcWRXMWlaajFqTW5CaExtRnpjMlZ5ZEdsdmJuTXZZekp3WVM1b1lYTm9MbVJoZEdGa2FHRnphRmdnMEdXODd3Z1ZndGxzdkFZZDAxSjRtdDh3VUJUc2hmbXV1cXdBdnpwS0xyZDBZMnhoYVcxZloyVnVaWEpoZEc5eVgybHVabStqWkc1aGJXVnZRVzUwYUhKdmNHbGpJRVpwYkdWelozWmxjbk5wYjI1bE1TNHdMakJyYzNCbFkxWmxjbk5wYjI1bE1pNDBMakFBQUJBNGFuVnRZZ0FBQUNocWRXMWtZekpqY3dBUkFCQ0FBQUNxQURpYmNRTmpNbkJoTG5OcFoyNWhkSFZ5WlFBQUFCQUlZMkp2Y3RLRVdRSVNvZ0VtR0NGWkFnb3dnZ0lHTUlJQmphQURBZ0VDQWhSQTVhQUs3c0k1MEw2NGcvb0dRZ1U5WjFVVEFEQUtCZ2dxaGtqT1BRUURBekJKTVJjd0ZRWURWUVFLRXc1QmJuUm9jbTl3YVdNc0lGQkNRekV1TUN3R0ExVUVBeE1sUVc1MGFISnZjR2xqSUVOdmJuUmxiblFnUTNKbFpHVnVkR2xoYkhNZ1VtOXZkQ0JEUVRBZUZ3MHlOakE0TURjeE9EUXpOVFphRncweU9EQTRNRFl4T1RRek5UWmFNRVF4RnpBVkJnTlZCQW9URGtGdWRHaHliM0JwWXl3Z1VFSkRNU2t3SndZRFZRUURFeUJCYm5Sb2NtOXdhV01nUTJ4aGRXUmxJRU52Ym5SbGJuUWdVMmxuYm1sdVp6QlpNQk1HQnlxR1NNNDlBZ0VHQ0NxR1NNNDlBd0VIQTBJQUJKaDZDbXZMVUJnRkZOVTB2VUtsT1Z0RTZkamQxN0w1U3V3WDBMZW1GaXNCTTNka2QvM2N5anhGQTNRbzVTNDZmWDAvaWhZMFZaN21mYjlLRjcwM3Q1T2pXREJXTUE0R0ExVWREd0VCL3dRRUF3SUhnREFWQmdOVkhTVUVEakFNQmdvckJnRUVBWVBvWGdJQk1Bd0dBMVVkRXdFQi93UUNNQUF3SHdZRFZSMGpCQmd3Rm9BVXpsSGlCSUZPWkZzaitPUEV6NW8rbk1IWFhNSXdDZ1lJS29aSXpqMEVBd01EWndBd1pBSXdNWE1kRko0QmV0TExWWTdPUnVFOW5vcWJiQVpPWm4vYUFyWHlUd0ZBWmZLclB6eEYydlBvSk5mMStVQ2RnMVhHQWpCd1gxemQ5V0dxWWtxbUw1U0ZxdzFReVNqcjF6SmZwSk05KzFyZER3U1BMTU9QT2pLdWlYam9VL3BVVWVHOVJ3bWhZM0JoWkZrTm5nQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBUFpZUUlvdDdMSzNZRk9BNmtWSDQyTzEyVldONEtIUWxpY0hPb2RydHRpWmVTbTdVdUpIQVBMUEVJK29WTHA3NkQ2N0ZoejJFSU14VHZ3WTYxU1M5WlNKR0prPTwvYzJwYTptYW5pZmVzdD48L21ldGFkYXRhPjwvc3ZnPgo=" alt="" width="40" height="40"><h1>Guía de <span>Leonida</span></h1><small>GTA VI · guía no oficial</small></div>
-    <label class="ctrl" for="cap">Voy por
-      <select id="cap">
-        <option value="0">el Prólogo</option><option value="1">el Capítulo 1</option><option value="2">el Capítulo 2</option>
-        <option value="3">el Capítulo 3</option><option value="4">el Capítulo 4</option><option value="5">el Capítulo 5</option><option value="6">el final (todo visto)</option>
+    <a class="brand" href="#inicio" aria-label="Inicio"><img class="logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB4bWxuczpjMnBhPSJodHRwOi8vYzJwYS5vcmcvbWFuaWZlc3QiPgogIDxkZWZzPgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJuaWdodCIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iIzFBMEIyRSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzM0MTg1OCIvPjwvbGluZWFyR3JhZGllbnQ+CiAgICA8bGluZWFyR3JhZGllbnQgaWQ9InN1biIgeDE9IjAiIHkxPSIwIiB4Mj0iMCIgeTI9IjEiPjxzdG9wIG9mZnNldD0iMCIgc3RvcC1jb2xvcj0iI0ZGOUUzRCIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iI0ZGM0VBNSIvPjwvbGluZWFyR3JhZGllbnQ+CiAgICA8Y2xpcFBhdGggaWQ9InBpbiI+PHBhdGggZD0iTTI1NiA5MmMtNjYgMC0xMTggNTEtMTE4IDExNiAwIDg2IDExOCAyMTIgMTE4IDIxMnMxMTgtMTI2IDExOC0yMTJjMC02NS01Mi0xMTYtMTE4LTExNnoiLz48L2NsaXBQYXRoPgogICAgPGZpbHRlciBpZD0iZ2xvdyIgeD0iLTMwJSIgeT0iLTMwJSIgd2lkdGg9IjE2MCUiIGhlaWdodD0iMTYwJSI+PGZlR2F1c3NpYW5CbHVyIHN0ZERldmlhdGlvbj0iNyIgcmVzdWx0PSJiIi8+PGZlTWVyZ2U+PGZlTWVyZ2VOb2RlIGluPSJiIi8+PGZlTWVyZ2VOb2RlIGluPSJTb3VyY2VHcmFwaGljIi8+PC9mZU1lcmdlPjwvZmlsdGVyPgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9IjExMiIgZmlsbD0idXJsKCNuaWdodCkiLz4KICA8ZyBjbGlwLXBhdGg9InVybCgjcGluKSI+CiAgICA8cmVjdCB4PSIxMzAiIHk9Ijg4IiB3aWR0aD0iMjUyIiBoZWlnaHQ9IjM0MCIgZmlsbD0iIzFGMEQzNiIvPgogICAgPGNpcmNsZSBjeD0iMjU2IiBjeT0iMjI2IiByPSI3OCIgZmlsbD0idXJsKCNzdW4pIi8+CiAgICA8ZyBmaWxsPSIjMUYwRDM2Ij48cmVjdCB4PSIxNzAiIHk9IjIzMiIgd2lkdGg9IjE3MiIgaGVpZ2h0PSI3Ii8+PHJlY3QgeD0iMTcwIiB5PSIyNTIiIHdpZHRoPSIxNzIiIGhlaWdodD0iMTAiLz48cmVjdCB4PSIxNzAiIHk9IjI3NiIgd2lkdGg9IjE3MiIgaGVpZ2h0PSIxMyIvPjwvZz4KICAgIDxyZWN0IHg9IjEzMCIgeT0iMzA0IiB3aWR0aD0iMjUyIiBoZWlnaHQ9IjEzMCIgZmlsbD0iIzFBMEIyRSIvPgogICAgPGcgc3Ryb2tlPSIjMTZFMEQwIiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgb3BhY2l0eT0iLjkiPjxwYXRoIGQ9Ik0yMDAgMzMwaDExMiIvPjxwYXRoIGQ9Ik0yMjYgMzU0aDYwIi8+PHBhdGggZD0iTTI0NiAzNzZoMjAiLz48L2c+CiAgPC9nPgogIDxwYXRoIGQ9Ik0yNTYgOTJjLTY2IDAtMTE4IDUxLTExOCAxMTYgMCA4NiAxMTggMjEyIDExOCAyMTJzMTE4LTEyNiAxMTgtMjEyYzAtNjUtNTItMTE2LTExOC0xMTZ6IiBmaWxsPSJub25lIiBzdHJva2U9IiNGRjNFQTUiIHN0cm9rZS13aWR0aD0iMTIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGZpbHRlcj0idXJsKCNnbG93KSIvPgo8bWV0YWRhdGE+PGMycGE6bWFuaWZlc3Q+QUFBV2dtcDFiV0lBQUFBZWFuVnRaR015Y0dFQUVRQVFnQUFBcWdBNG0zRURZekp3WVFBQUFCWmNhblZ0WWdBQUFFZHFkVzFrWXpKdFlRQVJBQkNBQUFDcUFEaWJjUU4xY200Nll6SndZVG81WVRJNU5EVmpZeTFqWmpBM0xUUXpaVEV0T1dObE55MWhOVFEzWXpkaFpEaGxOVElBQUFBRGwycDFiV0lBQUFBcGFuVnRaR015WVhNQUVRQVFnQUFBcWdBNG0zRURZekp3WVM1aGMzTmxjblJwYjI1ekFBQUFBTHhxZFcxaUFBQUFSR3AxYldSalltOXlBQkVBRUlBQUFLb0FPSnR4RTJNeWNHRXVhVzVuY21Wa2FXVnVkQzUyTXdBQUFBQVlZekp6YUIreXQ0YzJiNzRYRko4NWdMV3JUNVlBQUFCd1kySnZjcU5wWkdNNlptOXliV0YwYldsdFlXZGxMM04yWnl0NGJXeHFhVzV6ZEdGdVkyVkpSSGdzZUcxd09tbHBaRHBsTnpWa01qZzBPUzFqTmpnMUxUUmlOV0l0T1RWa05pMDJZamt4T1dKbFlURTRaRFpzY21Wc1lYUnBiMjV6YUdsd2FIQmhjbVZ1ZEU5bUFBQUI0bXAxYldJQUFBQkJhblZ0WkdOaWIzSUFFUUFRZ0FBQXFnQTRtM0VUWXpKd1lTNWhZM1JwYjI1ekxuWXlBQUFBQUJoak1uTm9MOUhKR2Fva0tNQ3RsUlhwU0tPT2tnQUFBWmxqWW05eW9tZGhZM1JwYjI1emdxSm1ZV04wYVc5dWEyTXljR0V1YjNCbGJtVmthbkJoY21GdFpYUmxjbk9oYTJsdVozSmxaR2xsYm5SemdhSmpkWEpzZUMxelpXeG1JMnAxYldKbVBXTXljR0V1WVhOelpYSjBhVzl1Y3k5ak1uQmhMbWx1WjNKbFpHbGxiblF1ZGpOa2FHRnphRmdnQlliUmwxSXRxVnFQOEdQVHEyNE1jWkJHQlpBdGVnS1cxamNPN1drL1E3aWtabUZqZEdsdmJuZ2RZMjl0TG1GdWRHaHliM0JwWXk1amJHRjFaR1V1Y0hKdmRtbGtaV1JxY0dGeVlXMWxkR1Z5YzZGNEgyTnZiUzVoYm5Sb2NtOXdhV011YjNKcFoybHVMV052Ym1acFpHVnVZMlZuZFc1cmJtOTNibXRrWlhOamNtbHdkR2x2Ym5obVEyeGhkV1JsSUhCeWIzWnBaR1ZrSUhSb2FYTWdabWxzWlNCaGRDQjBhR1VnY21WeGRXVnpkQ0J2WmlCaElIVnpaWElnWVc1a0lHMWhlU0JvWVhabElHTnlaV0YwWldRZ2IzSWdiVzlrYVdacFpXUWdkR2hsSUdacGJHVWdZMjl1ZEdWdWRITXViWE52Wm5SM1lYSmxRV2RsYm5TaFpHNWhiV1ZtUTJ4aGRXUmxjbUZzYkVGamRHbHZibk5KYm1Oc2RXUmxaUFVBQUFESWFuVnRZZ0FBQUVCcWRXMWtZMkp2Y2dBUkFCQ0FBQUNxQURpYmNSTmpNbkJoTG1oaGMyZ3VaR0YwWVFBQUFBQVlZekp6YUlyREl2bEV0M1BvdER5Mkk2TzhtcllBQUFDQVkySnZjcVZqWVd4blpuTm9ZVEkxTm1Od1lXUk1BQUFBQUFBQUFBQUFBQUFBWkdoaGMyaFlJRk1RQUNRNkNwMWwzTE0xMmpHWTZabUljZHJVWmNSSWgxMEkzT3dJTDhkK1pHNWhiV1Z1YW5WdFltWWdiV0Z1YVdabGMzUnFaWGhqYkhWemFXOXVjNEdpWlhOMFlYSjBHUVl0Wm14bGJtZDBhQmtlQkFBQUFqNXFkVzFpQUFBQUoycDFiV1JqTW1Oc0FCRUFFSUFBQUtvQU9KdHhBMk15Y0dFdVkyeGhhVzB1ZGpJQUFBQUNEMk5pYjNLbFkyRnNaMlp6YUdFeU5UWnBjMmxuYm1GMGRYSmxlRTF6Wld4bUkycDFiV0ptUFM5ak1uQmhMM1Z5Ympwak1uQmhPamxoTWprME5XTmpMV05tTURjdE5ETmxNUzA1WTJVM0xXRTFORGRqTjJGa09HVTFNaTlqTW5CaExuTnBaMjVoZEhWeVpXcHBibk4wWVc1alpVbEVlQ3g0YlhBNmFXbGtPalV3WmpsaU5UYzFMV00wT1RjdE5HSXdNaTFpTnpVeUxUUmxOMkkwWXpWaE1UUTJabkpqY21WaGRHVmtYMkZ6YzJWeWRHbHZibk9Eb21OMWNteDRMWE5sYkdZamFuVnRZbVk5WXpKd1lTNWhjM05sY25ScGIyNXpMMk15Y0dFdWFXNW5jbVZrYVdWdWRDNTJNMlJvWVhOb1dDQUZodEdYVWkycFdvL3dZOU9yYmd4eGtFWUZrQzE2QXBiV053N3RhVDlEdUtKamRYSnNlQ3B6Wld4bUkycDFiV0ptUFdNeWNHRXVZWE56WlhKMGFXOXVjeTlqTW5CaExtRmpkR2x2Ym5NdWRqSmthR0Z6YUZnZ0dvOFJhLzVaTW1zOUdtelNZcmxySlB5dDVMZjRpdVdMdkJ1QmJNK2RNN21pWTNWeWJIZ3BjMlZzWmlOcWRXMWlaajFqTW5CaExtRnpjMlZ5ZEdsdmJuTXZZekp3WVM1b1lYTm9MbVJoZEdGa2FHRnphRmdnMEdXODd3Z1ZndGxzdkFZZDAxSjRtdDh3VUJUc2hmbXV1cXdBdnpwS0xyZDBZMnhoYVcxZloyVnVaWEpoZEc5eVgybHVabStqWkc1aGJXVnZRVzUwYUhKdmNHbGpJRVpwYkdWelozWmxjbk5wYjI1bE1TNHdMakJyYzNCbFkxWmxjbk5wYjI1bE1pNDBMakFBQUJBNGFuVnRZZ0FBQUNocWRXMWtZekpqY3dBUkFCQ0FBQUNxQURpYmNRTmpNbkJoTG5OcFoyNWhkSFZ5WlFBQUFCQUlZMkp2Y3RLRVdRSVNvZ0VtR0NGWkFnb3dnZ0lHTUlJQmphQURBZ0VDQWhSQTVhQUs3c0k1MEw2NGcvb0dRZ1U5WjFVVEFEQUtCZ2dxaGtqT1BRUURBekJKTVJjd0ZRWURWUVFLRXc1QmJuUm9jbTl3YVdNc0lGQkNRekV1TUN3R0ExVUVBeE1sUVc1MGFISnZjR2xqSUVOdmJuUmxiblFnUTNKbFpHVnVkR2xoYkhNZ1VtOXZkQ0JEUVRBZUZ3MHlOakE0TURjeE9EUXpOVFphRncweU9EQTRNRFl4T1RRek5UWmFNRVF4RnpBVkJnTlZCQW9URGtGdWRHaHliM0JwWXl3Z1VFSkRNU2t3SndZRFZRUURFeUJCYm5Sb2NtOXdhV01nUTJ4aGRXUmxJRU52Ym5SbGJuUWdVMmxuYm1sdVp6QlpNQk1HQnlxR1NNNDlBZ0VHQ0NxR1NNNDlBd0VIQTBJQUJKaDZDbXZMVUJnRkZOVTB2VUtsT1Z0RTZkamQxN0w1U3V3WDBMZW1GaXNCTTNka2QvM2N5anhGQTNRbzVTNDZmWDAvaWhZMFZaN21mYjlLRjcwM3Q1T2pXREJXTUE0R0ExVWREd0VCL3dRRUF3SUhnREFWQmdOVkhTVUVEakFNQmdvckJnRUVBWVBvWGdJQk1Bd0dBMVVkRXdFQi93UUNNQUF3SHdZRFZSMGpCQmd3Rm9BVXpsSGlCSUZPWkZzaitPUEV6NW8rbk1IWFhNSXdDZ1lJS29aSXpqMEVBd01EWndBd1pBSXdNWE1kRko0QmV0TExWWTdPUnVFOW5vcWJiQVpPWm4vYUFyWHlUd0ZBWmZLclB6eEYydlBvSk5mMStVQ2RnMVhHQWpCd1gxemQ5V0dxWWtxbUw1U0ZxdzFReVNqcjF6SmZwSk05KzFyZER3U1BMTU9QT2pLdWlYam9VL3BVVWVHOVJ3bWhZM0JoWkZrTm5nQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBUFpZUUlvdDdMSzNZRk9BNmtWSDQyTzEyVldONEtIUWxpY0hPb2RydHRpWmVTbTdVdUpIQVBMUEVJK29WTHA3NkQ2N0ZoejJFSU14VHZ3WTYxU1M5WlNKR0prPTwvYzJwYTptYW5pZmVzdD48L21ldGFkYXRhPjwvc3ZnPgo=" alt=""><h1>Leo<span>nida</span></h1></a>
+    <label class="ctrl" for="cap"><span class="lbl">Voy por</span>
+      <select id="cap" aria-label="Voy por">
+        <option value="0">Prólogo</option><option value="1">Capítulo 1</option><option value="2">Capítulo 2</option>
+        <option value="3">Capítulo 3</option><option value="4">Capítulo 4</option><option value="5">Capítulo 5</option><option value="6">Final (todo visto)</option>
       </select></label>
-    <label class="ctrl switch" for="spo"><input type="checkbox" id="spo"> Mostrar spoilers</label>
+    <label class="ctrl switch" for="spo"><input type="checkbox" id="spo" aria-label="Mostrar spoilers"><span class="lbl">Spoilers</span></label>
   </div>
   <nav class="tabs" id="tabs" aria-label="Secciones"></nav>
 </header>
 <main id="main"></main>
+<nav class="bottom" id="bnav" aria-label="Navegación principal"></nav>
 </div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
@@ -985,7 +960,9 @@ const ROWY=[205,455,745,1040,1330,1625,1915,2210,2500,2790,3085,3375,3640];
 const ROWS="ABCDEFGHIJKLM";
 const FRAME={x0:92,x1:2713,y0:92,y1:3748};
 const GB="https://www.gtabase.com/gta-6/map/?feature=";
-const TABS=[["mapa","Mapa"],["historia","Historia"],["golpes","Golpes"],["secundarias","Extraños y locos"],["actividades","100 % y coleccionables"],["eventos","Eventos"],["armas","Armas"],["vehiculos","Vehículos"],["personajes","Personajes"],["finales","Finales"],["fuentes","Fuentes"]];
+const TABS=[["inicio","Inicio"],["mapa","Mapa"],["historia","Historia"],["golpes","Golpes"],["secundarias","Extraños y locos"],["actividades","100 %"],["trofeos","Trofeos"],["trucos","Trucos"],["dinero","Dinero"],["eventos","Eventos"],["armas","Armas"],["vehiculos","Vehículos"],["personajes","Personajes"],["finales","Finales"],["fuentes","Fuentes"]];
+const ICO={inicio:'<path d="M3 11 12 3l9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',mapa:'<path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2zM9 4v14M15 6v14"/>',historia:'<path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h11"/>',trucos:'<path d="M6 9h4M8 7v4M15 9h.01M18 11h.01M7 5h10a5 5 0 0 1 5 5v1a5 5 0 0 1-9 3h-2a5 5 0 0 1-9-3v-1a5 5 0 0 1 5-5z"/>',mas:'<path d="M4 6h16M4 12h16M4 18h16"/>'};
+const BNAV=[["inicio","Inicio"],["mapa","Mapa"],["historia","Historia"],["trucos","Trucos"],["mas","Más"]];
 const CHAPNAME=["Prólogo","Capítulo 1","Capítulo 2","Capítulo 3","Capítulo 4","Capítulo 5"];
 const PROT={Jason:["j","Jason"],Lucia:["l","Lucia"],Ambos:["a","Jason y Lucia"]};
 // Categoría de la lista 100 % → capa de GTABase
@@ -1040,10 +1017,11 @@ document.addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.tar
 // Pone un ojo en cada tarjeta o fila que tenga algún fragmento con spoilers
 function addEyes(root){
   root.querySelectorAll(".item,.card").forEach(box=>{
-    if(!box.querySelector("[data-sp]")||box.querySelector(":scope > .eye, :scope > .acts > .eye"))return;
+    if(!box.querySelector("[data-sp]")||box.querySelector(":scope > .eye, :scope > .acts > .eye, :scope > .hd > .eye"))return;
     const b=document.createElement("button"); b.type="button"; b.className="eye";
     const acts=box.classList.contains("item")&&box.querySelector(":scope > .acts");
-    if(acts)acts.prepend(b); else {box.classList.add("has-eye");box.prepend(b)}
+    const hd=!acts&&box.querySelector(":scope > .hd");
+    if(acts)acts.prepend(b); else if(hd)hd.querySelector(".fav")?hd.querySelector(".fav").before(b):hd.append(b); else {box.classList.add("has-eye");box.prepend(b)}
   });
   syncEyes(root);
 }
@@ -1074,8 +1052,8 @@ function editName(id){
 document.addEventListener("click",e=>{const b=e.target.closest("[data-pick]");if(b){const i=$("#nmin");if(i){i.value=b.dataset.pick;i.focus()}}});
 document.addEventListener("keydown",e=>{if(e.target.id==="nmin"&&e.key==="Enter"){e.preventDefault();document.querySelector("[data-savename]")?.click()}else if(e.key==="Escape"&&$("#modal"))closeModal()});
 function askCap(v){
-  const to=v>5?"el final":"el "+CHAPNAME[v], upto=v>5?"todos los capítulos":(v===1?"el Prólogo":"el Prólogo hasta el "+CHAPNAME[v-1]);
-  document.body.insertAdjacentHTML("beforeend",`<div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="mdt"><div class="mbox"><h3 id="mdt">¿Vas por ${esc(to)}?</h3><p>Si sigues, la guía mostrará <b>sin ocultar</b> las misiones de historia de ${esc(upto)}: nombres, descripciones, pasos, golpes y contenido relacionado.${v<=5?` Del ${esc(CHAPNAME[v])} solo se verán los nombres de las misiones; sus descripciones seguirán ocultas hasta que las marques como completadas.`:""}</p><div class="toolbar" style="margin:12px 0 0;justify-content:flex-end"><button class="btn" id="capNo">Cancelar</button><button class="btn primary" id="capOk" data-v="${v}">Mostrar y continuar</button></div></div></div>`);
+  const to=v>5?"el final":"el "+CHAPNAME[v], upto=v>5?"de todos los capítulos":(v===1?"del Prólogo":"desde el Prólogo hasta el "+CHAPNAME[v-1]);
+  document.body.insertAdjacentHTML("beforeend",`<div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="mdt"><div class="mbox"><h3 id="mdt">¿Vas por ${esc(to)}?</h3><p>Si sigues, la guía mostrará <b>sin ocultar</b> las misiones de historia ${esc(upto)}: nombres, descripciones, pasos, golpes y contenido relacionado.${v<=5?` Del ${esc(CHAPNAME[v])} solo se verán los nombres de las misiones; sus descripciones seguirán ocultas hasta que las marques como completadas.`:""}</p><div class="toolbar" style="margin:12px 0 0;justify-content:flex-end"><button class="btn" id="capNo">Cancelar</button><button class="btn primary" id="capOk" data-v="${v}">Mostrar y continuar</button></div></div></div>`);
   $("#capOk").focus();
 }
 function alertBox(msg){document.body.insertAdjacentHTML("beforeend",`<div id="modal" class="modal" role="alertdialog" aria-modal="true"><div class="mbox"><p>${esc(msg)}</p><div class="toolbar" style="justify-content:flex-end;margin:0"><button class="btn primary" id="capNo">Vale</button></div></div></div>`)}
@@ -1084,7 +1062,7 @@ function gridRef(x,y){let c=0,r=0,b=1e9;COLX.forEach((v,i)=>{const d=Math.abs(v-
 function protPill(p){if(!p||!PROT[p])return"";const[c,t]=PROT[p];return `<span class="pill ${c}">${t}</span>`}
 
 async function load(){
-  const names=["misiones","golpes","extranos_y_locos","finales","armas","vehiculos","actividades_coleccionables","eventos_aleatorios","personajes","zonas_leonida","mapa_oficial","fuentes","puntos","capas","pasos_misiones"];
+  const names=["misiones","golpes","extranos_y_locos","finales","armas","vehiculos","actividades_coleccionables","eventos_aleatorios","personajes","zonas_leonida","mapa_oficial","fuentes","puntos","capas","pasos_misiones","trucos","trofeos","dinero"];
   const res=await Promise.all(names.map(n=>fetch("datos/"+n+".json").then(r=>r.ok?r.json():null).catch(()=>null)));
   names.forEach((n,i)=>S.data[n]=res[i]);
   // Puntos de GTABase: si no vienen con la app, se usan los que hayas importado en este dispositivo
@@ -1099,7 +1077,7 @@ function vHistoria(){
   const ms=(S.data.misiones?.misiones||[]);
   const q=($("#q")?.value||"").toLowerCase();
   let h=`<h2 class="sec">Historia</h2><p class="lede">Las 109 misiones principales y 26 opcionales en orden, más 20 pasos o encargos que solo recoge PowerPyx (al final de cada capítulo). Marca las que completes. Lo que pertenece a capítulos que aún no has jugado sale oculto; las descripciones del capítulo en curso también, hasta que marques la misión.</p>
-  ${cap>0?`<div class="note warn">Vas por el ${cap>5?"final":CHAPNAME[cap]}: las misiones de historia ${cap>5?"de todos los capítulos":"desde el Prólogo hasta el "+CHAPNAME[cap-1]} se muestran sin ocultar, con su descripción y sus pasos.</div>`:""}<div class="note">Títulos en castellano de las guías de <a href="https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/historia-y-misiones" target="_blank" rel="noopener">Vandal</a> (prólogo y capítulos 1–2) y <a href="https://www.3djuegosguias.com/accion/todas-misiones-principales-gta-6-como-funcionan-capitulos-campana" target="_blank" rel="noopener">3DJuegos Guías</a> (capítulos 1–5), con el original en inglés al lado. Ninguna de las dos dice que sean los títulos oficiales del juego. Una etiqueta avisa cuando el nombre sale de una sola guía, cuando las guías discrepan o cuando lo he emparejado por orden. Pulsa ✎ junto a una misión para poner tú el nombre que veas en el juego; se guarda en este dispositivo y puedes copiarlo desde «Fuentes».</div>
+  ${cap>0?`<div class="note warn">Vas por el ${cap>5?"final":CHAPNAME[cap]}: las misiones de historia ${cap>5?"de todos los capítulos":"desde el Prólogo hasta el "+CHAPNAME[cap-1]} se muestran sin ocultar, con su descripción y sus pasos.</div>`:""}<details class="note"><summary>Sobre los nombres en castellano</summary>Títulos en castellano de las guías de <a href="https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/historia-y-misiones" target="_blank" rel="noopener">Vandal</a> (prólogo y capítulos 1–2) y <a href="https://www.3djuegosguias.com/accion/todas-misiones-principales-gta-6-como-funcionan-capitulos-campana" target="_blank" rel="noopener">3DJuegos Guías</a> (capítulos 1–5), con el original en inglés al lado. Ninguna de las dos dice que sean los títulos oficiales del juego. Una etiqueta avisa cuando el nombre sale de una sola guía, cuando las guías discrepan o cuando lo he emparejado por orden. Pulsa ✎ junto a una misión para poner tú el nombre que veas en el juego; se guarda en este dispositivo y puedes copiarlo desde «Fuentes y ajustes».</details>
   <div class="toolbar"><input class="search" id="q" type="search" placeholder="Buscar misión, lugar o personaje…" value="${esc(q)}"><button class="btn small" id="chapAll" type="button">Abrir o cerrar todos</button><label class="switch ctrl" style="color:var(--ink)" for="onlyMain"><input type="checkbox" id="onlyMain" ${store.get("onlyMain",false)?"checked":""}> Ocultar opcionales</label></div>`;
   const onlyMain=store.get("onlyMain",false);
   for(let c=0;c<=5;c++){
@@ -1115,7 +1093,7 @@ function vHistoria(){
       const meta=[mine_?spoil("ns"+m.id,c,`<span class="pill mine">Nombre tuyo</span>`,{inline:true}):(m.nombre_es&&unc)?spoil("ns"+m.id,c,`<span class="pill src" title="${esc((m.nombre_es_nota||"")+" Fuentes: "+(m.nombre_es_fuentes||[]).join(", "))}">Nombre: ${esc(m.nombre_es_estado)}</span>`,{inline:true}):(!m.nombre_es&&!mine_?'<span class="pill src">Sin nombre en castellano</span>':""),m.tipo==="opcional"?'<span class="pill">Opcional</span>':m.tipo==="paso_o_opcional_solo_powerpyx"?'<span class="pill src">Paso o encargo (solo PowerPyx)</span>':"",protPill(m.protagonista),m.perdible?'<span class="pill warn">Perdible</span>':"",m.golpe?spoil("g"+m.id,c,`<span class="pill heist">${esc(m.golpe)}</span>`,{inline:true}):""].join("");
       const det=missionDetail(m);
       const body=((m.descripcion||det)?spoil("d"+m.id,lvlDesc,`${m.descripcion?`<p class="desc">${esc(m.descripcion)}</p>`:""}${m.ubicacion_texto?`<div class="where">Dónde: <b>${esc(m.ubicacion_texto)}</b></div>`:""}${det}`):"")+(m.conflicto_fuentes?`<div class="where">Nota de fuentes: ${esc(m.conflicto_fuentes)}</div>`:"");
-      h+=`<li class="item ${d?"done":""}"><span class="num">${m.orden_gtabase??"·"}</span><div class="body">${name}<div class="meta">${meta}</div>${body}</div><div class="acts"><input type="checkbox" class="chk" data-done="${m.id}" ${d?"checked":""} aria-label="Completada: ${esc(esN)}"></div></li>`;
+      h+=`<li class="item ${d?"done":""}"><span class="num">${m.orden_gtabase??"·"}</span><div class="body">${name}<div class="meta">${meta}</div>${body}</div><div class="acts">${favBtn(m.id,esN,"historia",c)}<input type="checkbox" class="chk" data-done="${m.id}" ${d?"checked":""} aria-label="Completada: ${esc(esN)}"></div></li>`;
     }
     h+=`</ul></details>`;
   }
@@ -1123,11 +1101,14 @@ function vHistoria(){
 }
 function vGolpes(){
   const g=S.data.golpes?.golpes||[], ms=S.data.misiones?.misiones||[];
-  let h=`<h2 class="sec">Golpes</h2><p class="lede">Los dos grandes golpes de la historia y sus misiones de preparación. Los golpes menores (bancos, joyerías, préstamos, robos relámpago) están en «100 % y coleccionables».</p><div class="grid">`;
+  let h=`<h2 class="sec">Golpes</h2><p class="lede">Los dos grandes golpes de la historia, sus preparaciones y todo lo que influye en cómo salen. Los golpes menores (bancos, joyerías, préstamos) están en «100 %» y en «Dinero».</p><div class="grid">`;
   for(const x of g){
     const list=x.misiones.map(n=>{const m=ms.find(mm=>mm.nombre_original===n||mm.nombre_original.startsWith(n));return {n,m}});
     const dn=list.filter(o=>o.m&&isDone(o.m.id)).length;
-    h+=`<article class="card"><div class="k">${CHAPNAME[x.capitulo]}</div>${spoil("golpe-"+x.nombre,x.capitulo,`<h4>${esc(x.nombre)}</h4><div class="where">Objetivo: <b>${esc(x.objetivo)}</b> · Organiza: <b>${esc(x.organiza||"—")}</b></div><div class="prog">${dn}/${list.length} pasos completados</div><ol style="margin:8px 0 0;padding-left:20px">${list.map(o=>`<li>${esc(o.m?nm(o.m):o.n)}${o.m&&isDone(o.m.id)?" ✓":""}</li>`).join("")}</ol>`)}</article>`;
+    const agg=k=>list.flatMap(o=>(o.m?.[k]||[]).map(t=>({t,m:o.m})));
+    const sec=(tit,arr)=>arr.length?`<div class="dt">${tit}</div><ul class="steps">${arr.map(a=>`<li>${esc(subNames(a.t))} <span class="where">· ${esc(nm(a.m))}</span></li>`).join("")}</ul>`:"";
+    const extra=sec("Decisiones que cuentan",agg("decisiones"))+sec("Recompensas y lo que puedes perder",agg("recompensas"))+sec("Consejos",agg("consejos"));
+    h+=`<article class="card"><div class="k">${CHAPNAME[x.capitulo]} · <span class="prog">${dn}/${list.length}</span></div>${spoil("golpe-"+x.nombre,x.capitulo,`<h4>${esc(x.nombre)}</h4><div class="where">Objetivo: <b>${esc(x.objetivo)}</b> · Organiza: <b>${esc(x.organiza||"—")}</b></div><div class="bar big" style="margin:8px 0"><i style="width:${pct(dn,list.length)}%"></i></div><ol class="steps">${list.map(o=>`<li>${o.m?`<a href="#historia" style="color:var(--text)">${esc(nm(o.m))}</a>`:esc(o.n)}${o.m&&isDone(o.m.id)?' <span class="pill ok">Hecha</span>':""}</li>`).join("")}</ol>${extra?`<details class="det"><summary>Enfoques, decisiones y recompensas</summary>${extra}<p class="where">Resumen de los pasos de cada misión (PowerPyx). Para el detalle, abre la misión en «Historia».</p></details>`:""}`)}</article>`;
   }
   return h+`</div>`;
 }
@@ -1139,8 +1120,8 @@ function vSecundarias(){
     const id="sf"+i, n=l.misiones.length, dn=l.misiones.filter((_,j)=>isDone(id+"-"+j)).length;
     const flags=[l.cuenta_trofeo_strangers_freaks===true?'<span class="pill heist">Cuenta para el trofeo</span>':l.cuenta_trofeo_strangers_freaks===false?'<span class="pill">No cuenta</span>':'<span class="pill src">Sin dato</span>',protPill(l.protagonista)].join(" ");
     const ul=l.misiones.map((m,j)=>{const t=[m.perdible?'<span class="pill warn">Perdible</span>':"",m.solo_noche?'<span class="pill">Solo de noche</span>':"",m.protagonista?`<span class="pill">${esc(m.protagonista)}</span>`:"",m.sensible_tiempo?'<span class="pill warn">Por tiempo</span>':"",m.saltable?'<span class="pill">Se puede saltar</span>':"",m.trofeo?`<span class="pill src">🏆 ${esc(m.trofeo)}</span>`:"",m.nota?`<span class="pill src">${esc(m.nota)}</span>`:""].join(" ");
-      return `<li class="item ${isDone(id+"-"+j)?"done":""}" style="grid-template-columns:1fr auto"><div class="body"><span class="name">${esc(m.nombre_original)}</span><div class="meta">${t}</div></div><div class="acts"><input type="checkbox" class="chk" data-done="${id}-${j}" ${isDone(id+"-"+j)?"checked":""} aria-label="Completada: ${esc(m.nombre_original)}"></div></li>`}).join("");
-    h+=`<article class="card"><div class="k">${typeof l.capitulo_desbloqueo==="number"?"Desde el "+CHAPNAME[l.capitulo_desbloqueo]:"Cualquier capítulo"} · <span class="prog">${dn}/${n}</span></div>${spoil(id,lvl,`<h4>${esc(l.contacto)}</h4><div class="meta">${flags}</div><ul class="list">${ul}</ul>`)}</article>`;
+      return `<li class="item compact ${isDone(id+"-"+j)?"done":""}" style="grid-template-columns:1fr auto"><div class="body"><span class="name">${esc(m.nombre_original)}</span><div class="meta">${t}</div></div><div class="acts"><input type="checkbox" class="chk" data-done="${id}-${j}" ${isDone(id+"-"+j)?"checked":""} aria-label="Completada: ${esc(m.nombre_original)}"></div></li>`}).join("");
+    h+=`<article class="card"><div class="k">${typeof l.capitulo_desbloqueo==="number"?"Desde el "+CHAPNAME[l.capitulo_desbloqueo]:"Cualquier capítulo"} · <span class="prog">${dn}/${n}</span></div>${spoil(id,lvl,`<div class="hd"><h4>${esc(l.contacto)}</h4>${favBtn(id,l.contacto,"secundarias",lvl)}</div><div class="meta">${flags}</div><ul class="list">${ul}</ul>`)}</article>`;
   }
   return h+`</div>`;
 }
@@ -1171,37 +1152,42 @@ function vEventos(){
   let h=`<h2 class="sec">Eventos aleatorios</h2><p class="lede">Encuentros que surgen mientras exploras. Rockstar no ha publicado una lista y los mapas web dan cifras que no cuadran entre sí, así que aquí solo están los que la prensa ha descrito con detalle.</p><div class="note warn">Fiabilidad media: varios medios discrepan en recompensas y ubicaciones. Los pasos y el desenlace van ocultos.</div>
   <div class="toolbar"><button class="btn primary" data-showcats="random-event">Ver los ${countCats("random-event")} puntos de eventos en el mapa</button><a class="btn" href="${GB}random-event" target="_blank" rel="noopener">GTABase ↗</a></div><ul class="list">`;
   for(const e of E?.eventos||[]){
-    h+=`<li class="item ${isDone(e.id)?"done":""}" style="grid-template-columns:1fr auto"><div class="body"><span class="name">${esc(e.nombre)}</span><div class="where">Dónde: <b>${esc(e.ubicacion_texto)}</b>${e.requisitos&&e.requisitos!=="—"?` · Requisitos: <b>${esc(e.requisitos)}</b>`:""}</div>${spoil("ev-"+e.id,99,`<p class="desc"><b>Pasos:</b> ${esc(e.pasos)}</p><div class="where">Recompensa: <b>${esc(e.recompensa)}</b></div>`)}</div><div class="acts"><input type="checkbox" class="chk" data-done="${e.id}" ${isDone(e.id)?"checked":""} aria-label="Hecho: ${esc(e.nombre)}"></div></li>`;
+    h+=`<li class="item compact ${isDone(e.id)?"done":""}" style="grid-template-columns:1fr auto"><div class="body"><span class="name">${esc(e.nombre)}</span><div class="where">Dónde: <b>${esc(e.ubicacion_texto)}</b>${e.requisitos&&e.requisitos!=="—"?` · Requisitos: <b>${esc(e.requisitos)}</b>`:""}</div>${spoil("ev-"+e.id,99,`<p class="desc"><b>Pasos:</b> ${esc(e.pasos)}</p><div class="where">Recompensa: <b>${esc(e.recompensa)}</b></div>`)}</div><div class="acts"><input type="checkbox" class="chk" data-done="${e.id}" ${isDone(e.id)?"checked":""} aria-label="Hecho: ${esc(e.nombre)}"></div></li>`;
   }
   return h+`</ul>`;
 }
 function vArmas(){
-  const A=S.data.armas; const q=($("#q")?.value||"").toLowerCase();
-  const st=(A?.estandar||[]).filter(w=>!q||w.nombre.toLowerCase().includes(q)||(w.nombre_es||"").toLowerCase().includes(q));
-  const fire=st.filter(w=>w.tipo==="arma de fuego"), mel=st.filter(w=>w.tipo==="cuerpo a cuerpo"), ex=st.filter(w=>w.tipo!=="arma de fuego"&&w.tipo!=="cuerpo a cuerpo");
-  const fv=(A?.estandar||[]).filter(w=>isDone("w"+w.id)).length;
-  const li=w=>`<li class="item ${isDone("w"+w.id)?"done":""}" style="grid-template-columns:1fr auto;padding:6px 2px"><div class="body"><span class="name">${esc(w.nombre)}</span>${w.nombre_es?` <span class="where">· ${esc(w.nombre_es)}</span>`:""}</div><div class="acts"><input type="checkbox" class="chk" data-done="w${w.id}" ${isDone("w"+w.id)?"checked":""} aria-label="Conseguida: ${esc(w.nombre)}"></div></li>`;
-  const vars=(A?.variantes||[]).filter(v=>v.nombre&&(!q||v.nombre.toLowerCase().includes(q)));
-  return `<h2 class="sec">Armas</h2><p class="lede">${esc(A?._meta?.obtencion||"")}</p><div class="note">Para el 100 % hacen falta 50 de las 66 estándar. Llevas <b class="prog">${fv}/66</b>. La categoría y el precio de cada arma aún no los publica ninguna fuente fiable.</div>
-  <div class="toolbar"><input class="search" id="q" type="search" placeholder="Buscar arma…" value="${esc(q)}"><a class="btn" href="${GB}ammu-nation" target="_blank" rel="noopener">Ammu-Nation en GTABase ↗</a><a class="btn" href="${GB}unique-weapon" target="_blank" rel="noopener">Armas únicas en GTABase ↗</a></div>
-  <details class="fold" open><summary>Armas de fuego <span class="count">${fire.length}</span></summary><ul class="list cols">${fire.map(li).join("")}</ul></details>
-  <details class="fold" open><summary>Cuerpo a cuerpo <span class="count">${mel.length}</span></summary><ul class="list cols">${mel.map(li).join("")}</ul></details>
-  <details class="fold" open><summary>Explosivos y arrojadizas <span class="count">${ex.length}</span></summary><ul class="list cols">${ex.map(li).join("")}</ul></details>
-  <details class="fold"><summary>Variantes con nombre <span class="count">${vars.length} de 130</span></summary><ul class="cols">${vars.map(v=>`<li>${esc(v.nombre)}</li>`).join("")}</ul></details>`;
+  const A=S.data.armas; const q=($("#q")?.value||"").toLowerCase(); const f=S.fArm||"Todas"; const ord=store.get("armOrd","cat");
+  const st=(A?.estandar||[]);
+  const cats=[...new Set(st.map(w=>w.categoria||"Sin categoría"))];
+  const fv=st.filter(w=>isDone("w"+w.id)).length;
+  let ws=st.filter(w=>(f==="Todas"||(w.categoria||"Sin categoría")===f||(f==="Pendientes"&&!isDone("w"+w.id)))&&(!q||(w.nombre+" "+(w.nombre_es||"")+" "+(w.categoria||"")).toLowerCase().includes(q)));
+  if(ord==="precio")ws=[...ws].sort((a,b)=>(a.precio??1e9)-(b.precio??1e9));
+  const li=w=>`<li class="item compact ${isDone("w"+w.id)?"done":""}" style="grid-template-columns:1fr auto"><div class="body"><span class="name">${esc(w.nombre)}</span>${w.nombre_es?` <span class="where">· ${esc(w.nombre_es)}</span>`:""}<div class="meta"><span class="pill">${esc(w.categoria||"—")}</span><span class="pill ${w.precio?"mine":""}">${w.precio?w.precio.toLocaleString("es-ES")+" $":"Sin precio"}</span></div>${w.obtencion?`<div class="where">${esc(w.obtencion)}</div>`:""}${w.nombre_nota?`<div class="where"><span class="pill src">Nombre</span> ${esc(w.nombre_nota)}</div>`:""}</div><div class="acts"><input type="checkbox" class="chk" data-done="w${w.id}" ${isDone("w"+w.id)?"checked":""} aria-label="Conseguida: ${esc(w.nombre)}"></div></li>`;
+  let body="";
+  if(ord==="precio")body=`<ul class="list">${ws.map(li).join("")}</ul>`;
+  else for(const c of cats){const g=ws.filter(w=>(w.categoria||"Sin categoría")===c);if(g.length)body+=`<details class="fold" ${f!=="Todas"||q?"open":""}><summary>${esc(c)} <span class="count">${g.filter(w=>isDone("w"+w.id)).length}/${g.length}</span></summary><ul class="list">${g.map(li).join("")}</ul></details>`}
+  const vars=(A?.variantes||[]).filter(v=>v.nombre&&(!q||(v.nombre+" "+(v.ubicacion||"")).toLowerCase().includes(q)));
+  return `<h2 class="sec">Armas</h2><details class="note"><summary>Cómo se consiguen</summary>${esc(A?._meta?.obtencion||"")}</details><div class="note">Para el 100 % hacen falta 50 de las 66 estándar. Llevas <b class="prog">${fv}/66</b>.<br><span class="where">Categoría, precio y cómo conseguirla: una sola fuente (<a href="${esc(A?._meta?.fuente_precios?.url||"#")}" target="_blank" rel="noopener">KeenGamer</a>, 4/12/2026). Nadie publica todavía daño, alcance o cadencia fiables, así que la comparación es por precio y categoría.</span></div>
+  <div class="toolbar"><input class="search" id="q" type="search" placeholder="Buscar arma, variante o lugar…" value="${esc(q)}"><label class="ctrl" for="armOrd" style="color:var(--text)">Ordenar <select id="armOrd"><option value="cat" ${ord==="cat"?"selected":""}>Por categoría</option><option value="precio" ${ord==="precio"?"selected":""}>Por precio</option></select></label></div>
+  <div class="chips">${["Todas","Pendientes",...cats].map(c=>`<button class="chip" data-farm="${esc(c)}" aria-pressed="${f===c}">${esc(c)}</button>`).join("")}</div>
+  ${body||'<p class="empty">Nada con ese filtro.</p>'}
+  <details class="fold" ${q?"open":""}><summary>Variantes únicas <span class="count">${vars.length} con nombre</span></summary><p class="where">${esc(A?._meta?.variantes_nota||"")} Las que salen en misiones van ocultas según tu capítulo. Las variantes no cuentan para el 100 %.</p><ul class="list">${vars.map(v=>`<li class="item compact" style="grid-template-columns:1fr"><div class="body"><span class="name">${esc(v.nombre)}</span>${v.precio?` <span class="pill mine">${v.precio.toLocaleString("es-ES")} $</span>`:v.ubicacion?' <span class="pill">Gratis</span>':""}${v.nombre_fuente?` <span class="pill src">${esc(v.nombre_fuente)}</span>`:""}${v.ubicacion?`<div class="where">${(v.spoiler_capitulo||0)>0?spoil("var-"+v.nombre,v.spoiler_capitulo,esc(v.ubicacion),{inline:true}):esc(v.ubicacion)}</div>`:'<div class="where">Ubicación sin publicar</div>'}</div></li>`).join("")}</ul></details>`;
 }
 function vVehiculos(){
-  const V=S.data.vehiculos; const q=($("#q")?.value||"").toLowerCase(); const m=V?._meta||{};
-  let h=`<h2 class="sec">Vehículos</h2><p class="lede">Los 277 modelos base por clase (para el 100 % hay que escanear 200). Las variantes «Standout» son otras 280 y no cuentan.</p>
-  <div class="toolbar"><input class="search" id="q" type="search" placeholder="Buscar vehículo o marca…" value="${esc(q)}"><a class="btn" href="${GB}vehicle-spawn" target="_blank" rel="noopener">Apariciones en GTABase ↗</a><a class="btn" href="${GB}standout-vehicle" target="_blank" rel="noopener">Standout en GTABase ↗</a></div>
-  <div class="tw"><table class="t" style="margin-bottom:16px"><thead><tr><th>Dónde encontrar…</th><th>Zona</th></tr></thead><tbody>${Object.entries(m.aparicion||{}).map(([k,v])=>`<tr><td>${esc(k.replace(/_/g," "))}</td><td>${esc(v)}</td></tr>`).join("")}</tbody></table></div>`;
+  const V=S.data.vehiculos; const q=($("#q")?.value||"").toLowerCase(); const m=V?._meta||{}; const R=V?.mas_rapidos;
+  let h=`<h2 class="sec">Vehículos</h2><p class="lede">Los 277 modelos base por clase (para el 100 % hay que escanear 200 con WAiNK). Las variantes «Standout» son otras 280 y no cuentan.</p>
+  <div class="toolbar"><input class="search" id="q" type="search" placeholder="Buscar vehículo o marca…" value="${esc(q)}"></div>
+  ${R?`<details class="fold"><summary>Los más rápidos <span class="count">${R.lista.length}</span></summary><p class="where">${esc(R.nota)} <a href="${esc(R.url)}" target="_blank" rel="noopener">${esc(R.fuente)}</a>.</p><ol class="steps">${R.lista.map(x=>`<li><b>${esc(x.nombre)}</b> <span class="pill">${esc(x.clase)}</span> <span class="pill mine">${esc(x.velocidad)}</span><div class="where">${(x.spoiler_capitulo||0)>0?spoil("rap-"+x.nombre,x.spoiler_capitulo,esc(x.donde),{inline:true}):esc(x.donde)}</div></li>`).join("")}</ol></details>`:""}
+  <details class="fold"><summary>Dónde encontrar cada tipo</summary><div class="tw"><table class="t"><tbody>${Object.entries(m.aparicion||{}).map(([k,v])=>`<tr><td>${esc(k.replace(/_/g," "))}</td><td>${esc(v)}</td></tr>`).join("")}</tbody></table></div></details>`;
   let total=0;
   for(const c of V?.clases||[]){
     const vs=c.vehiculos.map((n,i)=>({n,id:"v"+c.clase+i})).filter(x=>x.n&&(!q||x.n.toLowerCase().includes(q)));
     if(q&&!vs.length)continue;
     const dn=c.vehiculos.filter((n,i)=>isDone("v"+c.clase+i)).length; total+=dn;
-    h+=`<details class="fold" ${q?"open":""}><summary>${esc(c.clase)} <span class="count">${dn}/${c.total}</span></summary><ul class="list cols">${vs.map(x=>`<li class="item ${isDone(x.id)?"done":""}" style="grid-template-columns:1fr auto;padding:4px 2px"><span class="name" style="font-weight:500">${esc(x.n)}</span><input type="checkbox" class="chk" data-done="${esc(x.id)}" ${isDone(x.id)?"checked":""} aria-label="Escaneado: ${esc(x.n)}"></li>`).join("")}${c.vehiculos.some(n=>!n)?`<li class="where">${c.vehiculos.filter(n=>!n).length} sin nombre en la fuente</li>`:""}</ul></details>`;
+    h+=`<details class="fold" ${q?"open":""}><summary>${esc(c.clase)} <span class="count">${dn}/${c.total}</span></summary><ul class="list cols">${vs.map(x=>`<li class="item compact ${isDone(x.id)?"done":""}" style="grid-template-columns:1fr auto;padding:2px"><span class="name" style="font-weight:400;align-self:center">${esc(x.n)}</span><input type="checkbox" class="chk" data-done="${esc(x.id)}" ${isDone(x.id)?"checked":""} aria-label="Escaneado: ${esc(x.n)}"></li>`).join("")}${c.vehiculos.some(n=>!n)?`<li class="where">${c.vehiculos.filter(n=>!n).length} sin nombre en la fuente</li>`:""}</ul></details>`;
   }
-  return h+`<p class="where" style="margin-top:12px">Escaneados: <b class="prog">${total}/277</b></p>`;
+  return h+`<p class="where" style="margin-top:12px">Escaneados: <b class="prog">${total}/277</b> (200 para el 100 %)</p>`;
 }
 function vPersonajes(){
   const P=S.data.personajes?.personajes||[]; const q=($("#q")?.value||"").toLowerCase();
@@ -1220,12 +1206,126 @@ function vFinales(){
 }
 function vFuentes(){
   const Fs=S.data.fuentes, M=S.data.mapa_oficial;
-  return `<h2 class="sec">Fuentes y mapa</h2>
+  return `<h2 class="sec">Fuentes y ajustes</h2>
   <div class="card" style="margin-bottom:16px"><div class="k">Mapa oficial</div><h4>${esc(M?.titulo_oficial)}</h4><p class="desc">Imagen publicada por Rockstar Games en <a href="https://www.rockstargames.com/VI/media" target="_blank" rel="noopener">rockstargames.com/VI/media</a> (2.805 × 3.840 px). © Rockstar Games / Take-Two Interactive. Se usa aquí para uso personal y no comercial.</p><p class="where">Cuadrícula de referencia del propio mapa: columnas 1–9, filas A–M.</p><p class="desc">Ubicaciones: ${(S.data.puntos||[]).length.toLocaleString("es-ES")} puntos del <a href="https://www.gtabase.com/gta-6/map/" target="_blank" rel="noopener">mapa interactivo de GTABase</a> (© GTABase), copiados el 29/11/2026 solo para uso privado. Se han trasladado al mapa oficial con una transformación afín calculada superponiendo la silueta de tierra de ambos mapas; a la escala del mapa, el desfase debería quedarse en unas decenas de metros del juego.</p></div>
   <div class="card" style="margin-bottom:16px"><div class="k">Ubicaciones privadas</div><p class="desc">${S.puntosImportados?`Tienes ${(S.data.puntos||[]).length.toLocaleString("es-ES")} puntos importados en este dispositivo.`:(S.data.puntos||[]).length?"Los puntos vienen incluidos en esta copia de la app.":"Esta copia no incluye los puntos de GTABase. Importa tu archivo privado <b>puntos.json</b> para verlos en el mapa; se guarda solo en este dispositivo."}</p><div class="toolbar" style="margin:8px 0 0"><label class="btn">Importar puntos.json<input type="file" id="ptsFile" accept=".json,application/json" hidden></label>${S.puntosImportados?'<button class="btn" id="ptsDel">Borrar puntos importados</button>':""}</div></div>
   <div class="tw"><table class="t"><thead><tr><th>Fuente</th><th>Nota</th></tr></thead><tbody>${(Fs?.fuentes||[]).map(f=>`<tr><td><a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.id)}</a></td><td>${esc(f.nota)}</td></tr>`).join("")}</tbody></table></div>
   <p class="where">Guía no oficial. No está afiliada a Rockstar Games ni a GTABase. Datos recopilados el 29/11/2026.</p>
-  <div class="toolbar" style="margin-top:16px"><button class="btn" id="resetRev">Volver a ocultar todos los spoilers</button><button class="btn" id="copyMine">Copiar mis marcadores (JSON)</button><button class="btn" id="copyNames">Copiar mis nombres de misiones (JSON)</button><button class="btn" id="pasteNames">Pegar nombres guardados</button></div><p class="where">Has editado ${Object.keys(myNames).length} nombres de misiones.</p>`;
+  <div class="toolbar" style="margin-top:16px"><button class="btn" id="resetRev">Volver a ocultar todos los spoilers</button><button class="btn" id="copyAll">Copiar todo mi progreso</button><button class="btn" id="pasteAll">Restaurar progreso</button><button class="btn" id="copyMine">Copiar mis marcadores (JSON)</button><button class="btn" id="copyNames">Copiar mis nombres de misiones (JSON)</button><button class="btn" id="pasteNames">Pegar nombres guardados</button></div><p class="where">Has editado ${Object.keys(myNames).length} nombres de misiones.</p>`;
+}
+
+/* ---------- Favoritos ---------- */
+let favs=store.get("fav",{});
+function favBtn(id,label,route,lvl=0){const on=!!favs[id];return `<button type="button" class="fav" data-fav="${esc(id)}" data-fl="${esc(label)}" data-fr="${esc(route)}" data-flv="${lvl}" aria-pressed="${on}" aria-label="${on?"Quitar de":"Añadir a"} favoritos: ${esc(label)}" title="Favorito">${on?"★":"☆"}</button>`}
+function toggleFav(b){const id=b.dataset.fav;if(favs[id])delete favs[id];else favs[id]={t:b.dataset.fl,r:b.dataset.fr,l:+b.dataset.flv||0,f:Date.now()};store.set("fav",favs);
+  const on=!!favs[id];document.querySelectorAll(`[data-fav="${CSS.escape(id)}"]`).forEach(x=>{x.setAttribute("aria-pressed",String(on));x.textContent=on?"★":"☆"});if(S.route==="inicio")render()}
+
+/* ---------- Progreso ---------- */
+function pct(a,b){return b?Math.min(100,Math.round(a/b*100)):0}
+function progreso(){
+  const ms=S.data.misiones?.misiones||[];
+  const L=S.data.extranos_y_locos?.lineas||[];
+  let sfT=0,sfD=0;L.forEach((l,i)=>l.misiones.forEach((_,j)=>{sfT++;if(isDone("sf"+i+"-"+j))sfD++}));
+  const C=(S.data.actividades_coleccionables?.categorias||[]).filter(c=>typeof c.requisito_100==="number");
+  const cien=C.length?Math.round(C.reduce((a,c)=>a+Math.min(1,store.get("cnt:"+c.nombre_original,0)/c.requisito_100),0)/C.length*100):0;
+  const T=S.data.trofeos?.trofeos||[], tD=T.filter(t=>isDone(t.id)).length;
+  const W=S.data.armas?.estandar||[], wD=W.filter(w=>isDone("w"+w.id)).length;
+  let vD=0;(S.data.vehiculos?.clases||[]).forEach(c=>c.vehiculos.forEach((n,i)=>{if(isDone("v"+c.clase+i))vD++}));
+  const K=(S.data.trucos?.grupos||[]).flatMap(g=>g.trucos), kD=K.filter(k=>isDone(k.id)).length;
+  const E=S.data.eventos_aleatorios?.eventos||[], eD=E.filter(e=>isDone(e.id)).length;
+  const hD=ms.filter(m=>isDone(m.id)).length;
+  const r=[
+    {k:"historia",n:"Historia",d:hD,t:ms.length,p:pct(hD,ms.length),x:"misiones"},
+    {k:"secundarias",n:"Extraños y locos",d:sfD,t:sfT,p:pct(sfD,sfT),x:"misiones"},
+    {k:"actividades",n:"Lista del 100 %",d:null,t:null,p:cien,x:"media de tus contadores"},
+    {k:"trofeos",n:"Trofeos",d:tD,t:T.length,p:pct(tD,T.length),x:"trofeos"},
+    {k:"armas",n:"Armas",d:wD,t:50,p:pct(wD,50),x:"para el 100 %"},
+    {k:"vehiculos",n:"Vehículos escaneados",d:vD,t:200,p:pct(vD,200),x:"para el 100 %"},
+    {k:"trucos",n:"Trucos desbloqueados",d:kD,t:K.length,p:pct(kD,K.length),x:"trucos"},
+    {k:"eventos",n:"Eventos aleatorios",d:eD,t:E.length,p:pct(eD,E.length),x:"de los descritos"},
+  ];
+  const global=Math.round((r[0].p+r[1].p+r[2].p+r[3].p)/4);
+  return {r,global};
+}
+const SECS=[["mapa","Mapa","Ubicaciones sobre el mapa oficial"],["historia","Historia","Misiones con pasos"],["golpes","Golpes","Los dos grandes golpes"],["secundarias","Extraños y locos","Misiones secundarias"],["actividades","100 %","Lista de compleción"],["trofeos","Trofeos","Los 55 y la hoja de ruta"],["trucos","Trucos","Los 61 códigos"],["dinero","Dinero","Cómo ganarlo por capítulo"],["eventos","Eventos","Eventos aleatorios"],["armas","Armas","Precios y variantes"],["vehiculos","Vehículos","Escaneo y los más rápidos"],["personajes","Personajes","Quién es quién"],["finales","Finales","Con spoilers"],["fuentes","Fuentes y ajustes","Copias, importación y créditos"]];
+function vInicio(){
+  const {r,global}=progreso(); const last=store.get("last",null); const sec=SECS.find(s=>s[0]===last);
+  const F=Object.entries(favs).sort((a,b)=>(b[1].f||0)-(a[1].f||0));
+  return `<h2 class="sec">Tu partida</h2><p class="lede">Vas por <b>${cap>5?"el final":"el "+esc(CHAPNAME[cap])}</b>. Cámbialo en el selector de capítulo de arriba cuando avances: la guía enseña sin ocultar lo de los capítulos que ya has jugado.</p>
+  ${sec?`<div class="toolbar"><a class="btn primary" href="#${sec[0]}">Seguir en ${esc(sec[1])}</a></div>`:""}
+  <article class="card" style="margin-bottom:12px"><div class="k">Progreso general</div><div class="stat"><b>${global} %</b><span>media de historia, extraños y locos, lista del 100 % y trofeos</span></div><div class="bar big"><i style="width:${global}%"></i></div></article>
+  <div class="card" style="padding:6px 16px">${r.map(x=>`<a class="prow" href="#${x.k}"><span class="pn">${esc(x.n)}<small>${x.d!=null?`${x.d}/${x.t} `:""}${esc(x.x)}</small></span><b>${x.p} %</b><span class="bar"><i style="width:${x.p}%"></i></span></a>`).join("")}</div>
+  <h3 class="sub">Favoritos</h3>
+  ${F.length?`<ul class="list">${F.map(([id,f])=>`<li class="item compact" style="grid-template-columns:1fr auto"><div class="body">${(a=>f.l>0?spoil("fv"+id,f.l,a,{inline:true}):a)(`<a href="#${esc(f.r)}" class="name" style="color:var(--text);text-decoration:none">${esc(f.t)}</a>`)}<div class="where">${esc((SECS.find(s=>s[0]===f.r)||[,f.r])[1])}</div></div><div class="acts">${favBtn(id,f.t,f.r,f.l)}</div></li>`).join("")}</ul>`:`<p class="empty">Aún no tienes favoritos. Toca la estrella ☆ en una misión, un trofeo, un truco o un método de dinero para tenerlo aquí a mano.</p>`}
+  <p class="where" style="margin-top:16px">El progreso se guarda solo en este dispositivo. Puedes copiarlo desde <a href="#fuentes">Fuentes y ajustes</a>.</p>`;
+}
+function vMas(){
+  return `<h2 class="sec">Todas las secciones</h2><div class="tiles">${SECS.map(s=>`<a class="tile" href="#${s[0]}">${esc(s[1])}<small>${esc(s[2])}</small></a>`).join("")}</div>`;
+}
+
+/* ---------- Trofeos ---------- */
+const GRADO={Platino:"platino",Oro:"oro",Plata:"plata",Bronce:"bronce"};
+function vTrofeos(){
+  const D=S.data.trofeos, T=D?.trofeos||[], M=D?._meta||{}; const q=($("#q")?.value||"").toLowerCase(); const f=S.fTro||"todos";
+  const dn=T.filter(t=>isDone(t.id)).length;
+  const okF=t=>f==="todos"||(f==="pend"&&!isDone(t.id))||(f==="hechos"&&isDone(t.id))||t.grado===f||(f==="Oro"&&t.grado==="Platino");
+  const list=T.filter(t=>okF(t)&&(!q||(t.nombre+" "+t.descripcion+" "+t.consejo).toLowerCase().includes(q)));
+  return `<h2 class="sec">Trofeos y logros</h2><p class="lede">Los ${M.total||55} trofeos de PS5 (los logros de Xbox son los mismos). Llevas <b class="prog">${dn}/${T.length}</b>. Los que destripan la historia salen ocultos según el capítulo por el que vas.</p>
+  <div class="bar big" style="margin-bottom:14px"><i style="width:${pct(dn,T.length)}%"></i></div>
+  <details class="note"><summary>Hoja de ruta para el platino</summary><p class="where">Dificultad ${esc(M.dificultad)} · ${esc(M.tiempo_platino)} · ${M.partidas_minimas} partida. ${esc(M.perdibles)} ${esc(M.trucos)}</p><ol class="steps">${(M.hoja_de_ruta||[]).map(x=>`<li>${esc(x)}</li>`).join("")}</ol><p class="where">${esc(M.nombres)}</p></details>
+  <div class="toolbar"><input class="search" id="q" type="search" placeholder="Buscar trofeo…" value="${esc(q)}"></div>
+  <div class="chips">${[["todos","Todos"],["pend","Pendientes"],["hechos","Conseguidos"],["Oro","Oro y platino"],["Plata","Plata"],["Bronce","Bronce"]].map(([k,n])=>`<button class="chip" data-ftro="${k}" aria-pressed="${f===k}">${n}</button>`).join("")}</div>
+  <ul class="list">${list.map(t=>{
+    const d=isDone(t.id), lvl=t.spoiler_capitulo||0;
+    const inner=`<span class="name">${esc(t.nombre)}</span><p class="desc">${esc(t.descripcion)}</p>${t.consejo?`<div class="where">${esc(t.consejo)}</div>`:""}${t.nota_fuentes?`<div class="where"><span class="pill src">Fuentes</span> ${esc(t.nota_fuentes)}</div>`:""}`;
+    return `<li class="item ${d?"done":""}" style="grid-template-columns:1fr auto"><div class="body"><div class="meta" style="margin:0 0 4px"><span class="pill ${GRADO[t.grado]||""}">${esc(t.grado)}</span>${t.oculto?'<span class="pill">Oculto en el juego</span>':""}</div>${lvl>cap||lvl>=99?spoil("tro-"+t.id,lvl,inner):inner}</div><div class="acts">${favBtn(t.id,t.nombre,"trofeos",lvl)}<input type="checkbox" class="chk" data-done="${t.id}" ${d?"checked":""} aria-label="Conseguido: ${esc(t.nombre)}"></div></li>`}).join("")||`<li class="empty">Nada con ese filtro.</li>`}</ul>
+  <p class="where" style="margin-top:12px">Fuentes: ${(M.urls||[]).map((u,i)=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc((M.fuentes||[])[i]||u)}</a>`).join(" · ")}. Descripciones y consejos redactados para esta guía.</p>`;
+}
+
+/* ---------- Trucos ---------- */
+function vTrucos(){
+  const D=S.data.trucos, M=D?._meta||{}, G=D?.grupos||[]; const q=($("#q")?.value||"").toLowerCase(); const f=S.fTru||"todos";
+  const all=G.flatMap(g=>g.trucos), dn=all.filter(t=>isDone(t.id)).length;
+  let h=`<h2 class="sec">Trucos</h2><p class="lede">Los ${M.total||61} trucos del modo historia. Marca los que ya tengas desbloqueados (llevas <b class="prog">${dn}/${all.length}</b>).</p>
+  <div class="note"><b>Cómo se meten.</b> ${esc(M.como_se_introducen)}<br><b>Cuándo funcionan.</b> ${esc(M.desbloqueo)}</div>
+  <div class="note warn"><b>Ojo:</b> ${esc(M.consecuencias)}</div>
+  <div class="toolbar"><input class="search" id="q" type="search" placeholder="Buscar truco o requisito…" value="${esc(q)}"></div>
+  <div class="chips">${[["todos","Todos"],...G.map(g=>[g.grupo,g.grupo]),["mios","Desbloqueados"]].map(([k,n])=>`<button class="chip" data-ftru="${esc(k)}" aria-pressed="${f===k}">${esc(n)}</button>`).join("")}</div>`;
+  for(const g of G){
+    if(f!=="todos"&&f!=="mios"&&f!==g.grupo)continue;
+    const ts=g.trucos.filter(t=>(f!=="mios"||isDone(t.id))&&(!q||(t.nombre_es+" "+t.nombre_original+" "+t.requisito+" "+t.efecto).toLowerCase().includes(q))); if(!ts.length)continue;
+    h+=`<h3 class="sub">${esc(g.grupo)} <span class="count where">${ts.length}</span></h3><div class="grid">`;
+    for(const t of ts){
+      h+=`<article class="card"><div class="hd"><div class="hdt"><h4>${esc(t.nombre_es)}</h4>${t.nombre_es!==t.nombre_original?`<div class="where">${esc(t.nombre_original)}</div>`:""}</div>${favBtn(t.id,t.nombre_es,"trucos")}</div>
+      <p class="desc" style="margin-top:4px">${esc(t.efecto)}</p>
+      <div class="seq" aria-label="Secuencia: ${esc(t.secuencia)}">${t.secuencia.split(" ").map(a=>`<i>${a}</i>`).join("")}</div>
+      <div class="where">Se desbloquea: <b>${esc(t.requisito)}</b></div>
+      <div class="meta" style="justify-content:space-between;align-items:center"><span class="pill ${/^Dos/.test(t.secuencia_estado)?"ok":"src"}">Secuencia: ${esc(t.secuencia_estado.toLowerCase())}</span><label class="switch" style="font-size:14px"><input type="checkbox" data-done="${t.id}" ${isDone(t.id)?"checked":""}> Desbloqueado</label></div></article>`;
+    }
+    h+=`</div>`;
+  }
+  return h+`<p class="where" style="margin-top:14px">Nombres en castellano traducidos para esta guía (no son los del juego). Fuentes: ${(M.urls||[]).map((u,i)=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc((M.fuentes||[])[i]||u)}</a>`).join(" · ")}.</p>`;
+}
+
+/* ---------- Dinero ---------- */
+function vDinero(){
+  const D=S.data.dinero, M=D?._meta||{}, X=D?.metodos||[];
+  let h=`<h2 class="sec">Cómo ganar dinero</h2><p class="lede">Métodos ordenados por el capítulo en que se desbloquean. Lo de capítulos que aún no has jugado sale oculto.</p>
+  <div class="note warn"><b>Cifras orientativas.</b> ${esc(M.aviso)}</div>
+  <div class="note"><b>Dinero en mano.</b> ${esc(M.dinero_en_mano)}</div>
+  <details class="note"><summary>BuckMe y Ahorros Familiares</summary>${spoil("din-buckme",M.buckme_capitulo||1,`<ul class="steps">${(M.buckme||[]).map(x=>`<li>${esc(x)}</li>`).join("")}</ul><div class="where">Fuente: ${esc(M.buckme_fuente)}</div>`)}</details>`;
+  for(let c=1;c<=5;c++){
+    const ms=X.filter(m=>m.capitulo===c); if(!ms.length)continue;
+    h+=`<h3 class="sub">Desde el ${CHAPNAME[c]}</h3><div class="grid">`;
+    for(const m of ms){
+      h+=`<article class="card"><div class="hd"><h4>${esc(m.nombre)}</h4>${favBtn(m.id,m.nombre,"dinero",m.capitulo)}</div>
+      <div class="where">Paga: <b>${esc(m.pago)}</b></div>
+      ${spoil(m.id,m.capitulo,`<p class="desc"><b>Qué hace falta:</b> ${esc(m.requisitos)}</p><p class="desc">${esc(m.consejos)}</p><div class="where">Riesgo: <b>${esc(m.riesgo)}</b></div>`)}
+      <div class="meta"><span class="pill ${/^Coinciden/.test(m.fiabilidad)?"ok":"src"}">${esc(m.fiabilidad)}</span><span class="pill src">${esc(m.fuentes.join(", "))}</span></div></article>`;
+    }
+    h+=`</div>`;
+  }
+  return h+`<p class="where" style="margin-top:14px">${esc(M.truco)} Fuentes: ${(M.fuentes||[]).map(f=>`<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.id)}</a>`).join(" · ")}. Textos redactados para esta guía.</p>`;
 }
 
 /* ---------- Mapa ---------- */
@@ -1233,8 +1333,9 @@ const DEFAULT_ON=["meditation","shipwreck","underwater","cocaine-flamingo","bank
 function catVis(){const v=store.get("cats",null);return v?new Set(v):new Set(DEFAULT_ON)}
 function setCatVis(s){store.set("cats",[...s])}
 function vMapa(){
-  return `<div class="mapwrap"><aside class="side" aria-label="Capas del mapa">
-    <h2 class="sec" style="font-size:24px">Mapa de Leonida</h2>
+  return `<div class="mapwrap" id="mapwrap"><aside class="side" aria-label="Capas del mapa">
+    <button class="btn small sheet-close" id="sheetClose" type="button">Cerrar</button>
+    <h2 class="sec">Mapa de Leonida</h2>
     <p class="where" style="margin:0 0 8px">${(S.data.puntos||[]).length?`Mapa oficial de Rockstar con las ${(S.data.puntos||[]).length.toLocaleString("es-ES")} ubicaciones de GTABase.`:`Mapa oficial de Rockstar. Para ver las ubicaciones, importa tu puntos.json desde <a href="#fuentes">Fuentes</a>.`} Toca un punto para ver qué es, dónde está y marcarlo como encontrado.</p>
     <div class="toolbar" style="margin-bottom:8px"><input class="search" id="mq" type="search" placeholder="Buscar ubicación…" value=""></div>
     <div id="mres"></div>
@@ -1245,12 +1346,12 @@ function vMapa(){
     <div class="toolbar"><button class="btn sun" id="addPin">+ Añadir marcador</button></div>
     <div id="mineList"></div>
     <p class="where" style="margin-top:14px">Ubicaciones: GTABase (uso privado). Mapa: © Rockstar Games. Las descripciones de los puntos están en inglés, como en la fuente.</p>
-  </aside><div style="position:relative;min-width:0"><div id="map" role="application" aria-label="Mapa de Leonida"></div><div id="placing" class="placing" hidden></div></div></div>`;
+  </aside><div style="position:relative;min-width:0"><div id="map" role="application" aria-label="Mapa de Leonida"></div><div id="placing" class="placing" hidden></div><button class="btn primary mapbtn" id="sheetOpen" type="button">Capas y búsqueda</button></div></div>`;
 }
 function initMap(){
   const map=L.map("map",{crs:L.CRS.Simple,minZoom:-3,maxZoom:2,zoomSnap:.25,preferCanvas:true});
   const b=[[-IMG_H,0],[0,IMG_W]];
-  L.imageOverlay("mapa-leonida.jpg",b).addTo(map);
+  L.imageOverlay("mapa-leonida.jpg",b).addTo(map); map.zoomControl.setPosition("topright");
   const f=store.get("view",null);
   if(f)map.setView(f.c,f.z);else map.fitBounds(b);
   map.setMaxBounds([[-IMG_H-400,-400],[400,IMG_W+400]]);
@@ -1316,7 +1417,7 @@ function pinIcon(col){return L.divIcon({className:"",html:`<div class="pin" styl
 function startPlace(){
   S.placing={nombre:""};
   const p=$("#placing"); p.hidden=false;
-  p.innerHTML=`<label for="pinName" style="white-space:nowrap">Nombre</label><input id="pinName" style="min-width:0;flex:1;border-radius:6px;border:0;padding:4px 8px;color:#0d2230" placeholder="p. ej. Coche raro" value=""><span>y toca el mapa</span><button class="btn small" id="cancelPin">Cancelar</button>`;
+  p.innerHTML=`<label for="pinName" style="white-space:nowrap">Nombre</label><input id="pinName" style="min-width:0;flex:1;padding:4px 8px" placeholder="p. ej. Coche raro" value=""><span>y toca el mapa</span><button class="btn small" id="cancelPin">Cancelar</button>`;
   $("#pinName").focus();
 }
 function finishPlace(x,y){
@@ -1326,10 +1427,14 @@ function finishPlace(x,y){
 }
 
 /* ---------- Router ---------- */
-const VIEWS={mapa:vMapa,historia:vHistoria,golpes:vGolpes,secundarias:vSecundarias,actividades:vActividades,eventos:vEventos,armas:vArmas,vehiculos:vVehiculos,personajes:vPersonajes,finales:vFinales,fuentes:vFuentes};
+const VIEWS={inicio:vInicio,mas:vMas,trofeos:vTrofeos,trucos:vTrucos,dinero:vDinero,mapa:vMapa,historia:vHistoria,golpes:vGolpes,secundarias:vSecundarias,actividades:vActividades,eventos:vEventos,armas:vArmas,vehiculos:vVehiculos,personajes:vPersonajes,finales:vFinales,fuentes:vFuentes};
 function render(keepFocus){
-  const r=VIEWS[S.route]?S.route:"mapa";
+  const r=VIEWS[S.route]?S.route:"inicio";
   $("#tabs").innerHTML=TABS.map(([k,n])=>`<a href="#${k}" ${k===r?'aria-current="page"':""}>${n}</a>`).join("");
+  const inB=BNAV.some(([k])=>k===r);
+  $("#bnav").innerHTML=BNAV.map(([k,n])=>`<a href="#${k}" ${(k===r||(k==="mas"&&!inB))?'aria-current="page"':""}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICO[k]}</svg>${n}</a>`).join("");
+  if(r!=="inicio"&&r!=="mas")store.set("last",r);
+  if(S.lastRoute!==r)window.scrollTo(0,0);
   const main=$("#main"); main.classList.toggle("full",r==="mapa");
   let pos=null; const q=$("#q"); if(keepFocus&&q&&document.activeElement===q)pos=q.selectionStart;
   if(S.map&&r!=="mapa"){S.map.remove();S.map=null}
@@ -1339,7 +1444,7 @@ function render(keepFocus){
   if(r==="mapa"){try{initMap()}catch(err){const m=$("#map");if(m)m.innerHTML=`<p class="empty" style="padding:16px;color:#fff">No se pudo cargar el mapa: ${esc(err.message)}</p>`}}
   if(pos!=null){const n=$("#q");n.focus();n.setSelectionRange(pos,pos)}
 }
-function route(){S.route=(location.hash||"#mapa").slice(1);render()}
+function route(){S.route=(location.hash||"#inicio").slice(1);render()}
 window.addEventListener("hashchange",route);
 document.addEventListener("change",e=>{
   const t=e.target;
@@ -1347,6 +1452,7 @@ document.addEventListener("change",e=>{
   else if(t.dataset.cat){const v=catVis();t.checked?v.add(t.dataset.cat):v.delete(t.dataset.cat);setCatVis(v);drawLayers()}
   else if(t.id==="hideFound"){store.set("hideFound",t.checked);drawLayers()}
   else if(t.id==="onlyMain"){store.set("onlyMain",t.checked);render()}
+  else if(t.id==="armOrd"){store.set("armOrd",t.value);render()}
   else if(t.id==="cap"){const v=+t.value; if(v>cap&&!showSp){t.value=String(cap);askCap(v)}else{cap=v;store.set("cap",cap);render()}}
   else if(t.id==="ptsFile"&&t.files[0]){t.files[0].text().then(txt=>{const a=JSON.parse(txt);if(!Array.isArray(a)||!Array.isArray(a[0]))throw 0;store.set("puntos_importados",a);if(store.get("puntos_importados",null)==null)throw new Error("sin espacio");S.data.puntos=a;S.puntosImportados=true;render()}).catch(err=>alertBox("No se pudo importar: el archivo no es un puntos.json válido o no hay espacio en el navegador."))}
   else if(t.id==="spo"){showSp=t.checked;store.set("sp",showSp);render()}
@@ -1356,13 +1462,19 @@ document.addEventListener("toggle",e=>{const d=e.target;if(!d.dataset)return;if(
 document.addEventListener("click",async e=>{
   const t=e.target.closest("button,[data-cnt]"); if(!t)return;
   if(t.dataset.showcats){const v=new Set(expandCats(t.dataset.showcats));setCatVis(v);store.set("view",null);location.hash="#mapa";return}
-  if(t.dataset.focus){focusPoint(t.dataset.focus);return}
+  if(t.dataset.focus){$("#mapwrap")?.classList.remove("open");focusPoint(t.dataset.focus);return}
   if(t.id==="allOff"){setCatVis(new Set());drawLayers();return}
   if(t.dataset.cnt){const k="cnt:"+t.dataset.cnt;store.set(k,Math.max(0,store.get(k,0)+ +t.dataset.d));render()}
-  else if(t.id==="addPin")startPlace();
+  else if(t.id==="addPin"){$("#mapwrap")?.classList.remove("open");startPlace()}
+  else if(t.id==="sheetOpen"){$("#mapwrap").classList.add("open")}
+  else if(t.id==="sheetClose"){$("#mapwrap").classList.remove("open")}
+  else if(t.dataset.fav)toggleFav(t);
+  else if(t.dataset.ftro!=null){S.fTro=t.dataset.ftro;render()}
+  else if(t.dataset.ftru!=null){S.fTru=t.dataset.ftru;render()}
+  else if(t.dataset.farm!=null){S.fArm=t.dataset.farm;render()}
   else if(t.id==="cancelPin"){S.placing=null;$("#placing").hidden=true}
   else if(t.dataset.delpin){mine=mine.filter(m=>m.id!==t.dataset.delpin);store.set("mine",mine);S.map?.closePopup();drawLayers()}
-  else if(t.dataset.goto){const m=mine.find(x=>x.id===t.dataset.goto);if(m&&S.map)S.map.setView([-m.y,m.x],0.5)}
+  else if(t.dataset.goto){const m=mine.find(x=>x.id===t.dataset.goto);$("#mapwrap")?.classList.remove("open");if(m&&S.map)S.map.setView([-m.y,m.x],0.5)}
   else if(t.dataset.editname)editName(t.dataset.editname);
   else if(t.dataset.savename){const i=$("#nmin");const v=(i?.value||"").trim();const m=msById(t.dataset.savename);if(v&&m&&v!==(m.nombre_es||m.nombre_original))myNames[m.id]=v;else delete myNames[t.dataset.savename];store.set("nombres",myNames);render()}
   else if(t.dataset.resetname){delete myNames[t.dataset.resetname];store.set("nombres",myNames);render()}
@@ -1375,11 +1487,14 @@ document.addEventListener("click",async e=>{
   else if(t.id==="ptsDel"){try{localStorage.removeItem("leonida:puntos_importados")}catch(e){}S.data.puntos=[];S.puntosImportados=false;render()}
   else if(t.id==="chapAll"){const ds=[...document.querySelectorAll("details.fold-chap")];const open=!ds.every(d=>d.open);ds.forEach(d=>{d.open=open;store.set("chapOpen:"+d.dataset.chap,open)})}
   else if(t.id==="resetRev"){revealed=new Set();store.set("rev",[]);t.textContent="Hecho: spoilers ocultos de nuevo"}
+  else if(t.id==="copyAll"){const o={};for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k.startsWith("leonida:")&&k!=="leonida:puntos_importados")o[k]=localStorage.getItem(k)}const txt=JSON.stringify(o);try{await navigator.clipboard.writeText(txt);t.textContent="Copiado"}catch(err){t.insertAdjacentHTML("afterend",`<textarea readonly style="width:100%;height:120px;margin-top:8px">${esc(txt)}</textarea>`)}}
+  else if(t.id==="pasteAll"){t.insertAdjacentHTML("afterend",`<div style="width:100%"><textarea id="allIn" style="width:100%;height:120px;margin-top:8px" placeholder="Pega aquí la copia de tu progreso"></textarea><button class="btn" id="allLoad">Restaurar</button></div>`);t.remove()}
+  else if(t.id==="allLoad"){try{const o=JSON.parse($("#allIn").value);if(!o||typeof o!=="object")throw 0;for(const[k,v] of Object.entries(o))if(k.startsWith("leonida:")&&typeof v==="string")localStorage.setItem(k,v);location.reload()}catch(err){t.textContent="El texto no es una copia válida"}}
   else if(t.id==="copyMine"){const txt=JSON.stringify(mine,null,1);try{await navigator.clipboard.writeText(txt);t.textContent="Copiado"}catch(err){t.insertAdjacentHTML("afterend",`<textarea readonly style="width:100%;height:120px;margin-top:8px">${esc(txt)}</textarea>`)}}
 });
 (async function(){
   $("#cap").value=String(cap); $("#spo").checked=showSp;
-  S.route=(location.hash||"#mapa").slice(1); render();
+  S.route=(location.hash||"#inicio").slice(1); render();
   await load(); render();
 })();
 </script>

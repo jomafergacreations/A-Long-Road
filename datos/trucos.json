@@ -1,0 +1,595 @@
+{
+ "_meta": {
+  "total": 61,
+  "como_se_introducen": "Pulsa ↑ para sacar el móvil, mantén L1 (LB en Xbox) y pulsa R1 (RB), y luego teclea la secuencia con la cruceta. La secuencia es la misma en PS5 y en Xbox Series X|S.",
+  "desbloqueo": "Los trucos aparecen en Progreso › Trucos solo después de terminar la historia, y cada uno tiene además su propio requisito. Un truco bloqueado no hace nada.",
+  "consecuencias": "Usar un truco desactiva los trofeos/logros y el guardado hasta que salgas de la partida. Guarda antes en otra ranura. Solo funcionan en el modo historia.",
+  "fuentes": [
+   "GTABase (61 trucos con secuencias)",
+   "PC Guide (19 secuencias, todas coinciden con GTABase)",
+   "TheLoadout (los 61 requisitos, coinciden con GTABase; no publica secuencias)"
+  ],
+  "urls": [
+   "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+   "https://www.pcguide.com/news/gta-6-cheat-codes-list-for-playstation-5-xbox-series-xs-and-how-to-unlock-them/",
+   "https://theloadout.com/gta-6-cheats-all-61-codes-and-how-to-unlock-them"
+  ],
+  "fecha": "2026-12-04"
+ },
+ "grupos": [
+  {
+   "grupo": "Jugador",
+   "trucos": [
+    {
+     "id": "t01",
+     "nombre_original": "$250,000 Money",
+     "nombre_es": "250.000 $",
+     "efecto": "Te da 250.000 $.",
+     "requisito": "Terminar la historia",
+     "secuencia": "↑ → ↓ ← ↑ ← ↓ →",
+     "secuencia_estado": "Dos fuentes coinciden"
+    },
+    {
+     "id": "t02",
+     "nombre_original": "Drunk",
+     "nombre_es": "Borrachera",
+     "efecto": "Te emborracha a ti y a tu pareja.",
+     "requisito": "Gastar 2.500 $ en alcohol",
+     "secuencia": "↑ ← → ↑ ↑ ← → ↑ ← →",
+     "secuencia_estado": "Dos fuentes coinciden"
+    },
+    {
+     "id": "t03",
+     "nombre_original": "Raise Heat Level",
+     "nombre_es": "Subir el nivel de «calor»",
+     "efecto": "Sube el nivel de calor en todo el mapa.",
+     "requisito": "Dar esquinazo 25 veces a un nivel de búsqueda de 3 estrellas",
+     "secuencia": "← ↓ → ↓ ↑ ↓ ↑",
+     "secuencia_estado": "Dos fuentes coinciden"
+    },
+    {
+     "id": "t04",
+     "nombre_original": "Raise Wanted Level",
+     "nombre_es": "Subir el nivel de búsqueda",
+     "efecto": "Sube el nivel de búsqueda en todo el mapa.",
+     "requisito": "Dar esquinazo 50 veces a un nivel de búsqueda de 3 estrellas",
+     "secuencia": "← ↓ → ↓ ↑ → ↑",
+     "secuencia_estado": "Dos fuentes coinciden"
+    },
+    {
+     "id": "t05",
+     "nombre_original": "Unlimited Focus",
+     "nombre_es": "Concentración ilimitada",
+     "efecto": "La barra de concentración no se agota.",
+     "requisito": "Terminar la historia",
+     "secuencia": "↓ ↑ ↑ ↓ ↑ ↓ ↑ ↓ ↑ →",
+     "secuencia_estado": "Dos fuentes coinciden"
+    },
+    {
+     "id": "t06",
+     "nombre_original": "No Fall Damage",
+     "nombre_es": "Sin daño por caídas",
+     "efecto": "No te haces daño al caer.",
+     "requisito": "Sobrevivir 20 veces a una caída de 40 pies (unos 12 m)",
+     "secuencia": "↓ ↑ ↑ ↑ ↑ ↑ ↑ ↑ ↓",
+     "secuencia_estado": "Una fuente (GTABase)"
+    },
+    {
+     "id": "t07",
+     "nombre_original": "Parachute",
+     "nombre_es": "Paracaídas",
+     "efecto": "Añade un paracaídas a tu equipo.",
+     "requisito": "Hacer 50 saltos en paracaídas o BASE desde 300 pies (unos 90 m) o más",
+     "secuencia": "→ ↑ ← ↑ → ↑ ← ↑ →",
+     "secuencia_estado": "Una fuente (GTABase)"
+    },
+    {
+     "id": "t08",
+     "nombre_original": "Body Armor",
+     "nombre_es": "Chaleco antibalas",
+     "efecto": "Añade un chaleco antibalas a tu equipo.",
+     "requisito": "Completar 100 sesiones de ejercicio",
+     "secuencia": "↓ ↑ ← ↑ ↑ ↑ ↑ ↑ ↓ ↓",
+     "secuencia_estado": "Dos fuentes coinciden"
+    },
+    {
+     "id": "t09",
+     "nombre_original": "Repair Vehicle",
+     "nombre_es": "Reparar vehículo",
+     "efecto": "Repara por completo el vehículo en el que vas.",
+     "requisito": "Quedar primero en 10 carreras entre Gellhorn Raceway, Thrillbilly Mud Club y Boone Speedway",
+     "secuencia": "→ ↓ ↓ → ↓ → → ↓",
+     "secuencia_estado": "Una fuente (GTABase)"
+    },
+    {
+     "id": "t10",
+     "nombre_original": "Unlimited Nitrous",
+     "nombre_es": "Nitro y combustible ilimitados",
+     "efecto": "El vehículo no se queda sin nitro ni sin combustible.",
+     "requisito": "Completar 50 saltos acrobáticos",
+     "secuencia": "→ ↓ ↓ → ↓ → → ←",
+     "secuencia_estado": "Una fuente (GTABase)"
+    }
+   ]
+  },
+  {
+   "grupo": "Combate",
+   "trucos": [
+    {
+     "id": "t11",
+     "nombre_original": "Max Ammo",
+     "nombre_es": "Munición al máximo",
+     "efecto": "Llena la munición de todas tus armas.",
+     "requisito": "Ganar 25 medallas de bronce o mejores en las galerías de tiro",
+     "secuencia": "↓ ↑ → ↓ ← ← ↑ ↑ ↓ ←",
+     "secuencia_estado": "Dos fuentes coinciden"
+    },
+    {
+     "id": "t12",
+     "nombre_original": "Infinite Ammo",
+     "nombre_es": "Munición infinita",
+     "efecto": "La munición no se agota.",
+     "requisito": "Ganar 25 medallas de plata o mejores en las galerías de tiro",
+     "secuencia": "↓ ↑ → ↓ ← ← ↑ ↓ ↓ ↓",
+     "secuencia_estado": "Dos fuentes coinciden"
+    },
+    {
+     "id": "t13",
+     "nombre_original": "No Reload",
+     "nombre_es": "Sin recargar",
+     "efecto": "La munición no se agota y no hace falta recargar.",
+     "requisito": "Ganar 25 medallas de oro en las galerías de tiro",
+     "secuencia": "↓ ↑ → ↓ ← ← ↑ ↓ ↓ ↑",
+     "secuencia_estado": "Dos fuentes coinciden"
+    },
+    {
+     "id": "t14",
+     "nombre_original": "All Explosive Weapons",
+     "nombre_es": "Todos los explosivos",
+     "efecto": "Te da todas las armas explosivas con la munición llena.",
+     "requisito": "Lanzar 100 granadas",
+     "secuencia": "→ ↑ ← ↑ → ↑ ← ↑ ←",
+     "secuencia_estado": "Una fuente (GTABase)"
+    },
+    {
+     "id": "t15",
+     "nombre_original": "Incendiary Ammo",
+     "nombre_es": "Munición incendiaria",
+     "efecto": "Toda la munición pasa a ser incendiaria.",
+     "requisito": "Quemar a 100 enemigos",
+     "secuencia": "↓ ↑ → ↓ ← ↓ ↑ → ↓ ↓",
+     "secuencia_estado": "Una fuente (GTABase)"
+    },
+    {
+     "id": "t16",
+     "nombre_original": "Exploding Bottles",
+     "nombre_es": "Botellas explosivas",
+     "efecto": "Las botellas explotan al recibir daño.",
+     "requisito": "Lanzar 100 cócteles molotov",
+     "secuencia": "↓ ↑ ← ← → ↓ ↓ ↑ ←",
+     "secuencia_estado": "Una fuente (GTABase)"
+    },
+    {
+     "id": "t17",
+     "nombre_original": "Explosive Shotgun",
+     "nombre_es": "Escopeta explosiva",
+     "efecto": "Te da una Mason & Keen Shortstraw con cartuchos explosivos.",
+     "requisito": "Alcanzar a 100 enemigos con daño explosivo",
+     "secuencia": "↓ ↑ → ↓ ← ↓ ↑ → ↓ ←",
+     "secuencia_estado": "Una fuente (GTABase)"
+    },
+    {
+     "id": "t18",
+     "nombre_original": "Hauners H-AT",
+     "nombre_es": "Hauners H-AT",
+     "efecto": "Te da un Hauners H-AT.",
+     "requisito": "Volar 100 vehículos",
+     "secuencia": "→ ↑ ← ↑ → ↑ ← ↑ ↑",
+     "secuencia_estado": "Una fuente (GTABase)"
+    },
+    {
+     "id": "t19",
+     "nombre_original": "Attack Force",
+     "nombre_es": "Fuerza de impacto",
+     "efecto": "Los disparos y golpes mandan volando a los objetivos. Se anula con «Concentración ilimitada» (y al revés).",
+     "requisito": "Terminar la historia",
+     "secuencia": "↓ ↑ ← ← → ↓ ↓ ↑ ↓",
+     "secuencia_estado": "Dos fuentes coinciden"
+    },
+    {
+     "id": "t20",
+     "nombre_original": "Exploding Balls",
+     "nombre_es": "Balones explosivos",
+     "efecto": "Los balones y pelotas explotan al chocar.",
+     "requisito": "Alcanzar a 20 enemigos con daño explosivo",
+     "secuencia": "↓ ↑ ← ← → ↓ ↓ ↑ →",
+     "secuencia_estado": "Dos fuentes coinciden"
+    },
+    {
+     "id": "t21",
+     "nombre_original": "Vehicle Force",
+     "nombre_es": "Atropello volador",
+     "efecto": "Atropellar a alguien lo lanza por los aires.",
+     "requisito": "Matar a 25 enemigos con un vehículo (los civiles atropellados cuentan)",
+     "secuencia": "↓ ↑ ← ← → ↓ ← ↑ ↓",
+     "secuencia_estado": "Dos fuentes coinciden"
+    }
+   ]
+  },
+  {
+   "grupo": "Vehículos",
+   "trucos": [
+    {
+     "id": "t22",
+     "nombre_original": "Interstate Ambulance",
+     "nombre_es": "Ambulancia Interstate",
+     "efecto": "Hace aparecer: Interstate Ambulance.",
+     "requisito": "Descubrirla en el menú de Progreso",
+     "secuencia": "← ↑ → ↓ ← → → →",
+     "secuencia_estado": "Una fuente (GTABase)"
+    },
+    {
+     "id": "t23",
+     "nombre_original": "Airboat 09",
+     "nombre_es": "Airboat 09",
+     "efecto": "Hace aparecer: Airboat 09.",
+     "requisito": "Completar 5 desafíos de supervivencia",
+     "secuencia": "← ↑ → ↓ ← ↓ ↑ →",
+     "secuencia_estado": "Una fuente (GTABase)"
+    },
+    {
+     "id": "t24",
+     "nombre_original": "Bravado Banshee",
+     "nombre_es": "Bravado Banshee",
+     "efecto": "Hace aparecer: Bravado Banshee.",
+     "requisito": "Completar todos los desafíos de combate",
+     "secuencia": "← ↑ → ↓ ← → ↑ ←",
+     "secuencia_estado": "Una fuente (GTABase)"
+    },
+    {
+     "id": "t25",
+     "nombre_original": "Tuff BMX",
+     "nombre_es": "Tuff BMX",
+     "efecto": "Hace aparecer: Tuff BMX.",
+     "requisito": "Completar 5 desafíos de forma física",
+     "secuencia": "← ↑ → ↓ ← ← ↑ →",
+     "secuencia_estado": "Una fuente (GTABase)"
+    },
+    {
+     "id": "t26",
+     "nombre_original": "Maibatsu Boomazoom",
+     "nombre_es": "Maibatsu Boomazoom",
+     "efecto": "Hace aparecer: Maibatsu Boomazoom.",
+     "requisito": "Completar 5 desafíos de compras",
+     "secuencia": "← ↑ → ↓ ← ← ↑ ←",
+     "secuencia_estado": "Dos fuentes coinciden"
+    },
+    {
+     "id": "t27",
+     "nombre_original": "Nagasaki Carbon RS",
+     "nombre_es": "Nagasaki Carbon RS",
+     "efecto": "Hace aparecer: Nagasaki Carbon RS.",
+     "requisito": "Completar todos los desafíos de exploración",
+     "secuencia": "← ↑ → ↓ ← ← ↑ ↑",
+     "secuencia_estado": "Una fuente (GTABase)"
+    },
+    {
+     "id": "t28",
+     "nombre_original": "'65 Vapid Dominator",
+     "nombre_es": "Vapid Dominator del 65",
+     "efecto": "Hace aparecer: '65 Vapid Dominator.",
+     "requisito": "Completar todos los desafíos de forma física",
+     "secuencia": "← ↑ → ↓ ← → ← →",
+     "secuencia_estado": "Una fuente (GTABase)"
+    },
+    {
+     "id": "t29",
+     "nombre_original": "Progen Emerus",
+     "nombre_es": "Progen Emerus",
+     "efecto": "Hace aparecer: Progen Emerus.",
+     "requisito": "Completar todos los desafíos de vehículos",
+     "secuencia": "← ↑ → ↓ ← → ↑ →",
+     "secuencia_estado": "Una fuente (GTABase)"
+    },
+    {
+     "id": "t30",
+     "nombre_original": "Inflatable Flamingo",
+     "nombre_es": "Flamenco hinchable",
+     "efecto": "Hace aparecer: Inflatable Flamingo.",
+     "requisito": "Destruir 50 flamencos de cocaína",
+     "secuencia": "← ↑ → ↓ ← ↓ ↑ ↓",
+     "secuencia_estado": "Una fuente (GTABase)"
+    },
+    {
+     "id": "t31",
+     "nombre_original": "MTL Pumper",
+     "nombre_es": "Camión de bomberos MTL Pumper",
+     "efecto": "Hace aparecer: MTL Pumper.",
+     "requisito": "Descubrirlo en el menú de Progreso",
+     "secuencia": "← ↑ → ↓ ← → → ↑",
+     "secuencia_estado": "Dos fuentes coinciden"
+    },
+    {
+     "id": "t32",
+     "nombre_original": "Vapid Stanier G2 Taxi",
+     "nombre_es": "Taxi Vapid Stanier G2",
+     "efecto": "Hace aparecer: Vapid Stanier G2 Taxi.",
+     "requisito": "Completar 5 desafíos deportivos",
+     "secuencia": "← ↑ → ↓ ← → → ←",
+     "secuencia_estado": "Una fuente (GTABase)"
+    },
+    {
+     "id": "t33",
+     "nombre_original": "Hauners P-996 Lazer",
+     "nombre_es": "Caza Hauners P-996 Lazer",
+     "efecto": "Hace aparecer: Hauners P-996 Lazer.",
+     "requisito": "Completar todos los desafíos",
+     "secuencia": "← ↑ → ↓ ← ↑ ↑ ↓",
+     "secuencia_estado": "Una fuente (GTABase)"
+    },
+    {
+     "id": "t34",
+     "nombre_original": "HVY Bulldozer",
+     "nombre_es": "Excavadora HVY Bulldozer",
+     "efecto": "Hace aparecer: HVY Bulldozer.",
+     "requisito": "Descubrirla en el menú de Progreso",
+     "secuencia": "← ↑ → ↓ ← → → ↓",
+     "secuencia_estado": "Dos fuentes coinciden"
+    },
+    {
+     "id": "t35",
+     "nombre_original": "Lapwing Mallard",
+     "nombre_es": "Lapwing Mallard",
+     "efecto": "Hace aparecer: Lapwing Mallard.",
+     "requisito": "Completar 5 desafíos de vehículos",
+     "secuencia": "← ↑ → ↓ ← ↑ ↑ ↑",
+     "secuencia_estado": "Una fuente (GTABase)"
+    },
+    {
+     "id": "t36",
+     "nombre_original": "Brimstone Golfer",
+     "nombre_es": "Brimstone Golfer",
+     "efecto": "Hace aparecer: Brimstone Golfer.",
+     "requisito": "Completar todos los desafíos deportivos",
+     "secuencia": "← ↑ → ↓ ← → ↑ ↓",
+     "secuencia_estado": "Una fuente (GTABase)"
+    },
+    {
+     "id": "t37",
+     "nombre_original": "Hauners Rhino Tank",
+     "nombre_es": "Tanque Hauners Rhino",
+     "efecto": "Hace aparecer: Hauners Rhino Tank.",
+     "requisito": "Completar todos los desafíos de supervivencia",
+     "secuencia": "← ↑ → ↓ ← → ← ↑",
+     "secuencia_estado": "Una fuente (GTABase)"
+    },
+    {
+     "id": "t38",
+     "nombre_original": "Maibatsu Sanchez",
+     "nombre_es": "Maibatsu Sanchez",
+     "efecto": "Hace aparecer: Maibatsu Sanchez.",
+     "requisito": "Completar 5 desafíos criminales",
+     "secuencia": "← ↑ → ↓ ← ← → ↑",
+     "secuencia_estado": "Una fuente (GTABase)"
+    },
+    {
+     "id": "t39",
+     "nombre_original": "Nagasaki Sea Sparrow",
+     "nombre_es": "Nagasaki Sea Sparrow",
+     "efecto": "Hace aparecer: Nagasaki Sea Sparrow.",
+     "requisito": "Completar 5 desafíos de exploración",
+     "secuencia": "← ↑ → ↓ ← ↑ ↑ →",
+     "secuencia_estado": "Una fuente (GTABase)"
+    },
+    {
+     "id": "t40",
+     "nombre_original": "Speeder 700 GT",
+     "nombre_es": "Speeder 700 GT",
+     "efecto": "Hace aparecer: Speeder 700 GT.",
+     "requisito": "Completar 5 desafíos de combate",
+     "secuencia": "← ↑ → ↓ ← ↓ ↑ ↑",
+     "secuencia_estado": "Una fuente (GTABase)"
+    },
+    {
+     "id": "t41",
+     "nombre_original": "Truffade Thrax",
+     "nombre_es": "Truffade Thrax",
+     "efecto": "Hace aparecer: Truffade Thrax.",
+     "requisito": "Completar todos los desafíos de compras",
+     "secuencia": "← ↑ → ↓ ← → ↑ ↑",
+     "secuencia_estado": "Una fuente (GTABase)"
+    },
+    {
+     "id": "t42",
+     "nombre_original": "Western Zombie Bobber",
+     "nombre_es": "Western Zombie Bobber",
+     "efecto": "Hace aparecer: Western Zombie Bobber.",
+     "requisito": "Completar todos los desafíos criminales",
+     "secuencia": "← ↑ → ↓ ← ← ↑ ↓",
+     "secuencia_estado": "Una fuente (GTABase)"
+    }
+   ]
+  },
+  {
+   "grupo": "Hora y clima",
+   "trucos": [
+    {
+     "id": "t43",
+     "nombre_original": "Move Time Forward",
+     "nombre_es": "Adelantar la hora",
+     "efecto": "Avanza la hora del día.",
+     "requisito": "Encontrar 10 relojes coleccionables",
+     "secuencia": "↓ → ↑ ↓ → ↑ ↑",
+     "secuencia_estado": "Una fuente (GTABase)"
+    },
+    {
+     "id": "t44",
+     "nombre_original": "Pause Time of Day",
+     "nombre_es": "Congelar la hora",
+     "efecto": "Detiene el paso de las horas.",
+     "requisito": "Encontrar 20 relojes coleccionables",
+     "secuencia": "↓ → ↑ ↓ → ↑ ←",
+     "secuencia_estado": "Una fuente (GTABase)"
+    },
+    {
+     "id": "t45",
+     "nombre_original": "Cycle Weather",
+     "nombre_es": "Cambiar el clima",
+     "efecto": "Pasa por los distintos tipos de clima.",
+     "requisito": "Terminar la historia",
+     "secuencia": "↓ → ↑ ↓ → ↑ →",
+     "secuencia_estado": "Dos fuentes coinciden"
+    }
+   ]
+  },
+  {
+   "grupo": "Filtros de pantalla",
+   "trucos": [
+    {
+     "id": "t46",
+     "nombre_original": "Golden Hour",
+     "nombre_es": "Hora dorada",
+     "efecto": "Tono dorado y formato panorámico.",
+     "requisito": "Pasar 4 horas en total de la mano",
+     "secuencia": "↓ ↓ ↑ → → ↑ ← ← ↑ ↑",
+     "secuencia_estado": "Una fuente (GTABase)"
+    },
+    {
+     "id": "t47",
+     "nombre_original": "Powdered Sugar",
+     "nombre_es": "Azúcar glas",
+     "efecto": "Mundo blanco con destellos.",
+     "requisito": "Escanear con WAiNK toda la chatarra espacial",
+     "secuencia": "↓ ↓ ↑ → → ↑ ← ← ↑ →",
+     "secuencia_estado": "Una fuente (GTABase)"
+    },
+    {
+     "id": "t48",
+     "nombre_original": "Pinhole",
+     "nombre_es": "Estenopeica",
+     "efecto": "Efecto de cámara estenopeica.",
+     "requisito": "Limpiar 25 operaciones de bandas con tu pareja",
+     "secuencia": "↓ ↓ ↑ → → ↑ ← ← ↑ ↓",
+     "secuencia_estado": "Una fuente (GTABase)"
+    },
+    {
+     "id": "t49",
+     "nombre_original": "Neon Jungle",
+     "nombre_es": "Jungla de neón",
+     "efecto": "Realces de neón.",
+     "requisito": "Descubrir los 16 vehículos Girlypop",
+     "secuencia": "↓ ↓ ↑ → → ↑ ← ← ↑ ←",
+     "secuencia_estado": "Una fuente (GTABase)"
+    },
+    {
+     "id": "t50",
+     "nombre_original": "Yesteryear",
+     "nombre_es": "Antaño",
+     "efecto": "Televisor antiguo en blanco y negro.",
+     "requisito": "Descubrir el Ridgeway",
+     "secuencia": "↓ ↓ ↑ → → ↑ ← ← → ↑",
+     "secuencia_estado": "Una fuente (GTABase)"
+    },
+    {
+     "id": "t51",
+     "nombre_original": "Cataclysm",
+     "nombre_es": "Cataclismo",
+     "efecto": "Un humo turbio cubre el mundo.",
+     "requisito": "Descubrir el Vamos de Martha en el menú de Progreso",
+     "secuencia": "↓ ↓ ↑ → → ↑ ← ← → →",
+     "secuencia_estado": "Dos fuentes coinciden"
+    },
+    {
+     "id": "t52",
+     "nombre_original": "Videotape",
+     "nombre_es": "Cinta de vídeo",
+     "efecto": "Aspecto de cinta de vídeo antigua.",
+     "requisito": "Completar 50 actividades con tu pareja",
+     "secuencia": "↓ ↓ ↑ → → ↑ ← ← → ↓",
+     "secuencia_estado": "Una fuente (GTABase)"
+    },
+    {
+     "id": "t53",
+     "nombre_original": "Dark Mirror",
+     "nombre_es": "Espejo oscuro",
+     "efecto": "Mundo negro y del revés.",
+     "requisito": "Ganar 500.000 $ vendiendo vehículos",
+     "secuencia": "↓ ↓ ↑ → → ↑ ← ← → ←",
+     "secuencia_estado": "Una fuente (GTABase)"
+    },
+    {
+     "id": "t54",
+     "nombre_original": "Migraine",
+     "nombre_es": "Migraña",
+     "efecto": "Imagen borrosa y distorsionada.",
+     "requisito": "Sobrevivir 6 minutos con nivel de búsqueda de 6 estrellas",
+     "secuencia": "↓ ↓ ↑ → → ↑ ← ← ↓ ↑",
+     "secuencia_estado": "Una fuente (GTABase)"
+    },
+    {
+     "id": "t55",
+     "nombre_original": "Dollhouse",
+     "nombre_es": "Casa de muñecas",
+     "efecto": "Colores vivos y formato estrecho.",
+     "requisito": "Pasar 8 horas con tu pareja",
+     "secuencia": "↓ ↓ ↑ → → ↑ ← ← ↓ →",
+     "secuencia_estado": "Dos fuentes coinciden"
+    },
+    {
+     "id": "t56",
+     "nombre_original": "Bubblegum",
+     "nombre_es": "Chicle",
+     "efecto": "Mundo morado y amarillo con destellos.",
+     "requisito": "Encontrar las 24 cartas de los Vice City Flamingos",
+     "secuencia": "↓ ↓ ↑ → → ↑ ← ← ↓ ↓",
+     "secuencia_estado": "Una fuente (GTABase)"
+    },
+    {
+     "id": "t57",
+     "nombre_original": "Fast Forward",
+     "nombre_es": "Avance rápido",
+     "efecto": "Desenfoque de movimiento y nubes aceleradas.",
+     "requisito": "Completar 50 meditaciones",
+     "secuencia": "↓ ↓ ↑ → → ↑ ← ← ↓ ←",
+     "secuencia_estado": "Una fuente (GTABase)"
+    },
+    {
+     "id": "t58",
+     "nombre_original": "Fisheye",
+     "nombre_es": "Ojo de pez",
+     "efecto": "Efecto de objetivo ojo de pez.",
+     "requisito": "Pescar 100 peces",
+     "secuencia": "↓ ↓ ↑ → → ↑ ← ← ← ↑",
+     "secuencia_estado": "Una fuente (GTABase)"
+    },
+    {
+     "id": "t59",
+     "nombre_original": "Faded Glory",
+     "nombre_es": "Gloria desvaída",
+     "efecto": "Televisor antiguo en color.",
+     "requisito": "Robar 50 tiendas con tu pareja",
+     "secuencia": "↓ ↓ ↑ → → ↑ ← ← ← →",
+     "secuencia_estado": "Dos fuentes coinciden"
+    },
+    {
+     "id": "t60",
+     "nombre_original": "Pixel Art",
+     "nombre_es": "Píxel",
+     "efecto": "Pixela la pantalla.",
+     "requisito": "Ganar 250.000 $ vendiendo coleccionables",
+     "secuencia": "↓ ↓ ↑ → → ↑ ← ← ← ↓",
+     "secuencia_estado": "Una fuente (GTABase)"
+    },
+    {
+     "id": "t61",
+     "nombre_original": "Hellscape",
+     "nombre_es": "Infierno",
+     "efecto": "Mundo rojo y naranja con calima.",
+     "requisito": "Robar 100 coches de policía",
+     "secuencia": "↓ ↓ ↑ → → ↑ ← ← ← ←",
+     "secuencia_estado": "Una fuente (GTABase)"
+    }
+   ]
+  }
+ ]
+}

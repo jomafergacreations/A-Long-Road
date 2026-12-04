@@ -1,0 +1,197 @@
+{
+ "_meta": {
+  "aviso": "Cifras de guías de prensa (diciembre de 2026). Varían según la partida; ninguna es oficial.",
+  "dinero_en_mano": "Puedes llevar como mucho 20.000 $ encima. Si te detienen o mueres, los pierdes, junto con una pequeña comisión de BuckMe. Ingresa en un cajero después de cada golpe.",
+  "buckme": [
+   "Se desbloquea en la misión «Buck Me» del capítulo 1. Abre la app (la «B» morada) y cobra el bono de bienvenida de 100 $.",
+   "Cuenta corriente: para gastar. Las compras de más de 1.000 $ salen de aquí.",
+   "Ahorros Familiares: cuenta compartida. No se puede sacar dinero, pero tampoco se pierde.",
+   "Metas: 5.000 $ ahorrados suben el tope de la corriente a 15.000 $; 10.000 $, a 100.000 $ y un 20 % de descuento en RydeMe; 100.000 $, a 500.000 $ y un 20 % de descuento en garajes. Cada meta da además un bono de intereses.",
+   "Si la corriente está llena, lo que ganes queda retenido hasta que gastes o ahorres."
+  ],
+  "buckme_fuente": "Red Bull (una fuente)",
+  "buckme_capitulo": 1,
+  "truco": "Truco de 250.000 $ al terminar la historia (ver Trucos). Desactiva el guardado, así que ese dinero no pasa a tu partida normal.",
+  "fuentes": [
+   {
+    "id": "Red Bull",
+    "url": "https://www.redbull.com/gb-en/gta-6-make-money-fast-single-player-guide"
+   },
+   {
+    "id": "player.one",
+    "url": "https://www.player.one/gta-6-money-guide-chapter-25000-jewelry-stores-30000-cars-205000-bank-vaults-164633"
+   },
+   {
+    "id": "GTABase",
+    "url": "https://www.gtabase.com/articles/gta-6/how-to-make-money-in-gta-6-full-money-making-guide"
+   }
+  ],
+  "fecha": "2026-12-04"
+ },
+ "metodos": [
+  {
+   "id": "din-tiendas",
+   "nombre": "Atracar tiendas (24 h, licorerías, gasolineras)",
+   "capitulo": 1,
+   "pago": "De unos cientos a un par de miles de $ por tienda",
+   "requisitos": "Máscara o disfraz; mejor un arma con silenciador.",
+   "consejos": "Mira en el mapa el botín estimado antes de entrar. Algunas cajas fuertes piden una combinación: busca pistas o habla con los empleados.",
+   "riesgo": "Bajo, pero la policía se endurece si vas a lo bruto.",
+   "fiabilidad": "Coinciden dos fuentes",
+   "fuentes": [
+    "GTABase",
+    "Red Bull"
+   ]
+  },
+  {
+   "id": "din-operaciones",
+   "nombre": "Operaciones ilegales de bandas",
+   "capitulo": 1,
+   "pago": "De unos 2.000 $ a más de 13.000 $ según el sitio (dinero y droga)",
+   "requisitos": "Ir armado. La droga hay que venderla a un perista.",
+   "consejos": "Hay 39 en Leonida y se puede volver después de limpiarlas. En el capítulo 1 destacan Three Sheets Liquor (2.300–7.000 $), las cabañas de pesca de los Kingfishers (cerca de 2.000 $ y un arma única) y un almacén en el sur de Vice-Dale ya sin vigilancia (unos 13.000 $ y una carta de béisbol que vale unos 6.000 $ en una casa de empeños).",
+   "riesgo": "Tiroteos y policía.",
+   "fiabilidad": "Una fuente (cifras)",
+   "fuentes": [
+    "Red Bull",
+    "GTABase"
+   ]
+  },
+  {
+   "id": "din-kenton",
+   "nombre": "Inmersiones de Kenton (pecios)",
+   "capitulo": 1,
+   "pago": "Unos 200 $ por moneda de oro; un par de miles por búsqueda",
+   "requisitos": "Equipo de buceo y escáner, tras conocer a Kenton.",
+   "consejos": "Dinero tranquilo y sin policía.",
+   "riesgo": "Tiburones.",
+   "fiabilidad": "Una fuente",
+   "fuentes": [
+    "Red Bull"
+   ]
+  },
+  {
+   "id": "din-caza",
+   "nombre": "Caza para Bret (solo Jason)",
+   "capitulo": 2,
+   "pago": "De cientos a miles por pieza; un jabalí, unos 2.500 $",
+   "requisitos": "Desbloquear a Bret en el condado de Lummox.",
+   "consejos": "Aparca fuera de su casa y entra andando: vende las piezas que lleves en el maletero.",
+   "riesgo": "Bajo.",
+   "fiabilidad": "Una fuente",
+   "fuentes": [
+    "Red Bull"
+   ]
+  },
+  {
+   "id": "din-moses",
+   "nombre": "Vender coches robados a Moses",
+   "capitulo": 2,
+   "pago": "De 1.000 $ a unos pocos miles por coche",
+   "requisitos": "Una ganzúa de coches (slim jim).",
+   "consejos": "Empieza por coches discretos y sin localizador; escanéalos antes con WAiNK. No los robes delante de su taller en Port Gellhorn (a dos o tres manzanas vale). Sin daños pagan más.",
+   "riesgo": "Bajo.",
+   "fiabilidad": "Coinciden dos fuentes",
+   "fuentes": [
+    "Red Bull",
+    "player.one"
+   ]
+  },
+  {
+   "id": "din-derbi",
+   "nombre": "Derbi de demolición (Ambrosia Raceway)",
+   "capitulo": 2,
+   "pago": "3.800–6.300 $ por victoria; el óvalo paga el doble que el ocho",
+   "requisitos": "Que el circuito esté abierto.",
+   "consejos": "Alquila un coche barato y embiste a los rivales para acabar antes. Se puede repetir.",
+   "riesgo": "Ninguno.",
+   "fiabilidad": "Una fuente",
+   "fuentes": [
+    "Red Bull"
+   ]
+  },
+  {
+   "id": "din-payns",
+   "nombre": "Vender coches con localizador en Pay 'n' Spray",
+   "capitulo": 3,
+   "pago": "Unos 4.000 $ o más por coche",
+   "requisitos": "Desde el capítulo 3. También permite registrarlos como tuyos.",
+   "consejos": "Escanea con WAiNK para ver valor y seguridad.",
+   "riesgo": "Medio.",
+   "fiabilidad": "Una fuente (cifra)",
+   "fuentes": [
+    "player.one",
+    "GTABase"
+   ]
+  },
+  {
+   "id": "din-joyerias",
+   "nombre": "Joyerías y robos por la puerta de atrás",
+   "capitulo": 3,
+   "pago": "Joyerías: 10.000–25.000 $; robos con ganzúa automática: 6.000–15.000 $",
+   "requisitos": "Ganzúa automática (Snap Gun). La joya hay que venderla a un perista.",
+   "consejos": "La ganzúa abre cerraduras y salta alarmas.",
+   "riesgo": "Alto si te ven.",
+   "fiabilidad": "Una fuente por cifra; las fuentes no dan la misma",
+   "fuentes": [
+    "player.one",
+    "Red Bull"
+   ]
+  },
+  {
+   "id": "din-bancos",
+   "nombre": "Bancos pequeños",
+   "capitulo": 3,
+   "pago": "5.000–45.000 $ por golpe (14 bancos)",
+   "requisitos": "Inhibidor de tinta (Dye Pack Jammer), que se consigue en la misión «Credit Check».",
+   "consejos": "Planea la huida y ponte máscara.",
+   "riesgo": "Policía y controles.",
+   "fiabilidad": "Una fuente",
+   "fuentes": [
+    "Red Bull"
+   ]
+  },
+  {
+   "id": "din-randy",
+   "nombre": "Lista de deseos de Randy (deportivos)",
+   "capitulo": 3,
+   "pago": "Unos 20.000–30.000 $ por coche en perfecto estado",
+   "requisitos": "Se desbloquea a mitad del capítulo 3 con «Clonin' Keys, Makin' Gs», que da también el clonador de llaves.",
+   "consejos": "Entrega los coches sin un rasguño.",
+   "riesgo": "Medio.",
+   "fiabilidad": "Las fuentes discrepan: 20.000 $ (Red Bull) o 30.000 $ o más (player.one); 18 coches (player.one) o 16 (trofeo, GTABase)",
+   "fuentes": [
+    "player.one",
+    "Red Bull",
+    "GTABase"
+   ]
+  },
+  {
+   "id": "din-pete",
+   "nombre": "Entregas de Pilot Pete",
+   "capitulo": 4,
+   "pago": "10.000–20.000 $ por vuelta",
+   "requisitos": "Lo conoces en el capítulo 3; trabajo regular desde el 4. Hay que pilotar su avión.",
+   "consejos": "Las entregas son contrarreloj a varios objetivos.",
+   "riesgo": "Bajo.",
+   "fiabilidad": "Una fuente",
+   "fuentes": [
+    "Red Bull"
+   ]
+  },
+  {
+   "id": "din-camaras",
+   "nombre": "Cámaras acorazadas de bancos grandes",
+   "capitulo": 4,
+   "pago": "65.000–205.000 $ (8 cámaras)",
+   "requisitos": "Al final del capítulo 4, tras la misión opcional «That's Where The Money Is…».",
+   "consejos": "Sigue a un furgón blindado hasta el banco y entra detrás del guardia mientras la cámara está abierta. Prepara antes la ruta de huida y un coche de recambio: saltan 4 estrellas al instante.",
+   "riesgo": "Muy alto.",
+   "fiabilidad": "Coinciden dos fuentes",
+   "fuentes": [
+    "player.one",
+    "Red Bull"
+   ]
+  }
+ ]
+}

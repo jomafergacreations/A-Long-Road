@@ -428,5 +428,62 @@
     "Taxi"
    ]
   }
- ]
+ ],
+ "mas_rapidos": {
+  "fuente": "Beebom",
+  "url": "https://beebom.com/gta-6-fastest-cars/",
+  "fecha": "2026-12-04",
+  "nota": "Una sola fuente y sin método de medición: puntúa la velocidad de serie del 1 al 10. Solo el Thrax tiene una cifra, «según se informa», con todas las mejoras.",
+  "lista": [
+   {
+    "nombre": "Truffade Thrax",
+    "clase": "Superdeportivo",
+    "velocidad": "8,7/10 · unos 199 km/h con mejoras (sin confirmar)",
+    "donde": "Completando la lista de deseos de Randy (Dalton Island) o con el truco, tras todos los desafíos de compras.",
+    "spoiler_capitulo": 0
+   },
+   {
+    "nombre": "Progen Emerus",
+    "clase": "Superdeportivo",
+    "velocidad": "8,3/10",
+    "donde": "Con el truco, tras todos los desafíos de vehículos, o como aparición rara en las zonas caras de Vice City.",
+    "spoiler_capitulo": 0
+   },
+   {
+    "nombre": "Pegassi Vitello",
+    "clase": "Superdeportivo",
+    "velocidad": "8,2/10",
+    "donde": "Con el clonador de llaves: garaje de una villa en Flamingo Pinkway (Waning Sands), entrada de una mansión verde claro al noroeste de Capri o garaje de la mansión de Starfish Island.",
+    "spoiler_capitulo": 0
+   },
+   {
+    "nombre": "Piccia Furia",
+    "clase": "Superdeportivo",
+    "velocidad": "7,8/10",
+    "donde": "Con el clonador de llaves: garaje de una mansión amarilla en Palladia Lane (Peacock Estates) o entrada de una mansión en la península sur de Capri.",
+    "spoiler_capitulo": 0
+   },
+   {
+    "nombre": "Bravado Gauntlet Hellfire",
+    "clase": "Muscle",
+    "velocidad": "7,8/10",
+    "donde": "Con el clonador de llaves: desguace All Grade, en el borde sureste de Hamlet, al este de Boone Speedway.",
+    "spoiler_capitulo": 0
+   },
+   {
+    "nombre": "Pfister Comet S2",
+    "clase": "Deportivo",
+    "velocidad": "7,7/10",
+    "donde": "Se elige para Jason en la misión «Company Cars».",
+    "spoiler_capitulo": 4
+   },
+   {
+    "nombre": "Pegassi Tempesta",
+    "clase": "Superdeportivo",
+    "velocidad": "7,6/10",
+    "donde": "Aparcado junto a una cabaña al oeste del lago Tallaloko, en la entrada del hotel Eden Grove Mariana (Vice Beach) o liberado de una grúa en el embargo de NE 3rd Street hacia las 13:00.",
+    "spoiler_capitulo": 0
+   }
+  ]
+ }
 }

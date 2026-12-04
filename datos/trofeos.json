@@ -1,0 +1,583 @@
+{
+ "_meta": {
+  "total": 55,
+  "por_grado": {
+   "Platino": 1,
+   "Oro": 2,
+   "Plata": 6,
+   "Bronce": 46
+  },
+  "dificultad": "4/10 (PowerPyx)",
+  "tiempo_platino": "unas 200 horas (PowerPyx)",
+  "partidas_minimas": 1,
+  "perdibles": "Ninguno según PowerPyx. GTABase duda de «Positive Mental Attitude».",
+  "trucos": "Usar trucos desactiva los trofeos y el guardado.",
+  "nombres": "Nombres originales en inglés. Los nombres en castellano que muestra el juego no están verificados.",
+  "fuentes": [
+   "GTABase (lista de 55 trofeos)",
+   "PowerPyx (guía de trofeos y hoja de ruta)"
+  ],
+  "urls": [
+   "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+   "https://powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap"
+  ],
+  "hoja_de_ruta": [
+   "Historia y contenido secundario (60–80 h): termina los 5 capítulos y las opcionales, escanea unos 200 de los 277 vehículos y estudia 100 animales.",
+   "Lista del 100 % y desafíos (unas 100 h): se desbloquea al terminar la historia; completa 70 de 80 desafíos, los robos, los hallazgos submarinos, las galerías de tiro, las carreras de drones y los encargos de Bret.",
+   "Limpieza (unas 10 h): Extraños y locos pendientes y trofeos sueltos."
+  ],
+  "fecha": "2026-12-04"
+ },
+ "trofeos": [
+  {
+   "id": "tr01",
+   "nombre": "Vice Got a Price!",
+   "grado": "Platino",
+   "oculto": false,
+   "spoiler_capitulo": 0,
+   "descripcion": "Consigue todos los demás trofeos.",
+   "consejo": "",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr02",
+   "nombre": "Just Like Paradise",
+   "grado": "Bronce",
+   "oculto": true,
+   "spoiler_capitulo": 1,
+   "descripcion": "Completa «Gone Fishing», una de las primeras misiones del capítulo 1.",
+   "consejo": "Automático con la historia.",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr03",
+   "nombre": "Paradise Lost",
+   "grado": "Bronce",
+   "oculto": true,
+   "spoiler_capitulo": 1,
+   "descripcion": "Termina el capítulo 1.",
+   "consejo": "Automático con la historia.",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr04",
+   "nombre": "T**s Ass Drug Money",
+   "grado": "Bronce",
+   "oculto": true,
+   "spoiler_capitulo": 2,
+   "descripcion": "Termina el capítulo 2.",
+   "consejo": "Automático con la historia.",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr05",
+   "nombre": "Vice City, Baby!",
+   "grado": "Bronce",
+   "oculto": true,
+   "spoiler_capitulo": 3,
+   "descripcion": "Termina el capítulo 3.",
+   "consejo": "Automático con la historia.",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr06",
+   "nombre": "Top Of The World, Ma",
+   "grado": "Bronce",
+   "oculto": true,
+   "spoiler_capitulo": 4,
+   "descripcion": "Termina el capítulo 4.",
+   "consejo": "Automático con la historia.",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr07",
+   "nombre": "You Gotta Know When to Get Off",
+   "grado": "Oro",
+   "oculto": true,
+   "spoiler_capitulo": 5,
+   "descripcion": "Completa la última misión de la historia.",
+   "consejo": "Automático con la historia.",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr08",
+   "nombre": "Trust",
+   "grado": "Bronce",
+   "oculto": true,
+   "spoiler_capitulo": 2,
+   "descripcion": "Completa «Breakfast Run» (capítulo 2).",
+   "consejo": "Automático con la historia.",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr09",
+   "nombre": "Break the Bank",
+   "grado": "Bronce",
+   "oculto": true,
+   "spoiler_capitulo": 3,
+   "descripcion": "Completa «The Cartel Heist».",
+   "consejo": "Automático con la historia.",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr10",
+   "nombre": "Family Matters",
+   "grado": "Bronce",
+   "oculto": true,
+   "spoiler_capitulo": 4,
+   "descripcion": "Completa «Child's Play».",
+   "consejo": "Automático con la historia.",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr11",
+   "nombre": "DWNFALL",
+   "grado": "Bronce",
+   "oculto": true,
+   "spoiler_capitulo": 4,
+   "descripcion": "Completa «Headliners».",
+   "consejo": "Automático con la historia.",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr12",
+   "nombre": "Hi-Jacked",
+   "grado": "Bronce",
+   "oculto": true,
+   "spoiler_capitulo": 4,
+   "descripcion": "Completa «VCIA Takedown».",
+   "consejo": "Automático con la historia.",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr13",
+   "nombre": "Snow Storm",
+   "grado": "Bronce",
+   "oculto": true,
+   "spoiler_capitulo": 5,
+   "descripcion": "Completa «Operation Savage Glory».",
+   "consejo": "Automático con la historia.",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr14",
+   "nombre": "A Long Road",
+   "grado": "Oro",
+   "oculto": false,
+   "spoiler_capitulo": 0,
+   "descripcion": "Llega al 100 % de la lista de compleción.",
+   "consejo": "El trofeo más largo. La lista del 100 % se desbloquea al terminar la historia.",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr15",
+   "nombre": "Cunning Stunts",
+   "grado": "Plata",
+   "oculto": false,
+   "spoiler_capitulo": 0,
+   "descripcion": "Completa 250 acrobacias de cualquier tipo.",
+   "consejo": "Hay 397 en total; los pasos «Bajo el puente» son lo más rápido.",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr16",
+   "nombre": "Master of None",
+   "grado": "Bronce",
+   "oculto": false,
+   "spoiler_capitulo": 0,
+   "descripcion": "Prueba una vez cada uno de los nueve tipos de actividad.",
+   "consejo": "",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr17",
+   "nombre": "The Shootist",
+   "grado": "Plata",
+   "oculto": false,
+   "spoiler_capitulo": 0,
+   "descripcion": "Consigue el oro en todos los desafíos de las galerías de tiro.",
+   "consejo": "",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr18",
+   "nombre": "Top Fun",
+   "grado": "Bronce",
+   "oculto": false,
+   "spoiler_capitulo": 0,
+   "descripcion": "Gana una carrera de drones Top Fun en las 14 ubicaciones.",
+   "consejo": "",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr19",
+   "nombre": "Earn Cash, Not Kudos",
+   "grado": "Bronce",
+   "oculto": false,
+   "spoiler_capitulo": 0,
+   "descripcion": "Gana 20 carreras distintas.",
+   "consejo": "",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr20",
+   "nombre": "Baited My Tackle",
+   "grado": "Bronce",
+   "oculto": false,
+   "spoiler_capitulo": 1,
+   "descripcion": "Gánale a Cal un desafío de pesca.",
+   "consejo": "Se activa cuando Cal te escribe.",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr21",
+   "nombre": "Stick Fiddler",
+   "grado": "Bronce",
+   "oculto": false,
+   "spoiler_capitulo": 0,
+   "descripcion": "Llega al final de una máquina recreativa.",
+   "consejo": "Basta con un juego cualquiera.",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr22",
+   "nombre": "Road to Rehabilitation",
+   "grado": "Bronce",
+   "oculto": true,
+   "spoiler_capitulo": 3,
+   "descripcion": "Termina la línea de Andy (cinco encargos, solo con Lucia).",
+   "consejo": "",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr23",
+   "nombre": "This Was No Boat Accident",
+   "grado": "Bronce",
+   "oculto": true,
+   "spoiler_capitulo": 1,
+   "descripcion": "Termina la búsqueda del tesoro de Kenton por los 7 pecios.",
+   "consejo": "La última misión es «Maritime Dispute» (según PowerPyx).",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr24",
+   "nombre": "The Lone Rider",
+   "grado": "Bronce",
+   "oculto": true,
+   "spoiler_capitulo": 2,
+   "descripcion": "Termina los cinco trabajos de Billy, el último «Hometown Heroes».",
+   "consejo": "",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr25",
+   "nombre": "Strangers & Freaks",
+   "grado": "Plata",
+   "oculto": false,
+   "spoiler_capitulo": 0,
+   "descripcion": "Completa 8 líneas de Extraños y locos de las que cuentan.",
+   "consejo": "Mira en «Extraños y locos» cuáles cuentan.",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr26",
+   "nombre": "Supply & Demand",
+   "grado": "Bronce",
+   "oculto": true,
+   "spoiler_capitulo": 3,
+   "descripcion": "Termina la lista de deseos de Randy entregando 16 deportivos.",
+   "consejo": "",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr27",
+   "nombre": "Spin On This!",
+   "grado": "Bronce",
+   "oculto": true,
+   "spoiler_capitulo": 3,
+   "descripcion": "Termina el último trabajo de Tyrone, «Shut Down the Labs».",
+   "consejo": "Hay que destruir antes los laboratorios.",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr28",
+   "nombre": "Positive Mental Attitude",
+   "grado": "Bronce",
+   "oculto": false,
+   "spoiler_capitulo": 0,
+   "descripcion": "Medita en todos los puntos de meditación de Leonida.",
+   "consejo": "PowerPyx: son 18 y la meditación del capítulo 1 con Lucia no hace falta.",
+   "nota_fuentes": "GTABase avisa de que podría ser perdible por esa meditación del capítulo 1; PowerPyx dice que no lo es."
+  },
+  {
+   "id": "tr29",
+   "nombre": "Fair Game",
+   "grado": "Bronce",
+   "oculto": true,
+   "spoiler_capitulo": 2,
+   "descripcion": "Caza un animal único para Bret.",
+   "consejo": "Según PowerPyx también acepta fotos Snapmatic de animales únicos.",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr30",
+   "nombre": "Don't Touch My Deck",
+   "grado": "Plata",
+   "oculto": false,
+   "spoiler_capitulo": 0,
+   "descripcion": "Completa 3 colecciones de cartas cualesquiera.",
+   "consejo": "",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr31",
+   "nombre": "You WAiNKer!",
+   "grado": "Plata",
+   "oculto": false,
+   "spoiler_capitulo": 0,
+   "descripcion": "Escanea 100 lugares u objetos con WAiNK.",
+   "consejo": "Cualquier escaneo de WAiNK cuenta.",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr32",
+   "nombre": "One Last Thing",
+   "grado": "Bronce",
+   "oculto": false,
+   "spoiler_capitulo": 0,
+   "descripcion": "Completa 50 desafíos.",
+   "consejo": "Hay 80; muchos salen solos jugando.",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr33",
+   "nombre": "Hot Together",
+   "grado": "Bronce",
+   "oculto": false,
+   "spoiler_capitulo": 0,
+   "descripcion": "Con tu pareja, da esquinazo a un nivel de búsqueda de 4 estrellas.",
+   "consejo": "Los túneles del tren ayudan.",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr34",
+   "nombre": "Retail Therapy",
+   "grado": "Bronce",
+   "oculto": false,
+   "spoiler_capitulo": 0,
+   "descripcion": "Con tu pareja, atraca 3 tiendas seguidas sin perder el nivel de búsqueda.",
+   "consejo": "",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr35",
+   "nombre": "Whip It Good",
+   "grado": "Bronce",
+   "oculto": false,
+   "spoiler_capitulo": 0,
+   "descripcion": "Escanea 100 vehículos distintos.",
+   "consejo": "",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr36",
+   "nombre": "Gunslinger",
+   "grado": "Bronce",
+   "oculto": false,
+   "spoiler_capitulo": 0,
+   "descripcion": "Abate a 5 enemigos en un solo uso de la concentración de combate.",
+   "consejo": "No cuentan policías ni civiles.",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr37",
+   "nombre": "Catch Me If You Can",
+   "grado": "Bronce",
+   "oculto": true,
+   "spoiler_capitulo": 0,
+   "descripcion": "Roba un avión de pasajeros en el aeropuerto VCIA y escapa volando.",
+   "consejo": "PowerPyx: vale con alejarte 1 km del aeropuerto.",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr38",
+   "nombre": "Challenging Tank",
+   "grado": "Bronce",
+   "oculto": true,
+   "spoiler_capitulo": 0,
+   "descripcion": "Roba un tanque y elimina enemigos desde dentro.",
+   "consejo": "PowerPyx: está en la base aérea de Mile Zero.",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr39",
+   "nombre": "Sneakthief",
+   "grado": "Bronce",
+   "oculto": false,
+   "spoiler_capitulo": 0,
+   "descripcion": "Atraca una joyería sin que te detecten.",
+   "consejo": "PowerPyx recomienda la ganzúa automática (Snap Gun).",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr40",
+   "nombre": "Maximum Withdrawal",
+   "grado": "Plata",
+   "oculto": false,
+   "spoiler_capitulo": 0,
+   "descripcion": "Asalta 5 cámaras acorazadas de banco y escapa.",
+   "consejo": "Hay 8 bancos con cámara.",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr41",
+   "nombre": "A Classic Blitz Play",
+   "grado": "Bronce",
+   "oculto": false,
+   "spoiler_capitulo": 0,
+   "descripcion": "Asalta un furgón blindado y escapa.",
+   "consejo": "",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr42",
+   "nombre": "The Goodtime State",
+   "grado": "Bronce",
+   "oculto": false,
+   "spoiler_capitulo": 0,
+   "descripcion": "Despeja la niebla de todo el mapa de Leonida.",
+   "consejo": "Lo más rápido es en avión.",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr43",
+   "nombre": "Pest Control",
+   "grado": "Bronce",
+   "oculto": false,
+   "spoiler_capitulo": 0,
+   "descripcion": "Asalta una operación ilegal de cada una de las 9 bandas.",
+   "consejo": "",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr44",
+   "nombre": "In The Beginning…",
+   "grado": "Bronce",
+   "oculto": true,
+   "spoiler_capitulo": 0,
+   "descripcion": "Tómate un cóctel con vistas en Ocean Beach.",
+   "consejo": "PowerPyx: un Apple Martini en el bar de la azotea Ocean View.",
+   "nota_fuentes": "GTABase marca los pasos como no confirmados."
+  },
+  {
+   "id": "tr45",
+   "nombre": "Capital Offense",
+   "grado": "Bronce",
+   "oculto": true,
+   "spoiler_capitulo": 0,
+   "descripcion": "Sal disparado de un vehículo a través del escaparate de un concesionario.",
+   "consejo": "PowerPyx: con el Banshee azul.",
+   "nota_fuentes": "GTABase marca los pasos como no confirmados."
+  },
+  {
+   "id": "tr46",
+   "nombre": "Let's Go Bowling",
+   "grado": "Bronce",
+   "oculto": true,
+   "spoiler_capitulo": 0,
+   "descripcion": "Completa el robo de la bolera Kingpin Bowling y despista a la policía.",
+   "consejo": "Hay que llevarse 3 objetos de valor clave.",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr47",
+   "nombre": "Personal Best",
+   "grado": "Bronce",
+   "oculto": true,
+   "spoiler_capitulo": 0,
+   "descripcion": "Lleva al máximo la fuerza de Jason y de Lucia.",
+   "consejo": "Entrenad juntos para ganar tiempo.",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr48",
+   "nombre": "Actions Speak Louder",
+   "grado": "Bronce",
+   "oculto": true,
+   "spoiler_capitulo": 0,
+   "descripcion": "Suma 500 acciones que cambien tu perfil criminal.",
+   "consejo": "Suele salir jugando.",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr49",
+   "nombre": "Bad Luck, I Guess",
+   "grado": "Bronce",
+   "oculto": true,
+   "spoiler_capitulo": 0,
+   "descripcion": "Consigue algo al segundo intento.",
+   "consejo": "PowerPyx: atraca el Payday Loans de Little Cuba con Lucia y huye a pie.",
+   "nota_fuentes": "GTABase marca los pasos como no confirmados; las dos fuentes no lo describen igual."
+  },
+  {
+   "id": "tr50",
+   "nombre": "The Truth Is Out There",
+   "grado": "Bronce",
+   "oculto": true,
+   "spoiler_capitulo": 99,
+   "descripcion": "Presencia un suceso extraño en Leonida.",
+   "consejo": "Pista con spoiler: un evento cerca del Starlet Motel después de las 2:00, en solitario (PowerPyx).",
+   "nota_fuentes": "GTABase marca los pasos como no confirmados."
+  },
+  {
+   "id": "tr51",
+   "nombre": "Ten Pin",
+   "grado": "Bronce",
+   "oculto": true,
+   "spoiler_capitulo": 0,
+   "descripcion": "Derriba a gente con ataques cuerpo a cuerpo desde un vehículo.",
+   "consejo": "PowerPyx: 10 peatones a patadas desde una moto en 60 segundos.",
+   "nota_fuentes": "GTABase marca los pasos como no confirmados."
+  },
+  {
+   "id": "tr52",
+   "nombre": "Dime on the Dollar",
+   "grado": "Bronce",
+   "oculto": false,
+   "spoiler_capitulo": 0,
+   "descripcion": "Blanquea 250.000 $ en billetes marcados.",
+   "consejo": "",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr53",
+   "nombre": "Treat Yo Self",
+   "grado": "Bronce",
+   "oculto": false,
+   "spoiler_capitulo": 0,
+   "descripcion": "Gasta 100.000 $ en tiendas.",
+   "consejo": "Armas, mejoras de coche y tatuajes son lo más rápido.",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr54",
+   "nombre": "Little Boxes",
+   "grado": "Bronce",
+   "oculto": false,
+   "spoiler_capitulo": 0,
+   "descripcion": "Compra los 8 garajes en venta.",
+   "consejo": "Desde la app inmobiliaria de Vice City.",
+   "nota_fuentes": ""
+  },
+  {
+   "id": "tr55",
+   "nombre": "On the Spot",
+   "grado": "Bronce",
+   "oculto": false,
+   "spoiler_capitulo": 0,
+   "descripcion": "Registra 10 vehículos con la app Scooter Bros.",
+   "consejo": "Se los registras a Moses.",
+   "nota_fuentes": ""
+  }
+ ]
+}

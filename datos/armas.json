@@ -4,412 +4,633 @@
   "totales": "196 = 53 armas de fuego + 9 cuerpo a cuerpo + 4 explosivos (66 estándar) + 130 variantes",
   "100%": "Encontrar 50 de las 66 estándar",
   "obtencion": "Las estándar se compran en Ammu-Nation (las tiendas con icono «Expanded» tienen más surtido). Las variantes están en ubicaciones fijas y muchas se venden en Ammu-Nation (1–2 por tienda). Se recuperan en la taquilla de Ammu-Nation o en el maletero del vehículo. Progreso > Armas muestra las desbloqueadas.",
-  "pendiente": "Categoría (pistola, subfusil, escopeta…), precios y ubicaciones de variantes: la fuente no los da todavía. Nombres de cuerpo a cuerpo y explosivos en castellano son traducción descriptiva, no verificada contra el juego.",
-  "fecha": "2026-11-29"
+  "pendiente": "Precio y categoría: una sola fuente (KeenGamer, 4/12/2026). Ubicaciones de variantes: KeenGamer; faltan unas cuantas. Nombres de cuerpo a cuerpo y explosivos en castellano: traducción descriptiva, no verificada contra el juego.",
+  "fecha": "2026-11-29",
+  "fuente_precios": {
+   "id": "KeenGamer",
+   "url": "https://www.keengamer.com/articles/guides/gta-6-all-weapons-list-and-how-to-get-them/",
+   "fecha": "2026-12-04"
+  },
+  "variantes_nota": "PowerPyx dejaba 36 variantes sin nombre; KeenGamer nombra 35 que PowerPyx no tiene. Lo más probable es que cubran esos huecos, pero no está verificado."
  },
  "estandar": [
   {
    "id": "a01",
    "nombre": "Scorpio Nipper .38",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Pistola",
+   "precio": 550,
+   "obtencion": "Ammu-Nation",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a02",
    "nombre": "Klose K17",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Pistola",
+   "precio": 975,
+   "obtencion": "Ammu-Nation",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a03",
    "nombre": "Duke 1922",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Pistola",
+   "precio": 1050,
+   "obtencion": "Ammu-Nation",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a04",
    "nombre": "Girardi ES9",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Pistola",
+   "precio": 700,
+   "obtencion": "Ammu-Nation",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a05",
    "nombre": "Girardi ES18",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Pistola",
+   "precio": 1550,
+   "obtencion": "Ammu-Nation ampliada",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a06",
    "nombre": "Klose K17 MCD",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Pistola",
+   "precio": 1700,
+   "obtencion": "Ammu-Nation ampliada",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a07",
    "nombre": "Schlamm DRX",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Pistola",
+   "precio": 2100,
+   "obtencion": "Ammu-Nation",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a08",
    "nombre": "Fairview Kalinga .50",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Pistola",
+   "precio": 3100,
+   "obtencion": "Ammu-Nation ampliada",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a09",
    "nombre": "Hawk & Little .38",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Revólver",
+   "precio": 1075,
+   "obtencion": "Ammu-Nation",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a10",
    "nombre": "Duke Mustang .357",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Revólver",
+   "precio": 1800,
+   "obtencion": "Ammu-Nation",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a11",
    "nombre": "Wortham WCR1",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Revólver",
+   "precio": 600,
+   "obtencion": "Ammu-Nation, tras desbloquear más surtido",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a12",
    "nombre": "Scorpio Akulus",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Revólver",
+   "precio": 3000,
+   "obtencion": "Ammu-Nation ampliada o de caza",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a13",
    "nombre": "VOM Feuer VF5",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Subfusil",
+   "precio": 2325,
+   "obtencion": "Ammu-Nation",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a14",
    "nombre": "Wortham W-10",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Subfusil",
+   "precio": 825,
+   "obtencion": "Ammu-Nation",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a15",
    "nombre": "Zhang Wu Type 9",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Subfusil",
+   "precio": 1100,
+   "obtencion": "Ammu-Nation",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a16",
    "nombre": "Deever Tech DSG",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Subfusil",
+   "precio": 1350,
+   "obtencion": "Ammu-Nation",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a17",
    "nombre": "VOM Feuer VF5C",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Subfusil",
+   "precio": 2600,
+   "obtencion": "Ammu-Nation ampliada",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a18",
    "nombre": "Schlamm DW-9",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Subfusil",
+   "precio": 1750,
+   "obtencion": "Ammu-Nation",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a19",
    "nombre": "DZI Vatra",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Subfusil",
+   "precio": 1200,
+   "obtencion": "Ammu-Nation",
+   "datos_fuente": "KeenGamer (una fuente)",
+   "nombre_nota": "PowerPyx lo escribe «DZI Vatra»; KeenGamer y GTABase, «BZI Vatra». Probable errata de PowerPyx."
   },
   {
    "id": "a20",
    "nombre": "ADB PD-90",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Subfusil",
+   "precio": 3350,
+   "obtencion": "Ammu-Nation ampliada",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a21",
    "nombre": "Mason & Keen Longshot",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Escopeta",
+   "precio": 1425,
+   "obtencion": "Ammu-Nation",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a22",
    "nombre": "Fortune & Son Moreland 850",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Escopeta",
+   "precio": 700,
+   "obtencion": "Ammu-Nation (rebajada durante «Gear Up», capítulo 1)",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a23",
    "nombre": "Girardi Verro",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Escopeta",
+   "precio": 2700,
+   "obtencion": "Ammu-Nation, tras desbloquear más surtido",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a24",
    "nombre": "Girardi AZ1200",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Escopeta",
+   "precio": 2300,
+   "obtencion": "Ammu-Nation, tras desbloquear más surtido",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a25",
    "nombre": "Fortune & Son Gorse 425",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Escopeta",
+   "precio": 850,
+   "obtencion": "Ammu-Nation",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a26",
    "nombre": "Shrewsbury Drifter",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Escopeta",
+   "precio": 1150,
+   "obtencion": "Ammu-Nation",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a27",
    "nombre": "Shrewsbury Hobo",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Escopeta",
+   "precio": 1325,
+   "obtencion": "Ammu-Nation",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a28",
    "nombre": "Mason & Keen Shortstraw",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Escopeta",
+   "precio": 1625,
+   "obtencion": "Ammu-Nation, tras desbloquear más surtido",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a29",
    "nombre": "Goodwin Comshot 12",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Escopeta",
+   "precio": 3825,
+   "obtencion": "Ammu-Nation ampliada",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a30",
    "nombre": "Girardi Super400",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Escopeta",
+   "precio": 2825,
+   "obtencion": "Ammu-Nation",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a31",
    "nombre": "Kozlov KVGA-12",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Escopeta",
+   "precio": 3650,
+   "obtencion": "Ammu-Nation ampliada",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a32",
    "nombre": "Kozlov KZ-59",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Fusil de asalto",
+   "precio": 1250,
+   "obtencion": "Ammu-Nation, tras desbloquear más surtido",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a33",
    "nombre": "Hillinger Heathen",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Fusil de asalto",
+   "precio": 2450,
+   "obtencion": "Ammu-Nation ampliada",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a34",
    "nombre": "Duke 556",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Fusil de asalto",
+   "precio": 1450,
+   "obtencion": "Ammu-Nation",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a35",
    "nombre": "Kozlov Hind",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Fusil de asalto",
+   "precio": 1700,
+   "obtencion": "Ammu-Nation",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a36",
    "nombre": "VOM Feuer VF-G1",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Fusil de asalto",
+   "precio": 3700,
+   "obtencion": "Ammu-Nation ampliada",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a37",
    "nombre": "ADB FRA",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Fusil de asalto",
+   "precio": 2900,
+   "obtencion": "Ammu-Nation, tras desbloquear más surtido",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a38",
    "nombre": "Wortham W-22",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Rifle táctico o de caza menor",
+   "precio": null,
+   "obtencion": "Cacerías de Bret Vogel; también en armerías de caza",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a39",
    "nombre": "Hillinger M306",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Rifle táctico o de caza menor",
+   "precio": 2375,
+   "obtencion": "Ammu-Nation ampliada o de caza, tras desbloquear más surtido",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a40",
    "nombre": "Hawk & Little Mediator",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Rifle táctico o de caza menor",
+   "precio": 900,
+   "obtencion": "Ammu-Nation (rebajado durante «Gear Up», capítulo 1)",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a41",
    "nombre": "Wortham W-14",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Rifle táctico o de caza menor",
+   "precio": 1400,
+   "obtencion": "Ammu-Nation",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a42",
    "nombre": "Hillinger M306 TMR",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Rifle táctico o de caza menor",
+   "precio": 2550,
+   "obtencion": "Medallas de oro en las galerías de tiro",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a43",
    "nombre": "Fairview FF-SR",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Rifle de francotirador",
+   "precio": 2950,
+   "obtencion": "Ammu-Nation ampliada",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a44",
    "nombre": "Shrewsbury SM-69",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Rifle de francotirador",
+   "precio": 1850,
+   "obtencion": "Ammu-Nation ampliada o de caza, tras desbloquear más surtido",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a45",
    "nombre": "Shrewsbury SMS-01",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Rifle de francotirador",
+   "precio": 2150,
+   "obtencion": "Novena cacería de Bret Vogel",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a46",
    "nombre": "Fortune & Son Laird 350",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Rifle de francotirador",
+   "precio": 950,
+   "obtencion": "Ammu-Nation, también las de caza",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a47",
    "nombre": "Fairview FF-50",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Rifle de francotirador",
+   "precio": 3975,
+   "obtencion": "Ammu-Nation ampliada",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a48",
    "nombre": "Goodwin LMG 6",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Ametralladora",
+   "precio": 15250,
+   "obtencion": "Ammu-Nation ampliada",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a49",
    "nombre": "ADB M350",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Ametralladora",
+   "precio": 10000,
+   "obtencion": "Ammu-Nation ampliada",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a50",
    "nombre": "Hillinger Boomer",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Lanzagranadas o lanzacohetes",
+   "precio": 12000,
+   "obtencion": "Ammu-Nation ampliada",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a51",
    "nombre": "Deever Tech GLR40",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Lanzagranadas o lanzacohetes",
+   "precio": 15500,
+   "obtencion": "Ammu-Nation ampliada, o en el garaje del Sunrise Motel (Tequesta)",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "a52",
    "nombre": "Haunser H-AT",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Lanzagranadas o lanzacohetes",
+   "precio": 16000,
+   "obtencion": "Ammu-Nation ampliada, o una copia en la armería subterránea de Balsero",
+   "datos_fuente": "KeenGamer (una fuente)",
+   "nombre_nota": "PowerPyx lo escribe «Haunser H-AT»; KeenGamer y GTABase, «Hauners H-AT». Probable errata de PowerPyx."
   },
   {
    "id": "a53",
    "nombre": "Hawk & Little Morgan",
    "tipo": "arma de fuego",
-   "categoria": null
+   "categoria": "Revólver",
+   "precio": null,
+   "obtencion": "Versiones personalizadas de la Ultimate Edition",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "c1",
    "nombre": "Baseball Bat",
    "nombre_es": "Bate de béisbol",
-   "tipo": "cuerpo a cuerpo"
+   "tipo": "cuerpo a cuerpo",
+   "categoria": "Cuerpo a cuerpo",
+   "precio": null,
+   "obtencion": "En una terraza de madera junto a la playa, en Key Lento",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "c2",
    "nombre": "Brass Knuckles",
    "nombre_es": "Puño americano",
-   "tipo": "cuerpo a cuerpo"
+   "tipo": "cuerpo a cuerpo",
+   "categoria": "Cuerpo a cuerpo",
+   "precio": 95,
+   "obtencion": "Ammu-Nation",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "c3",
    "nombre": "Hammer",
    "nombre_es": "Martillo",
-   "tipo": "cuerpo a cuerpo"
+   "tipo": "cuerpo a cuerpo",
+   "categoria": "Cuerpo a cuerpo",
+   "precio": null,
+   "obtencion": "Se recoge en zonas de herramientas",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "c4",
    "nombre": "Golf Club",
    "nombre_es": "Palo de golf",
-   "tipo": "cuerpo a cuerpo"
+   "tipo": "cuerpo a cuerpo",
+   "categoria": "Cuerpo a cuerpo",
+   "precio": null,
+   "obtencion": "Bajo un porche con zona de prácticas de golf, en Key Lento",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "c5",
    "nombre": "Knife",
    "nombre_es": "Cuchillo",
-   "tipo": "cuerpo a cuerpo"
+   "tipo": "cuerpo a cuerpo",
+   "categoria": "Cuerpo a cuerpo",
+   "precio": null,
+   "obtencion": "Algunos tipos en Ammu-Nation, o explorando",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "c6",
    "nombre": "Heavy-Duty Blade",
    "nombre_es": "Hoja reforzada",
-   "tipo": "cuerpo a cuerpo"
+   "tipo": "cuerpo a cuerpo",
+   "categoria": "Cuerpo a cuerpo",
+   "precio": null,
+   "obtencion": "",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "c7",
    "nombre": "Wrench",
    "nombre_es": "Llave inglesa",
-   "tipo": "cuerpo a cuerpo"
+   "tipo": "cuerpo a cuerpo",
+   "categoria": "Cuerpo a cuerpo",
+   "precio": null,
+   "obtencion": "Se recoge en Key Lento",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "c8",
    "nombre": "Pool Cue",
    "nombre_es": "Taco de billar",
-   "tipo": "cuerpo a cuerpo"
+   "tipo": "cuerpo a cuerpo",
+   "categoria": "Cuerpo a cuerpo",
+   "precio": null,
+   "obtencion": "",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "c9",
    "nombre": "Switchblade",
    "nombre_es": "Navaja automática",
-   "tipo": "cuerpo a cuerpo"
+   "tipo": "cuerpo a cuerpo",
+   "categoria": "Cuerpo a cuerpo",
+   "precio": 290,
+   "obtencion": "Ammu-Nation",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "e1",
    "nombre": "Flash Grenade",
    "nombre_es": "Granada cegadora",
-   "tipo": "explosivo/arrojadiza"
+   "tipo": "explosivo/arrojadiza",
+   "categoria": "Explosivo",
+   "precio": null,
+   "obtencion": "Surtido de explosivos de Ammu-Nation",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "e2",
    "nombre": "Frag Grenade",
    "nombre_es": "Granada de fragmentación",
-   "tipo": "explosivo/arrojadiza"
+   "tipo": "explosivo/arrojadiza",
+   "categoria": "Explosivo",
+   "precio": 140,
+   "obtencion": "Ammu-Nation",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "e3",
    "nombre": "Molotov",
    "nombre_es": "Cóctel molotov",
-   "tipo": "explosivo/arrojadiza"
+   "tipo": "explosivo/arrojadiza",
+   "categoria": "Explosivo",
+   "precio": null,
+   "obtencion": "Surtido de explosivos de Ammu-Nation",
+   "datos_fuente": "KeenGamer (una fuente)"
   },
   {
    "id": "e4",
    "nombre": "Sticky Bomb",
    "nombre_es": "Bomba lapa",
-   "tipo": "explosivo/arrojadiza"
+   "tipo": "explosivo/arrojadiza",
+   "categoria": "Explosivo",
+   "precio": 185,
+   "obtencion": "Ammu-Nation",
+   "datos_fuente": "KeenGamer (una fuente)"
   }
  ],
  "variantes": [
   {
    "n": 1,
    "nombre": "Mahi Nipper .38",
-   "ubicacion": null
+   "ubicacion": "Chuck's Tackle & Shot, Key Lento",
+   "precio": 1160,
+   "spoiler_capitulo": 0
   },
   {
    "n": 2,
@@ -419,12 +640,16 @@
   {
    "n": 3,
    "nombre": "Assassin Nipper .38",
-   "ubicacion": null
+   "ubicacion": "Puzle del barco espía, Permit Keys",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 4,
    "nombre": "Turnt Nipper .38",
-   "ubicacion": null
+   "ubicacion": "Paratrike estrellado, Bobcat Bight",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 5,
@@ -434,7 +659,9 @@
   {
    "n": 6,
    "nombre": "Gil's Kalinga .50",
-   "ubicacion": null
+   "ubicacion": "Caja fuerte de prácticas durante «Safe Word» (capítulo 3)",
+   "precio": null,
+   "spoiler_capitulo": 3
   },
   {
    "n": 7,
@@ -444,27 +671,37 @@
   {
    "n": 8,
    "nombre": "Black Eagle Import Kalinga .50",
-   "ubicacion": null
+   "ubicacion": "Caja fuerte de la oficina de Black Eagle, Balsero",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 9,
    "nombre": "Sand Storm ES9",
-   "ubicacion": null
+   "ubicacion": "Big Shots, Hamlet",
+   "precio": 1470,
+   "spoiler_capitulo": 0
   },
   {
    "n": 10,
    "nombre": "The Guardian ES18",
-   "ubicacion": null
+   "ubicacion": "Saber Shipping Yard, Little Cuba",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 11,
    "nombre": "Quarter Mile ES9",
-   "ubicacion": null
+   "ubicacion": "Chatfield Storage, Waxman Island",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 12,
    "nombre": "NITE Raptor K17",
-   "ubicacion": null
+   "ubicacion": "Black Eagle, Balsero",
+   "precio": 2050,
+   "spoiler_capitulo": 0
   },
   {
    "n": 13,
@@ -489,7 +726,9 @@
   {
    "n": 17,
    "nombre": "San4San K17",
-   "ubicacion": null
+   "ubicacion": "Estudio Sound4Sound, Stockyard",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 18,
@@ -499,7 +738,9 @@
   {
    "n": 19,
    "nombre": "The Silver 1922",
-   "ubicacion": null
+   "ubicacion": "Big Shots, Hamlet",
+   "precio": 2210,
+   "spoiler_capitulo": 0
   },
   {
    "n": 20,
@@ -539,37 +780,51 @@
   {
    "n": 27,
    "nombre": "Monty's 1922",
-   "ubicacion": null
+   "ubicacion": "Cuarto de fotos durante «The Missing Link» (capítulo 3)",
+   "precio": null,
+   "spoiler_capitulo": 3
   },
   {
    "n": 28,
    "nombre": "Rogue Alpha DRX",
-   "ubicacion": null
+   "ubicacion": "Quickscope, centro de Vice City",
+   "precio": 4410,
+   "spoiler_capitulo": 0
   },
   {
    "n": 29,
    "nombre": "The Patriarch DRX",
-   "ubicacion": null
+   "ubicacion": "Coche sumergido, embalse de Kalaga",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 30,
    "nombre": "Jack Sheepe H&L .38",
-   "ubicacion": null
+   "ubicacion": "Biff's Gun Supply, Ambrosia (Ultimate Edition)",
+   "precio": 2260,
+   "spoiler_capitulo": 0
   },
   {
    "n": 31,
    "nombre": "Donnie's H&L .38",
-   "ubicacion": null
+   "ubicacion": "Maletero del coche de Donnie durante «Don Gone» (capítulo 1)",
+   "precio": null,
+   "spoiler_capitulo": 1
   },
   {
    "n": 32,
    "nombre": "Lyle's H&L .38",
-   "ubicacion": null
+   "ubicacion": "Maletero de un coche en un granero abandonado, Bonanza",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 33,
    "nombre": "Ride Free H&L .38",
-   "ubicacion": null
+   "ubicacion": "Guarida de moteros, lago Leonida",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 34,
@@ -579,42 +834,58 @@
   {
    "n": 35,
    "nombre": "Iron & Oak WCR1",
-   "ubicacion": null
+   "ubicacion": "Iron & Oak, Stockyard",
+   "precio": 1260,
+   "spoiler_capitulo": 0
   },
   {
    "n": 36,
    "nombre": "Swamp Bait Akulus",
-   "ubicacion": null
+   "ubicacion": "Cabaña junto al agua, marisma al suroeste de Hamlet",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 37,
    "nombre": "Kingfishers Akulus",
-   "ubicacion": null
+   "ubicacion": "Operación ilegal del Sunrise RV Park",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 38,
    "nombre": "Honky Tonk Mustang .357",
-   "ubicacion": null
+   "ubicacion": "Ammu-Nation de Phil, Southside",
+   "precio": 3780,
+   "spoiler_capitulo": 0
   },
   {
    "n": 39,
    "nombre": "Couch Potato Mustang .357",
-   "ubicacion": null
+   "ubicacion": "Sofá colgado en Tanglewood Lane, Port Gellhorn",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 40,
    "nombre": "Dazzler DW-9",
-   "ubicacion": null
+   "ubicacion": "Iron & Oak, Stockyard",
+   "precio": 3680,
+   "spoiler_capitulo": 0
   },
   {
    "n": 41,
    "nombre": "Furry DW-9",
-   "ubicacion": null
+   "ubicacion": "Encuentro aleatorio en Mirimar Drive, Crosstown",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 42,
    "nombre": "Crabshack VF5",
-   "ubicacion": null
+   "ubicacion": "Cobertizo de barcas del puesto de investigación de Pelican Valley",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 43,
@@ -624,12 +895,16 @@
   {
    "n": 44,
    "nombre": "Scrapper VF5C",
-   "ubicacion": null
+   "ubicacion": "Piso de arriba del La Cascara Motel, Port Gellhorn",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 45,
    "nombre": "Guardia Brothers VF5",
-   "ubicacion": null
+   "ubicacion": "Saber Shipping Facility, Balsero",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 46,
@@ -644,17 +919,23 @@
   {
    "n": 48,
    "nombre": "Chronic Vatra",
-   "ubicacion": null
+   "ubicacion": "Cultivo industrial de marihuana, norte del condado de Mariana",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 49,
    "nombre": "Kolt & Associates Vatra",
-   "ubicacion": null
+   "ubicacion": "June Warehouse, Port Gellhorn",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 50,
    "nombre": "Neon Sunset Type 9",
-   "ubicacion": null
+   "ubicacion": "Vice City Firearms, Salton",
+   "precio": 2310,
+   "spoiler_capitulo": 0
   },
   {
    "n": 51,
@@ -664,12 +945,16 @@
   {
    "n": 52,
    "nombre": "Conspiracist Type 9",
-   "ubicacion": null
+   "ubicacion": "Armería junto a la galería de tiro Griffin, Balsero",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 53,
    "nombre": "Moneymaker W-10",
-   "ubicacion": null
+   "ubicacion": "Tequesta Guns & Ammo",
+   "precio": 1557,
+   "spoiler_capitulo": 0
   },
   {
    "n": 54,
@@ -694,7 +979,9 @@
   {
    "n": 58,
    "nombre": "Chromium W-10",
-   "ubicacion": null
+   "ubicacion": "Trap house de La Perle",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 59,
@@ -704,7 +991,9 @@
   {
    "n": 60,
    "nombre": "Final Chapter KVGA-12",
-   "ubicacion": null
+   "ubicacion": "Irons Building Supply, Ambrosia",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 61,
@@ -719,37 +1008,51 @@
   {
    "n": 63,
    "nombre": "Woodhatch Longshot",
-   "ubicacion": null
+   "ubicacion": "Woodhatch, Capri",
+   "precio": 2990,
+   "spoiler_capitulo": 0
   },
   {
    "n": 64,
    "nombre": "Final Chapter Shortstraw",
-   "ubicacion": null
+   "ubicacion": "Hog Stars Garage, Ambrosia",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 65,
    "nombre": "Watcher Pro Moreland 850",
-   "ubicacion": null
+   "ubicacion": "Tactical Outlet Guns, Belville",
+   "precio": 1470,
+   "spoiler_capitulo": 0
   },
   {
    "n": 66,
    "nombre": "Basher Gorse 425",
-   "ubicacion": null
+   "ubicacion": "Pawn & Gun, Port Gellhorn",
+   "precio": 1790,
+   "spoiler_capitulo": 0
   },
   {
    "n": 67,
    "nombre": "Gutterball Moreland 850",
-   "ubicacion": null
+   "ubicacion": "Kingpin Bowling, Port Gellhorn",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 68,
    "nombre": "CPD Moreland 850",
-   "ubicacion": null
+   "ubicacion": "Maletero de un coche patrulla durante «By Invitation Only» (Capri)",
+   "precio": null,
+   "spoiler_capitulo": 99
   },
   {
    "n": 69,
    "nombre": "Smuggler Gorse 425",
-   "ubicacion": null
+   "ubicacion": "Barco naufragado, Permit Keys",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 70,
@@ -759,22 +1062,30 @@
   {
    "n": 71,
    "nombre": "Bruiser Super400",
-   "ubicacion": null
+   "ubicacion": "Vice City Gun & Pawn, Rockridge",
+   "precio": 5930,
+   "spoiler_capitulo": 0
   },
   {
    "n": 72,
    "nombre": "Hostile Super400",
-   "ubicacion": null
+   "ubicacion": "Base de radar de Mill Station, Grassrivers",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 73,
    "nombre": "Darknite Drifter",
-   "ubicacion": null
+   "ubicacion": "Gellhorn Outfitters, Port Gellhorn",
+   "precio": 2420,
+   "spoiler_capitulo": 0
   },
   {
    "n": 74,
    "nombre": "Backdoor Hobo",
-   "ubicacion": null
+   "ubicacion": "Zenon's Pawn Shop, La Perle",
+   "precio": 2502,
+   "spoiler_capitulo": 0
   },
   {
    "n": 75,
@@ -784,17 +1095,23 @@
   {
    "n": 76,
    "nombre": "Marabunta Grande Hobo",
-   "ubicacion": null
+   "ubicacion": "Almacén detrás de Hamlet Pawn",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 77,
    "nombre": "Nitepower AZ1200",
-   "ubicacion": null
+   "ubicacion": "Black Eagle, Balsero",
+   "precio": 4830,
+   "spoiler_capitulo": 0
   },
   {
    "n": 78,
    "nombre": "Throttler Verro",
-   "ubicacion": null
+   "ubicacion": "Laboratorio de metanfetamina Farm Fix, Belville",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 79,
@@ -804,47 +1121,65 @@
   {
    "n": 80,
    "nombre": "Little Cuba Hind",
-   "ubicacion": null
+   "ubicacion": "Martez Empeños, Little Cuba",
+   "precio": 3570,
+   "spoiler_capitulo": 0
   },
   {
    "n": 81,
    "nombre": "Drug Mule KZ-59",
-   "ubicacion": null
+   "ubicacion": "Lancha hundida, Riquezas Keys",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 82,
    "nombre": "Marabunta Grande KZ-59",
-   "ubicacion": null
+   "ubicacion": "Desguace Nova Auto, Hamlet",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 83,
    "nombre": "San4San KZ-59",
-   "ubicacion": null
+   "ubicacion": "Taller de Janjak, La Perle",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 84,
    "nombre": "Pete's KZ-59",
-   "ubicacion": null
+   "ubicacion": "Aeródromo privado Sundown, misiones de Pete",
+   "precio": null,
+   "spoiler_capitulo": 4
   },
   {
    "n": 85,
    "nombre": "Guardia Brothers FRA",
-   "ubicacion": null
+   "ubicacion": "Casa Guardia, Little Cuba",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 86,
    "nombre": "La Polilla Negra KZ-59",
-   "ubicacion": null
+   "ubicacion": "Almacén de pesca Palmer, Watson Bay",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 87,
    "nombre": "Vice City Heathen",
-   "ubicacion": null
+   "ubicacion": "Prestige Firearms, Ocean Beach",
+   "precio": 5150,
+   "spoiler_capitulo": 0
   },
   {
    "n": 88,
    "nombre": "Kingpin Heathen",
-   "ubicacion": null
+   "ubicacion": "Mansión Vespucci",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 89,
@@ -854,7 +1189,9 @@
   {
    "n": 90,
    "nombre": "Raul's CQB 556",
-   "ubicacion": null
+   "ubicacion": "Misión del yate de Raúl",
+   "precio": null,
+   "spoiler_capitulo": 99
   },
   {
    "n": 91,
@@ -864,7 +1201,9 @@
   {
    "n": 92,
    "nombre": "Cockroach Xtreme 556",
-   "ubicacion": null
+   "ubicacion": "Garaje del Sunrise Motel, Tequesta",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 93,
@@ -874,27 +1213,37 @@
   {
    "n": 94,
    "nombre": "Clunker 556",
-   "ubicacion": null
+   "ubicacion": "Brooks Boatworks, Port Gellhorn",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 95,
    "nombre": "Kolt & Associates 556",
-   "ubicacion": null
+   "ubicacion": "Piso franco de Port Gellhorn",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 96,
    "nombre": "GRX 556",
-   "ubicacion": null
+   "ubicacion": "Leonida Carrier Warehouse, Balsero",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 97,
    "nombre": "La Polilla Negra VF-G1",
-   "ubicacion": null
+   "ubicacion": "Piso franco de Watson Bay",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 98,
    "nombre": "Francisco's LMG 6",
-   "ubicacion": null
+   "ubicacion": "Misión «VCIA Takedown»",
+   "precio": null,
+   "spoiler_capitulo": 4
   },
   {
    "n": 99,
@@ -904,27 +1253,37 @@
   {
    "n": 100,
    "nombre": "Fincredible Laird 350",
-   "ubicacion": null
+   "ubicacion": "Guns Aplenty!, Watson Bay",
+   "precio": 2000,
+   "spoiler_capitulo": 0
   },
   {
    "n": 101,
    "nombre": "Mister Mangrove Laird 350",
-   "ubicacion": null
+   "ubicacion": "Capítulo 2, como Lucia",
+   "precio": null,
+   "spoiler_capitulo": 2
   },
   {
    "n": 102,
    "nombre": "Twin's Laird 350",
-   "ubicacion": null
+   "ubicacion": "Plataforma de caza al este del embalse de Kalaga",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 103,
    "nombre": "Hunter's Laird 350",
-   "ubicacion": null
+   "ubicacion": "Encuentro de caza en la carretera, Grassrivers",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 104,
    "nombre": "Kingfishers Laird 350",
-   "ubicacion": null
+   "ubicacion": "Manatee Motel, Gullet Marsh",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 105,
@@ -939,12 +1298,16 @@
   {
    "n": 107,
    "nombre": "Gun Nut SMS-01",
-   "ubicacion": null
+   "ubicacion": "Casa de playa al sureste de The Wonder Whale, Key Lento",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 108,
    "nombre": "Cruel Huntsman's SM-69",
-   "ubicacion": null
+   "ubicacion": "Cabaña de caza de Pelican Valley",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 109,
@@ -954,7 +1317,9 @@
   {
    "n": 110,
    "nombre": "Killtelligence SM-69",
-   "ubicacion": null
+   "ubicacion": "Bret Vogel, capítulo 2",
+   "precio": null,
+   "spoiler_capitulo": 2
   },
   {
    "n": 111,
@@ -964,17 +1329,23 @@
   {
    "n": 112,
    "nombre": "Island Poacher FF-50",
-   "ubicacion": null
+   "ubicacion": "Encuentro de caza en Hyde Island",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 113,
    "nombre": "Mossy Mediator",
-   "ubicacion": null
+   "ubicacion": "Barrage Gun Supply, Southwind",
+   "precio": 1890,
+   "spoiler_capitulo": 0
   },
   {
    "n": 114,
    "nombre": "Black Eagle Import M306 TMR",
-   "ubicacion": null
+   "ubicacion": "Zona enjaulada del almacén de Black Eagle, como Lucia",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 115,
@@ -984,12 +1355,16 @@
   {
    "n": 116,
    "nombre": "Kingfishers W-22",
-   "ubicacion": null
+   "ubicacion": "Cabañas de pesca, Wetman Bay",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 117,
    "nombre": "Shack Attack W-14",
-   "ubicacion": null
+   "ubicacion": "Richardson Hunting Supplies",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 118,
@@ -999,12 +1374,16 @@
   {
    "n": 119,
    "nombre": "Buntosaurus Bat",
-   "ubicacion": null
+   "ubicacion": "Jaulas de bateo de Dino Golf, Frogswater",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 120,
    "nombre": "Bae-Luxe's Bat",
-   "ubicacion": null
+   "ubicacion": "Misión «Cooties» (capítulo 3)",
+   "precio": null,
+   "spoiler_capitulo": 3
   },
   {
    "n": 121,
@@ -1044,17 +1423,303 @@
   {
    "n": 128,
    "nombre": "Duval Signature ES9",
-   "ubicacion": null
+   "ubicacion": "Taquilla de armas, como Jason (Ultimate Edition)",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 129,
    "nombre": "Caminos Signature K17",
-   "ubicacion": null
+   "ubicacion": "Taquilla de armas, como Lucia (Ultimate Edition)",
+   "precio": null,
+   "spoiler_capitulo": 0
   },
   {
    "n": 130,
    "nombre": "Eris Fresh DSG",
-   "ubicacion": null
+   "ubicacion": "Tienda de artículos ilegales, Southside (Ultimate Edition)",
+   "precio": null,
+   "spoiler_capitulo": 0
+  },
+  {
+   "n": null,
+   "nombre": "Low Point Nipper .38",
+   "ubicacion": "Azotea de la tienda de préstamos de Little Cuba",
+   "precio": null,
+   "spoiler_capitulo": 0,
+   "nombre_fuente": "Solo KeenGamer"
+  },
+  {
+   "n": null,
+   "nombre": "Zodiac Nipper .38",
+   "ubicacion": "Operación ilegal del laboratorio de Ocean Beach",
+   "precio": null,
+   "spoiler_capitulo": 0,
+   "nombre_fuente": "Solo KeenGamer"
+  },
+  {
+   "n": null,
+   "nombre": "PTT Youngin$ K17",
+   "ubicacion": "Kamar Devon Community Center, Southside",
+   "precio": null,
+   "spoiler_capitulo": 0,
+   "nombre_fuente": "Solo KeenGamer"
+  },
+  {
+   "n": null,
+   "nombre": "Stoner K17 MCD",
+   "ubicacion": "Habitación 115 del Big Day Motel",
+   "precio": null,
+   "spoiler_capitulo": 0,
+   "nombre_fuente": "Solo KeenGamer"
+  },
+  {
+   "n": null,
+   "nombre": "Brainwasher 1922",
+   "ubicacion": "Búnker del programa de lavado de cerebro, norte del condado de Mariana",
+   "precio": null,
+   "spoiler_capitulo": 0,
+   "nombre_fuente": "Solo KeenGamer"
+  },
+  {
+   "n": null,
+   "nombre": "Deadringer 1922",
+   "ubicacion": "Autocaravana junto al río Moreau",
+   "precio": null,
+   "spoiler_capitulo": 0,
+   "nombre_fuente": "Solo KeenGamer"
+  },
+  {
+   "n": null,
+   "nombre": "Money Bag 1922",
+   "ubicacion": "La misma autocaravana del río Moreau",
+   "precio": null,
+   "spoiler_capitulo": 0,
+   "nombre_fuente": "Solo KeenGamer"
+  },
+  {
+   "n": null,
+   "nombre": "Martha's 1922",
+   "ubicacion": "Cabaña del forajido, Moreau",
+   "precio": null,
+   "spoiler_capitulo": 0,
+   "nombre_fuente": "Solo KeenGamer"
+  },
+  {
+   "n": null,
+   "nombre": "Russo's 1922",
+   "ubicacion": "Caja fuerte del búnker del presidente Russo, Sharktooth Island",
+   "precio": null,
+   "spoiler_capitulo": 0,
+   "nombre_fuente": "Solo KeenGamer"
+  },
+  {
+   "n": null,
+   "nombre": "Convict Kalinga .50",
+   "ubicacion": "Pasadizo derrumbado junto a la prisión estatal de Leonida",
+   "precio": null,
+   "spoiler_capitulo": 0,
+   "nombre_fuente": "Solo KeenGamer"
+  },
+  {
+   "n": null,
+   "nombre": "Cargo H&L .38",
+   "ubicacion": "Contenedor amarillo Scoop, puerto de Vice City",
+   "precio": null,
+   "spoiler_capitulo": 0,
+   "nombre_fuente": "Solo KeenGamer"
+  },
+  {
+   "n": null,
+   "nombre": "Little Friend W-10",
+   "ubicacion": "Sunlite Motel, Ocean Beach",
+   "precio": null,
+   "spoiler_capitulo": 0,
+   "nombre_fuente": "Solo KeenGamer"
+  },
+  {
+   "n": null,
+   "nombre": "Marabunta Grande Type 9",
+   "ubicacion": "Operación ilegal de cultivo de marihuana, lago Tallaloko",
+   "precio": null,
+   "spoiler_capitulo": 0,
+   "nombre_fuente": "Solo KeenGamer"
+  },
+  {
+   "n": null,
+   "nombre": "Pocketblast DSG",
+   "ubicacion": "Galería de tiro Griffin",
+   "precio": null,
+   "spoiler_capitulo": 0,
+   "nombre_fuente": "Solo KeenGamer"
+  },
+  {
+   "n": null,
+   "nombre": "Double Cross Vatra",
+   "ubicacion": "Fondo marino al oeste de Bobcat Key",
+   "precio": null,
+   "spoiler_capitulo": 0,
+   "nombre_fuente": "Solo KeenGamer"
+  },
+  {
+   "n": null,
+   "nombre": "Spangled Vatra",
+   "ubicacion": "Jackson Firearms, Balsero",
+   "precio": 2520,
+   "spoiler_capitulo": 0,
+   "nombre_fuente": "Solo KeenGamer"
+  },
+  {
+   "n": null,
+   "nombre": "San4San Gorse 425",
+   "ubicacion": "Parlor Apartments, Rockridge",
+   "precio": null,
+   "spoiler_capitulo": 0,
+   "nombre_fuente": "Solo KeenGamer"
+  },
+  {
+   "n": null,
+   "nombre": "Dirty Drifter",
+   "ubicacion": "Maletero de un coche azul, Bonanza",
+   "precio": null,
+   "spoiler_capitulo": 0,
+   "nombre_fuente": "Solo KeenGamer"
+  },
+  {
+   "n": null,
+   "nombre": "Hellspawn Comshot 12",
+   "ubicacion": "Jefe de «Circles of Hell»",
+   "precio": null,
+   "spoiler_capitulo": 99,
+   "nombre_fuente": "Solo KeenGamer"
+  },
+  {
+   "n": null,
+   "nombre": "Unpacked Comshot 12",
+   "ubicacion": "Casa en la costa noroeste de Key Lento",
+   "precio": null,
+   "spoiler_capitulo": 0,
+   "nombre_fuente": "Solo KeenGamer"
+  },
+  {
+   "n": null,
+   "nombre": "Cold War 556",
+   "ubicacion": "Búnker de Big Pine",
+   "precio": null,
+   "spoiler_capitulo": 0,
+   "nombre_fuente": "Solo KeenGamer"
+  },
+  {
+   "n": null,
+   "nombre": "Star Spangled 556",
+   "ubicacion": "Ammu-Nation de Phil, Southside",
+   "precio": 3050,
+   "spoiler_capitulo": 0,
+   "nombre_fuente": "Solo KeenGamer"
+  },
+  {
+   "n": null,
+   "nombre": "Nightmare KZ-59",
+   "ubicacion": "Rodgers Ranch & Shooting Range, Port Gellhorn",
+   "precio": null,
+   "spoiler_capitulo": 0,
+   "nombre_fuente": "Solo KeenGamer"
+  },
+  {
+   "n": null,
+   "nombre": "Redneck W-22",
+   "ubicacion": "Vagón de tren, Moreau",
+   "precio": null,
+   "spoiler_capitulo": 0,
+   "nombre_fuente": "Solo KeenGamer"
+  },
+  {
+   "n": null,
+   "nombre": "Copperheads W-14",
+   "ubicacion": "Contenedor, Millport",
+   "precio": null,
+   "spoiler_capitulo": 0,
+   "nombre_fuente": "Solo KeenGamer"
+  },
+  {
+   "n": null,
+   "nombre": "Firebreak SM-69",
+   "ubicacion": "Rusty Willis Jr. Hunting Supplies, condado de Lummox",
+   "precio": 3890,
+   "spoiler_capitulo": 0,
+   "nombre_fuente": "Solo KeenGamer"
+  },
+  {
+   "n": null,
+   "nombre": "FIB SM-69",
+   "ubicacion": "Azotea de un rascacielos, Washington Beach",
+   "precio": null,
+   "spoiler_capitulo": 0,
+   "nombre_fuente": "Solo KeenGamer"
+  },
+  {
+   "n": null,
+   "nombre": "IAA SMS-01",
+   "ubicacion": "Azotea de Aichi Condominiums, Washington Beach",
+   "precio": null,
+   "spoiler_capitulo": 0,
+   "nombre_fuente": "Solo KeenGamer"
+  },
+  {
+   "n": null,
+   "nombre": "Internal Affairs FF-SR",
+   "ubicacion": "Helipuerto de un rascacielos, Washington Beach",
+   "precio": null,
+   "spoiler_capitulo": 0,
+   "nombre_fuente": "Solo KeenGamer"
+  },
+  {
+   "n": null,
+   "nombre": "Mercenary LMG 6",
+   "ubicacion": "Contenedor amarillo Scoop, terminal de carga del puerto de Vice City",
+   "precio": null,
+   "spoiler_capitulo": 0,
+   "nombre_fuente": "Solo KeenGamer"
+  },
+  {
+   "n": null,
+   "nombre": "Cursed Knife",
+   "ubicacion": "Easter egg del barco fantasma, Little Hardin Island",
+   "precio": null,
+   "spoiler_capitulo": 99,
+   "nombre_fuente": "Solo KeenGamer"
+  },
+  {
+   "n": null,
+   "nombre": "Explorer's Knife",
+   "ubicacion": "Cuevas inundadas del río Emerald, entrando por Selkie Hole",
+   "precio": null,
+   "spoiler_capitulo": 0,
+   "nombre_fuente": "Solo KeenGamer"
+  },
+  {
+   "n": null,
+   "nombre": "Shark Knife",
+   "ubicacion": "Barranco submarino al norte de Saint Attaway Islands",
+   "precio": null,
+   "spoiler_capitulo": 0,
+   "nombre_fuente": "Solo KeenGamer"
+  },
+  {
+   "n": null,
+   "nombre": "Soldier's Combat Knife",
+   "ubicacion": "Tanque sumergido entre Bobcat Bight y Bobcat Key",
+   "precio": null,
+   "spoiler_capitulo": 0,
+   "nombre_fuente": "Solo KeenGamer"
+  },
+  {
+   "n": null,
+   "nombre": "Tallaloko Knife",
+   "ubicacion": "Cuarto cerrado de Evergreen Cabin, lago Tallaloko",
+   "precio": null,
+   "spoiler_capitulo": 0,
+   "nombre_fuente": "Solo KeenGamer"
   }
  ]
 }

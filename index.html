@@ -812,6 +812,7 @@ ul.list{list-style:none;margin:0;padding:0}
 .sp.hide::after{content:"Spoiler · toca para ver";visibility:visible;position:absolute;inset:0;display:flex;align-items:center;padding:0 12px;font-size:13px;font-weight:600;color:var(--text-muted);white-space:nowrap;overflow:hidden}
 span.sp.hide{display:inline-block;min-width:13em;vertical-align:middle}
 .sp.hide.nm::after{content:"Misión oculta · toca para ver"}
+.sp.auto.hide{cursor:default}.sp.auto.hide::after{content:"Se verá al marcar la misión"}.sp.auto.hide.nm::after,span.sp.auto.hide::after{content:"Capítulo posterior"}
 
 /* Tarjetas */
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px;align-items:start}
@@ -983,7 +984,14 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 function isDone(id){return !!done[id]}
 function toggleDone(id,v){if(v)done[id]=1;else delete done[id];store.set("done",done)}
 // ¿Se debe ocultar? key = id único del fragmento; lvl = capítulo del contenido (99 = siempre spoiler)
-function spoil(key,lvl,html,{inline=false,cls=""}={}){
+let modoAuto=store.get("modoAuto",false);
+function spoil(key,lvl,html,{inline=false,cls="",auto=false}={}){
+  if(auto&&modoAuto){
+    // Modo automático: nada se destapa a mano; solo cuenta el capítulo y lo que has marcado
+    const h=lvl>=99||lvl>cap, tg=inline?"span":"div";
+    if(h&&inline&&!cls.includes("nm"))return ""; // en capítulos posteriores sobran las etiquetas tapadas
+    return `<${tg} class="sp auto ${h?"hide":""} ${cls}" data-spa="${esc(key)}" ${h?'aria-label="Oculto hasta que avances o marques la misión"':""}>${html}</${tg}>`;
+  }
   const hidden=forced.has(key) || (!showSp && !revealed.has(key) && (lvl>=99 || lvl>cap));
   const tag=inline?"span":"div";
   return `<${tag} class="sp ${hidden?"hide":""} ${cls}" data-sp="${esc(key)}" ${hidden?'role="button" tabindex="0" aria-label="Contenido oculto por spoilers. Activa para mostrarlo."':""}>${html}</${tag}>`;
@@ -1005,7 +1013,7 @@ function askReveal(els,step=1){
 }
 function doReveal(){(S.pendingSp||[]).forEach(revealSp);saveSp();S.pendingSp=null;closeModal();syncEyes()}
 document.addEventListener("click",e=>{
-  const s=e.target.closest(".sp.hide"); if(s&&!e.target.closest(".eye")){e.preventDefault();askReveal([s]);return}
+  const s=e.target.closest(".sp.hide:not(.auto)"); if(s&&!e.target.closest(".eye")){e.preventDefault();askReveal([s]);return}
   const b=e.target.closest("#spOk1,#spOk2,#spNo,.eye"); if(!b)return;
   if(b.id==="spOk1")askReveal(S.pendingSp,2);
   else if(b.id==="spOk2")doReveal();
@@ -1051,9 +1059,11 @@ function editName(id){
 }
 document.addEventListener("click",e=>{const b=e.target.closest("[data-pick]");if(b){const i=$("#nmin");if(i){i.value=b.dataset.pick;i.focus()}}});
 document.addEventListener("keydown",e=>{if(e.target.id==="nmin"&&e.key==="Enter"){e.preventDefault();document.querySelector("[data-savename]")?.click()}else if(e.key==="Escape"&&$("#modal"))closeModal()});
+function prevMain(v){return (S.data.misiones?.misiones||[]).filter(m=>m.tipo==="principal"&&m.capitulo<v)}
+function tickPrev(v){let n=0;prevMain(v).forEach(m=>{if(!done[m.id]){done[m.id]=1;n++}});if(n)store.set("done",done);return n}
 function askCap(v){
   const to=v>5?"el final":"el "+CHAPNAME[v], upto=v>5?"de todos los capítulos":(v===1?"del Prólogo":"desde el Prólogo hasta el "+CHAPNAME[v-1]);
-  document.body.insertAdjacentHTML("beforeend",`<div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="mdt"><div class="mbox"><h3 id="mdt">¿Vas por ${esc(to)}?</h3><p>Si sigues, la guía mostrará <b>sin ocultar</b> las misiones de historia ${esc(upto)}: nombres, descripciones, pasos, golpes y contenido relacionado.${v<=5?` Del ${esc(CHAPNAME[v])} solo se verán los nombres de las misiones; sus descripciones seguirán ocultas hasta que las marques como completadas.`:""}</p><div class="toolbar" style="margin:12px 0 0;justify-content:flex-end"><button class="btn" id="capNo">Cancelar</button><button class="btn primary" id="capOk" data-v="${v}">Mostrar y continuar</button></div></div></div>`);
+  document.body.insertAdjacentHTML("beforeend",`<div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="mdt"><div class="mbox"><h3 id="mdt">¿Vas por ${esc(to)}?</h3><p>Si sigues, la guía mostrará <b>sin ocultar</b> las misiones de historia ${esc(upto)}: nombres, descripciones, pasos, golpes y contenido relacionado.${v<=5?` Del ${esc(CHAPNAME[v])} solo se verán los nombres de las misiones; sus descripciones seguirán ocultas hasta que las marques como completadas.`:""}${(n=>n?` Además se marcarán como completadas las <b>${n}</b> misiones principales ${esc(upto)} que aún no lo estaban (las opcionales no se tocan).`:"")(prevMain(v).filter(m=>!done[m.id]).length)}</p><div class="toolbar" style="margin:12px 0 0;justify-content:flex-end"><button class="btn" id="capNo">Cancelar</button><button class="btn primary" id="capOk" data-v="${v}">Mostrar y continuar</button></div></div></div>`);
   $("#capOk").focus();
 }
 function alertBox(msg){document.body.insertAdjacentHTML("beforeend",`<div id="modal" class="modal" role="alertdialog" aria-modal="true"><div class="mbox"><p>${esc(msg)}</p><div class="toolbar" style="justify-content:flex-end;margin:0"><button class="btn primary" id="capNo">Vale</button></div></div></div>`)}
@@ -1077,8 +1087,8 @@ function vHistoria(){
   const ms=(S.data.misiones?.misiones||[]);
   const q=($("#q")?.value||"").toLowerCase();
   let h=`<h2 class="sec">Historia</h2><p class="lede">Las 109 misiones principales y 26 opcionales en orden, más 20 pasos o encargos que solo recoge PowerPyx (al final de cada capítulo). Marca las que completes. Lo que pertenece a capítulos que aún no has jugado sale oculto; las descripciones del capítulo en curso también, hasta que marques la misión.</p>
-  ${cap>0?`<div class="note warn">Vas por el ${cap>5?"final":CHAPNAME[cap]}: las misiones de historia ${cap>5?"de todos los capítulos":"desde el Prólogo hasta el "+CHAPNAME[cap-1]} se muestran sin ocultar, con su descripción y sus pasos.</div>`:""}<details class="note"><summary>Sobre los nombres en castellano</summary>Títulos en castellano de las guías de <a href="https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/historia-y-misiones" target="_blank" rel="noopener">Vandal</a> (prólogo y capítulos 1–2) y <a href="https://www.3djuegosguias.com/accion/todas-misiones-principales-gta-6-como-funcionan-capitulos-campana" target="_blank" rel="noopener">3DJuegos Guías</a> (capítulos 1–5), con el original en inglés al lado. Ninguna de las dos dice que sean los títulos oficiales del juego. Una etiqueta avisa cuando el nombre sale de una sola guía, cuando las guías discrepan o cuando lo he emparejado por orden. Pulsa ✎ junto a una misión para poner tú el nombre que veas en el juego; se guarda en este dispositivo y puedes copiarlo desde «Fuentes y ajustes».</details>
-  <div class="toolbar"><input class="search" id="q" type="search" placeholder="Buscar misión, lugar o personaje…" value="${esc(q)}"><button class="btn small" id="chapAll" type="button">Abrir o cerrar todos</button><label class="switch ctrl" style="color:var(--ink)" for="onlyMain"><input type="checkbox" id="onlyMain" ${store.get("onlyMain",false)?"checked":""}> Ocultar opcionales</label></div>`;
+  ${modoAuto?`<div class="note"><b>Modo automático activado.</b> Ves los nombres de las misiones hasta el ${cap>5?"final":CHAPNAME[cap]}; los de capítulos posteriores siguen ocultos. La descripción y los pasos de cada misión aparecen solo cuando la marcas como completada. Aquí no hay que confirmar nada ni se puede destapar a mano.</div>`:cap>0?`<div class="note warn">Vas por el ${cap>5?"final":CHAPNAME[cap]}: las misiones de historia ${cap>5?"de todos los capítulos":"desde el Prólogo hasta el "+CHAPNAME[cap-1]} se muestran sin ocultar, con su descripción y sus pasos.</div>`:""}<details class="note"><summary>Sobre los nombres en castellano</summary>Títulos en castellano de las guías de <a href="https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/historia-y-misiones" target="_blank" rel="noopener">Vandal</a> (prólogo y capítulos 1–2) y <a href="https://www.3djuegosguias.com/accion/todas-misiones-principales-gta-6-como-funcionan-capitulos-campana" target="_blank" rel="noopener">3DJuegos Guías</a> (capítulos 1–5), con el original en inglés al lado. Ninguna de las dos dice que sean los títulos oficiales del juego. Una etiqueta avisa cuando el nombre sale de una sola guía, cuando las guías discrepan o cuando lo he emparejado por orden. Pulsa ✎ junto a una misión para poner tú el nombre que veas en el juego; se guarda en este dispositivo y puedes copiarlo desde «Fuentes y ajustes».</details>
+  <div class="toolbar"><input class="search" id="q" type="search" placeholder="Buscar misión, lugar o personaje…" value="${esc(q)}"><button class="btn small" id="chapAll" type="button">Abrir o cerrar todos</button><label class="switch ctrl" style="color:var(--ink)" for="onlyMain"><input type="checkbox" id="onlyMain" ${store.get("onlyMain",false)?"checked":""}> Ocultar opcionales</label><label class="switch ctrl" style="color:var(--ink)" for="modoAuto"><input type="checkbox" id="modoAuto" ${modoAuto?"checked":""}> Modo automático</label></div>`;
   const onlyMain=store.get("onlyMain",false);
   for(let c=0;c<=5;c++){
     const list=ms.filter(m=>m.capitulo===c && (!onlyMain||m.tipo==="principal"));
@@ -1087,12 +1097,12 @@ function vHistoria(){
     const op=q?true:store.get("chapOpen:"+c,c===Math.min(cap,5));
     h+=`<details class="chap fold-chap" data-chap="${c}" ${op?"open":""}><summary class="chap-h"><span class="chev" aria-hidden="true"></span><h3>${CHAPNAME[c]}</h3><span class="count">${dn}/${list.length}</span><span class="bar"><i style="width:${list.length?dn/list.length*100:0}%"></i></span></summary><ul class="list">`;
     for(const m of shown){
-      const d=isDone(m.id), lvlDesc=(d||c<cap)?-1:99;
+      const d=isDone(m.id), lvlDesc=(d||(!modoAuto&&c<cap))?-1:99;
       const mine_=myNames[m.id], esN=nm(m), unc=!mine_&&m.nombre_es&&m.nombre_es_estado&&!/^coinciden/.test(m.nombre_es_estado);
-      const name=spoil("n"+m.id,c,`<span class="name">${esc(esN)}</span>${esN!==m.nombre_original?` <span class="where">· ${esc(m.nombre_original)}</span>`:""} <button class="btn tiny" data-editname="${m.id}" aria-label="Editar el nombre en castellano de ${esc(esN)}" title="Editar nombre">✎</button>`,{inline:true,cls:"nm"});
-      const meta=[mine_?spoil("ns"+m.id,c,`<span class="pill mine">Nombre tuyo</span>`,{inline:true}):(m.nombre_es&&unc)?spoil("ns"+m.id,c,`<span class="pill src" title="${esc((m.nombre_es_nota||"")+" Fuentes: "+(m.nombre_es_fuentes||[]).join(", "))}">Nombre: ${esc(m.nombre_es_estado)}</span>`,{inline:true}):(!m.nombre_es&&!mine_?'<span class="pill src">Sin nombre en castellano</span>':""),m.tipo==="opcional"?'<span class="pill">Opcional</span>':m.tipo==="paso_o_opcional_solo_powerpyx"?'<span class="pill src">Paso o encargo (solo PowerPyx)</span>':"",protPill(m.protagonista),m.perdible?'<span class="pill warn">Perdible</span>':"",m.golpe?spoil("g"+m.id,c,`<span class="pill heist">${esc(m.golpe)}</span>`,{inline:true}):""].join("");
+      const name=spoil("n"+m.id,c,`<span class="name">${esc(esN)}</span>${esN!==m.nombre_original?` <span class="where">· ${esc(m.nombre_original)}</span>`:""} <button class="btn tiny" data-editname="${m.id}" aria-label="Editar el nombre en castellano de ${esc(esN)}" title="Editar nombre">✎</button>`,{inline:true,cls:"nm",auto:true});
+      const meta=[mine_?spoil("ns"+m.id,c,`<span class="pill mine">Nombre tuyo</span>`,{inline:true,auto:true}):(m.nombre_es&&unc)?spoil("ns"+m.id,c,`<span class="pill src" title="${esc((m.nombre_es_nota||"")+" Fuentes: "+(m.nombre_es_fuentes||[]).join(", "))}">Nombre: ${esc(m.nombre_es_estado)}</span>`,{inline:true,auto:true}):(!m.nombre_es&&!mine_?'<span class="pill src">Sin nombre en castellano</span>':""),m.tipo==="opcional"?'<span class="pill">Opcional</span>':m.tipo==="paso_o_opcional_solo_powerpyx"?'<span class="pill src">Paso o encargo (solo PowerPyx)</span>':"",protPill(m.protagonista),m.perdible?'<span class="pill warn">Perdible</span>':"",m.golpe?spoil("g"+m.id,c,`<span class="pill heist">${esc(m.golpe)}</span>`,{inline:true,auto:true}):""].join("");
       const det=missionDetail(m);
-      const body=((m.descripcion||det)?spoil("d"+m.id,lvlDesc,`${m.descripcion?`<p class="desc">${esc(m.descripcion)}</p>`:""}${m.ubicacion_texto?`<div class="where">Dónde: <b>${esc(m.ubicacion_texto)}</b></div>`:""}${det}`):"")+(m.conflicto_fuentes?`<div class="where">Nota de fuentes: ${esc(m.conflicto_fuentes)}</div>`:"");
+      const body=((m.descripcion||det)?spoil("d"+m.id,lvlDesc,`${m.descripcion?`<p class="desc">${esc(m.descripcion)}</p>`:""}${m.ubicacion_texto?`<div class="where">Dónde: <b>${esc(m.ubicacion_texto)}</b></div>`:""}${det}`,{auto:true}):"")+(m.conflicto_fuentes?`<div class="where">Nota de fuentes: ${esc(m.conflicto_fuentes)}</div>`:"");
       h+=`<li class="item ${d?"done":""}"><span class="num">${m.orden_gtabase??"·"}</span><div class="body">${name}<div class="meta">${meta}</div>${body}</div><div class="acts">${favBtn(m.id,esN,"historia",c)}<input type="checkbox" class="chk" data-done="${m.id}" ${d?"checked":""} aria-label="Completada: ${esc(esN)}"></div></li>`;
     }
     h+=`</ul></details>`;
@@ -1453,7 +1463,8 @@ document.addEventListener("change",e=>{
   else if(t.id==="hideFound"){store.set("hideFound",t.checked);drawLayers()}
   else if(t.id==="onlyMain"){store.set("onlyMain",t.checked);render()}
   else if(t.id==="armOrd"){store.set("armOrd",t.value);render()}
-  else if(t.id==="cap"){const v=+t.value; if(v>cap&&!showSp){t.value=String(cap);askCap(v)}else{cap=v;store.set("cap",cap);render()}}
+  else if(t.id==="cap"){const v=+t.value; if(v>cap&&!showSp){t.value=String(cap);askCap(v)}else{if(v>cap)tickPrev(v);cap=v;store.set("cap",cap);render()}}
+  else if(t.id==="modoAuto"){modoAuto=t.checked;store.set("modoAuto",modoAuto);render()}
   else if(t.id==="ptsFile"&&t.files[0]){t.files[0].text().then(txt=>{const a=JSON.parse(txt);if(!Array.isArray(a)||!Array.isArray(a[0]))throw 0;store.set("puntos_importados",a);if(store.get("puntos_importados",null)==null)throw new Error("sin espacio");S.data.puntos=a;S.puntosImportados=true;render()}).catch(err=>alertBox("No se pudo importar: el archivo no es un puntos.json válido o no hay espacio en el navegador."))}
   else if(t.id==="spo"){showSp=t.checked;store.set("sp",showSp);render()}
 });
@@ -1479,7 +1490,7 @@ document.addEventListener("click",async e=>{
   else if(t.dataset.savename){const i=$("#nmin");const v=(i?.value||"").trim();const m=msById(t.dataset.savename);if(v&&m&&v!==(m.nombre_es||m.nombre_original))myNames[m.id]=v;else delete myNames[t.dataset.savename];store.set("nombres",myNames);render()}
   else if(t.dataset.resetname){delete myNames[t.dataset.resetname];store.set("nombres",myNames);render()}
   else if(t.dataset.cancelname)render();
-  else if(t.id==="capOk"){cap=+t.dataset.v;store.set("cap",cap);$("#cap").value=String(cap);closeModal();render()}
+  else if(t.id==="capOk"){cap=+t.dataset.v;tickPrev(cap);store.set("cap",cap);$("#cap").value=String(cap);closeModal();render()}
   else if(t.id==="capNo"){closeModal()}
   else if(t.id==="copyNames"){const txt=JSON.stringify(myNames,null,1);try{await navigator.clipboard.writeText(txt);t.textContent="Copiado"}catch(err){t.insertAdjacentHTML("afterend",`<textarea readonly style="width:100%;height:120px;margin-top:8px">${esc(txt)}</textarea>`)}}
   else if(t.id==="pasteNames"){t.insertAdjacentHTML("afterend",`<div style="width:100%"><textarea id="namesIn" style="width:100%;height:120px;margin-top:8px" placeholder='{"m002":"Día de pesca"}'></textarea><button class="btn" id="namesLoad">Cargar</button></div>`);t.remove()}

@@ -1,0 +1,2575 @@
+{
+ "_meta": {
+  "descripcion": "«Lo más recomendable» por misión y resumen «Antes de pasar al capítulo siguiente». Redactado con palabras propias a partir de las guías citadas en cada entrada (PowerPyx y Vandal). No verificado en el juego.",
+  "fuentes": [
+   "https://www.powerpyx.com/",
+   "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/",
+   "https://powerpyx.com/gta-6-is-there-mission-replay"
+  ],
+  "campos": {
+   "eleccion": "Qué elegir",
+   "equipo": "Armas y vehículos",
+   "preparacion": "Antes de empezar",
+   "recompensa": "Para sacar más",
+   "perdible": "Que no se te escape",
+   "dificultad": "Partes difíciles",
+   "spoiler_campos": "campos ocultos hasta marcar la misión"
+  },
+  "fecha": "2026-12-04",
+  "no_cubiertas": "PowerPyx lista además «Find Cars for Wyman» y «Steal the Coquette D10», que esta guía aún no recoge."
+ },
+ "reglas_generales": [
+  "No hay repetición de misiones ni medallas: lo que decidas se queda. Guarda en un hueco manual antes de cada misión con decisiones y al empezar y acabar cada capítulo (hay 15 huecos; PowerPyx propone usar 10 así y dejar 5 libres).",
+  "Ingresa el dinero en los ahorros familiares de BuckMe en cuanto puedas: el efectivo se pierde si mueres y en algunos cambios de capítulo.",
+  "Cuando el juego te deje elegir, incapacita en lugar de matar, no atropelles a civiles y resuelve sin violencia: las bonificaciones de «profesional» salen de ahí.",
+  "Cuida la relación entre Jason y Lucia: recados, respuestas cariñosas y hacer cosas juntos la suben.",
+  "Los trucos desactivan los trofeos y el guardado: no los uses en tu partida buena."
+ ],
+ "reglas_spoiler": "Según PowerPyx, el perfil criminal, la relación entre los dos y tener 2.000.000 $ en ahorros familiares influyen en el final. Detalles en «Finales».",
+ "capitulos": {
+  "0": {
+   "punto_sin_retorno": null,
+   "hacer": [
+    "Nada que se pierda: es un flashback guionizado."
+   ]
+  },
+  "1": {
+   "punto_sin_retorno": "Tourist Trap",
+   "hacer": [
+    "Termina «Get Shirley's Rum» y «Steal the Scooter»: desaparecen al empezar «Tourist Trap».",
+    "Haz «Meditate with Lucia» y «Ring the Bell!» si te salen: en esta guía figuran como perdibles (sin más detalle en las fuentes).",
+    "Recados para Lucia (compra, flores, collar y peluquería): caducan en torno a un día. El collar, además, te ahorra trabajo en el capítulo 2.",
+    "«Find the Lost Drugs», los fardos de Cal y las drogas del cobertizo para Brian: dinero fácil que es mejor cobrar ahora.",
+    "Ingresa 5.000 $ en los ahorros familiares y gasta el resto en armas o ropa: según Vandal, es lo único que conservas al pasar de capítulo."
+   ],
+   "no_se_pierde": [
+    "«Catch a Bigger Fish» desaparece un tiempo pero vuelve.",
+    "Los pecios de Kenton siguen disponibles más adelante."
+   ],
+   "trofeos": [
+    "«Paradise Lost» (bronce) al cerrar el capítulo."
+   ]
+  },
+  "2": {
+   "punto_sin_retorno": "Checking Out",
+   "hacer": [
+    "Reúne 15.000 $ (obligatorio) y guárdalos en BuckMe.",
+    "Cierra lo que quieras de Port Gellhorn: al empezar «Checking Out» perdéis el Starlet Motel como casa.",
+    "Secundarias que ya puedes ir haciendo: Kyle (granja y químicos), Bret (solo Jason), Moses (coches y garaje), Billy y los atracos de Dunk."
+   ],
+   "no_se_pierde": [
+    "La bolera Kingpin vuelve a estar disponible en el capítulo 3.",
+    "Ninguna guía consultada señala misiones del capítulo 2 que se pierdan; aun así, guarda antes de «Checking Out»."
+   ]
+  },
+  "3": {
+   "punto_sin_retorno": "The Cartel Heist",
+   "hacer": [
+    "«Race Against Yago» tiene límite de tiempo: hazla en cuanto aparezca.",
+    "Halifax: si dejaste pendiente su llamada en «Dubious Provenance», contéstala antes de acabar el capítulo o pierdes las partes 2 y 3.",
+    "Preparaciones del golpe completas: todas las cajas en «Company Property», todas las cargas en «Hidden Charges» y la práctica de caja fuerte de «Safe Word».",
+    "«Pick Up Shayna» tiene tiempo limitado; PowerPyx la sitúa en el capítulo 4 y GTABase en el 3 (sin aclarar).",
+    "Los cajeros de Yasmani: PowerPyx los marca como perdibles."
+   ],
+   "no_se_pierde": [
+    "Los laboratorios de Tyrone, la lista de Randy y los pecios de Kenton siguen en juego libre."
+   ],
+   "otros": [
+    "Tras el golpe, el juego te ofrece empezar ya el capítulo 4. Antes de «Ocean Beach», vacía el apartamento de Bayside."
+   ],
+   "trofeos": [
+    "«Break the Bank» (bronce) con el golpe."
+   ]
+  },
+  "4": {
+   "punto_sin_retorno": "Sunset",
+   "hacer": [
+    "«Bad Driver!» antes de «Power Play»: después se pierde.",
+    "Pete: recoge el fusil KZ-59 en «Passing the Torch».",
+    "En «VCIA Takedown», recoge la LMG-6 de Francisco: solo se consigue ahí.",
+    "Paga los 75.000 $ de Abe y empieza a ahorrar para el capítulo 5 (150.000 $ más y, si vas a por el mejor final, mucho más).",
+    "«Call Valentina Back» adelanta «Sunset»: no la llames hasta cerrar pendientes.",
+    "En «Sunset», recoge el mensaje en la recepción del Y Hotel, no en el de Santino."
+   ],
+   "otros": [
+    "Al empezar «Sunset» entras en el capítulo 5 y el mundo abierto no vuelve hasta casi el final. Guarda antes."
+   ]
+  },
+  "5": {
+   "punto_sin_retorno": "Protective Custody",
+   "hacer": [
+    "Paga los 150.000 $ de Abe.",
+    "Pasa TODO el efectivo a los ahorros familiares: lo que lleves encima se pierde al empezar el desenlace.",
+    "Guarda en un hueco manual aparte: «Protective Custody» encadena las dos últimas misiones."
+   ],
+   "otros": [
+    "Tras los créditos vuelves a antes de las dos últimas misiones: puedes acabar secundarias, coleccionables y la lista del 100 %, que se desbloquea entonces. Nada del 100 % es perdible."
+   ]
+  }
+ },
+ "alias": {
+  "Check Out McKittrick Farm": "Optional – Check Out McKittrick Farm (Kyle 1)",
+  "Collect Chemicals for Kyle": "Optional – Collect Chemicals for Kyle (Kyle 2)",
+  "Buddy? (Check on Kyle)": "Optional – Buddy? (Check on Kyle)",
+  "Veteran Hunted (Meet Bret)": "Optional – Veteran Hunted (Meet Bret)",
+  "Thrillbillies (Check Out the Mud Club)": "Thrillbillies",
+  "Twist Wrist, Smash, Grab (Join Billy on a Job)": "Twist Wrist, Smash, Grab",
+  "Mall Rats (Join Billy on a Job)": "Optional – Mall Rats (Join Billy on a Job)",
+  "Join a Street Race": "Optional – Join a Street Race (Yago 1)",
+  "Bumper to Bumper (Mentor Yago)": "Optional – Bumper to Bumper (Mentor Yago)",
+  "Brother to Brother (Back Up Yago)": "Optional – Brother To Brother (Back up Yago)",
+  "This is a Free Call From… (Pick up Shayna)": "Pick Up Shayna"
+ },
+ "misiones": {
+  "Prologue": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/prologo",
+   "eleccion": [
+    "La respuesta que des a Yolanda no tiene consecuencias conocidas: elige la que te pida el cuerpo."
+   ],
+   "dificultad": [
+    "Es un flashback guionizado: lo normal es que la policía te atrape al final de la huida. No pierdas tiempo intentando evitarlo."
+   ]
+  },
+  "Gone Fishing": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/dia-de-pesca",
+   "eleccion": [
+    "En el tiroteo, mejor no matar: incapacitar te encamina hacia un perfil criminal más profesional."
+   ],
+   "preparacion": [
+    "Antes de salir de casa, coge el dinero del buzón junto a la valla e interactúa con todo lo que haya en la vivienda."
+   ],
+   "perdible": [
+    "La bolsa de dinero de la caravana es un objetivo adicional: si avanzas sin cogerla, tendrás que reiniciar la misión para recuperarla."
+   ],
+   "dificultad": [
+    "En la choza, espera a que los enemigos se muevan en lugar de lanzarte.",
+    "Al amerizar con el hidroavión, desciende poco a poco para no estrellarlo contra el agua."
+   ]
+  },
+  "Gear Up": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/equipate",
+   "eleccion": [
+    "Entre las dos armas largas, Vandal prefiere el fusil táctico (Hawk & Little Mediator) a la escopeta Fortune & Son Moreland 850."
+   ],
+   "equipo": [
+    "Fusil táctico como arma larga."
+   ],
+   "preparacion": [
+    "No gastes en modificaciones: el presupuesto de la misión no pasa de 1.000 $."
+   ],
+   "recompensa": [
+    "Registra a los Kingfishers cuando caigan: llevan dinero y munición."
+   ],
+   "dificultad": [
+    "A la salida de la tienda te asaltan los Kingfishers. Vandal aconseja resolverlo cuerpo a cuerpo antes que a tiros."
+   ]
+  },
+  "Unwanted Attention": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-unwanted-attention-go-see-cal-walkthrough/",
+   "eleccion": [
+    "Sigilo total: dejar fuera de combate a los guardias hace que salte la alarma y llegue una patrulla."
+   ],
+   "recompensa": [
+    "Brian te paga 150 $ en el taller; te da para un conjunto en la armería."
+   ],
+   "dificultad": [
+    "Si te persigue la policía, gira en esquinas o métete campo a través y luego acelera en recta hasta salir de la zona de búsqueda.",
+    "Si te agarra un guardia, pulsa repetidamente Cuadrado/X para zafarte."
+   ]
+  },
+  "Lab Fees": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/costes-de-laboratorio",
+   "eleccion": [
+    "Apaciguar, no amenazar: las opciones violentas suben tu criminalidad."
+   ],
+   "recompensa": [
+    "Si apaciguas y después coges el bate, el dependiente te da la combinación de la caja fuerte."
+   ]
+  },
+  "Pipework": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/fontaneria",
+   "eleccion": [
+    "Lo que contestes a Mandy no cambia el desenlace: Jason la rechaza igualmente. Si quieres coherencia con un Jason fiel a Lucia, evita las respuestas de flirteo."
+   ],
+   "dificultad": [
+    "Arreglar el fregadero es un pequeño evento de pulsación rápida; no tiene más misterio."
+   ],
+   "spoiler_campos": [
+    "eleccion"
+   ]
+  },
+  "Just a Scratch": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-just-a-scratch-fix-your-car-walkthrough/",
+   "eleccion": [
+    "El color de la pintura es libre."
+   ],
+   "recompensa": [
+    "La reparación y la pintura salen gratis. No gastes en mejoras para el Ganado: el coche se sustituye más adelante y las pierdes."
+   ],
+   "dificultad": [
+    "Si destrozas el coche, guarda y carga la partida manualmente: vuelve a aparecer en casa."
+   ]
+  },
+  "Get Shirley's Rum": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough/",
+   "recompensa": [
+    "Sube la Concentración y la valoración de criminal profesional.",
+    "Pregunta al dependiente por los ruidos de pájaros: abre una operación de animales exóticos para más adelante."
+   ],
+   "perdible": [
+    "Solo está en el capítulo 1. Desaparece al empezar «Tourist Trap». No cuenta para el 100 %."
+   ]
+  },
+  "Steal the Scooter": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-steal-the-scooter-walkthrough/",
+   "eleccion": [
+    "Mentir a Peggy o subirte sin más: la guía no ve diferencias."
+   ],
+   "perdible": [
+    "Se pierde al empezar «Tourist Trap». No da recompensa ni cuenta para el 100 %."
+   ]
+  },
+  "Hey Arnold!": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-hey-arnold-meet-brian-walkthrough/",
+   "eleccion": [
+    "Dejarlo ir: el resultado es el mismo y no mancharte las manos encaja mejor con un perfil profesional."
+   ],
+   "dificultad": [
+    "En la persecución, los matones en moto disparan. Dispara desde el coche (L1/LB + R1/RB) y pulsa L3+R3 para ralentizar el tiempo y apuntar."
+   ],
+   "spoiler_campos": [
+    "eleccion"
+   ]
+  },
+  "Island Dreams": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-island-dreams-work-for-kenton-walkthrough/",
+   "eleccion": [
+    "Salvar a Dobbs (dos arponazos al tiburón) o dejarlo: solo cambia el diálogo final. Salvarlo es la opción limpia."
+   ],
+   "equipo": [
+    "Detector de metales para el tesoro y arpón Arras Bullhead para el tiburón."
+   ],
+   "recompensa": [
+    "400 $."
+   ],
+   "spoiler_campos": [
+    "eleccion"
+   ]
+  },
+  "Feng Shui": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-feng-shui-meet-cal-walkthrough/",
+   "eleccion": [
+    "Di que la mesa está bien: el resultado es el mismo y ahorras tiempo."
+   ],
+   "dificultad": [
+    "Los dos minijuegos no se pueden ganar: muere en Street Trash III o deja correr los temporizadores."
+   ]
+  },
+  "Pick Up Groceries": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-pick-up-groceries-walkthrough/",
+   "eleccion": [
+    "Da igual qué tres productos marcados compres."
+   ],
+   "recompensa": [
+    "Mejora la relación con Lucia."
+   ],
+   "perdible": [
+    "Vandal avisa de que estos recados caducan en torno a un día y de que la compra debe quedarse en el maletero, cerrado."
+   ]
+  },
+  "Buy Flowers": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-buy-flowers-walkthrough/",
+   "eleccion": [
+    "Las rosas (25 $): las dos opciones gustan a Lucia, pero el florista comenta tu elección y las rosas quedan mejor."
+   ],
+   "recompensa": [
+    "Mejora la relación con Lucia."
+   ]
+  },
+  "Buy Lucia a Necklace": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-buy-lucia-a-necklace-walkthrough/",
+   "preparacion": [
+    "Ten 475 $. Si no llegas, atraca cajas registradoras de otras tiendas."
+   ],
+   "recompensa": [
+    "Mejora la relación con Lucia, y el collar sirve en el capítulo 2 como garantía para un desenlace más sencillo."
+   ]
+  },
+  "Get The Chop": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-get-the-chop-walkthrough/",
+   "eleccion": [
+    "Cualquier corte vale; el color y la barba son opcionales."
+   ],
+   "preparacion": [
+    "Elige con calma: cada vez que vuelves a ponerte un peinado, se cobra."
+   ],
+   "recompensa": [
+    "Mejora la relación con Lucia."
+   ]
+  },
+  "Get Lucia's Clothes": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-get-lucias-clothes-walkthrough/",
+   "perdible": [
+    "No pierdas la bolsa: déjala en el maletero hasta que recojas a Lucia."
+   ],
+   "recompensa": [
+    "Mejora la relación con Lucia."
+   ]
+  },
+  "Catch a Bigger Fish": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-catch-a-bigger-fish-walkthrough/",
+   "equipo": [
+    "Un barco robado (suele haber pesqueros en los muelles junto a The Rusty Anchor) y el señuelo pequeño de agua salada."
+   ],
+   "preparacion": [
+    "Echa el ancla desde el menú del vehículo antes de lanzar la caña."
+   ],
+   "recompensa": [
+    "Sube la Concentración. Hace falta un pez loro de más de 2 libras, que se envía a Cal.",
+    "Da el trofeo «Baited My Tackle»."
+   ],
+   "perdible": [
+    "Desaparece durante la historia, pero vuelve y se puede terminar más tarde."
+   ]
+  },
+  "Coming Home": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/de-vuelta-a-casa",
+   "eleccion": [
+    "Baila con Lucia y rechaza a la borracha. No tiene consecuencias directas, pero es lo coherente."
+   ],
+   "preparacion": [
+    "Antes de recoger a Lucia, haz los cuatro recados (compra, flores, collar y peluquería) y lleva en el coche la bolsa de ropa de Andy."
+   ],
+   "recompensa": [
+    "Con la casa arreglada y los recados hechos, la escena del reencuentro es mejor."
+   ],
+   "perdible": [
+    "Los recados caducan en torno a un día."
+   ]
+  },
+  "Clean Up After Donnie": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/entrega-de-donnie",
+   "eleccion": [
+    "Contesta con cariño a los mensajes de Lucia: refuerza la relación.",
+    "Acércate a la choza de los paletos con sigilo."
+   ],
+   "equipo": [
+    "El hidrodeslizador aparcado detrás de la choza: es más rápido que el coche."
+   ],
+   "preparacion": [
+    "Usa la Concentración para localizar el paquete de Donnie."
+   ],
+   "dificultad": [
+    "Aunque entres con cuidado, acabarán viéndote: coge la cocaína y sal antes de que lleguen los refuerzos."
+   ]
+  },
+  "Buck Me": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/buckme",
+   "recompensa": [
+    "Acostúmbrate desde ya a ingresar dinero en los ahorros familiares: el juego no te lo recuerda y, según Vandal, influye en el final.",
+    "No lleves mucho efectivo encima: si mueres en un tiroteo, lo pierdes."
+   ]
+  },
+  "Meditate with Lucia": {
+   "fuente": "—",
+   "url": null,
+   "nota": "Sin guía publicada que dé recomendaciones."
+  },
+  "Find the Lost Drugs": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/con-los-pies-en-la-tierra",
+   "equipo": [
+    "El hidroavión; si desaparece, la lancha del embarcadero."
+   ],
+   "preparacion": [
+    "Si oyes la baliza pero no la ves, activa la Concentración."
+   ],
+   "recompensa": [
+    "Cada punto vale entre 200 y 600 $. Hay cuatro puntos con dos paquetes (uno tiene tres). Puedes vendérselo a Brian o a Donnie."
+   ],
+   "dificultad": [
+    "Hay hostiles en algunos puntos: llega con el arma lista."
+   ]
+  },
+  "Down to Earth": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/con-los-pies-en-la-tierra",
+   "equipo": [
+    "El hidroavión para todas las entregas."
+   ],
+   "preparacion": [
+    "Usa la Concentración para ver el brillo del barco objetivo."
+   ],
+   "recompensa": [
+    "Recoge los fardos de Cal (puedes dejarlos para luego): dan dinero extra."
+   ],
+   "perdible": [
+    "Entrega las drogas del cobertizo en el escondite de Brian: no es obligatorio para avanzar y es fácil olvidarlo."
+   ],
+   "dificultad": [
+    "En la tercera entrega basta con sobrevolar el punto.",
+    "La salida del barco es a tiros: ten un arma larga a mano."
+   ]
+  },
+  "Deposit Cash Into BuckMe": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/con-los-pies-en-la-tierra",
+   "eleccion": [
+    "No dejes todo el efectivo encima: ingrésalo en un cajero (suelen estar en las tiendas)."
+   ],
+   "recompensa": [
+    "Con la cuenta abierta puedes comprar armas que antes no podías pagar."
+   ]
+  },
+  "Save for the Future": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-save-for-the-future-walkthrough/",
+   "eleccion": [
+    "Ve cumpliendo las metas de ahorro en cuanto se desbloqueen: cada una sube el límite de la cuenta corriente."
+   ],
+   "recompensa": [
+    "Prioriza las metas de 10.000 $ y 100.000 $: dan 20 % de descuento en RydeMe y en garajes y 10 % en vinilos.",
+    "La meta final de 2.000.000 $ devuelve 200.000 $ de intereses."
+   ],
+   "preparacion": [
+    "Desde la app BuckMe puedes pasar dinero a los ahorros familiares estés donde estés."
+   ]
+  },
+  "Day Release": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/libertad-por-un-dia",
+   "eleccion": [
+    "Vestido, carrera y botellas no cambian nada."
+   ],
+   "recompensa": [
+    "Para sacarle todo: da la mano a Mattia, sube a la moto de agua con Jason y entra con Lucia en todas las habitaciones del pasillo."
+   ],
+   "preparacion": [
+    "Si no quieres arriesgar el coche camino del yate, usa la cámara cinematográfica con conducción automática."
+   ],
+   "perdible": [
+    "No aceptes la siguiente misión cuando llame Brian si aún quieres hacer otras cosas."
+   ]
+  },
+  "Clock Out": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/libertad-por-un-dia",
+   "preparacion": [
+    "Quédate cerca de casa hasta que Lucia llame: tienes que llegar antes de las 16:00 de ese día."
+   ],
+   "recompensa": [
+    "Al volver, habla con ella cuando salga del baño y se siente en la cama: la relación mejora más."
+   ]
+  },
+  "Clear Skies": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/cielos-despejados",
+   "equipo": [
+    "Taxi hasta la base aérea de Mile Zero, saltándote el trayecto."
+   ],
+   "dificultad": [
+    "Escolta: vuela un poco por detrás y por encima del avión de Pete, a su ritmo.",
+    "Saca el tren de aterrizaje antes de tocar tierra.",
+    "En el hangar hay moteros a la derecha del portón y arriba al fondo: cúbrete tras las cajas."
+   ]
+  },
+  "Building a Life": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/construyendo-una-vida",
+   "dificultad": [
+    "Montar la mesa son un par de pulsaciones rápidas; sin complicación."
+   ]
+  },
+  "Ring the Bell!": {
+   "fuente": "—",
+   "url": null,
+   "nota": "Sin guía publicada que dé recomendaciones."
+  },
+  "Swamped": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/terreno-pantanoso",
+   "equipo": [
+    "Carabina. La camioneta de Brian y el hidrodeslizador de Lori en las persecuciones."
+   ],
+   "eleccion": [
+    "No mates a nadie en el tiroteo si quieres que aparezca el indicador «No letal»."
+   ],
+   "preparacion": [
+    "Activa la conducción automática para no destrozar la camioneta."
+   ],
+   "dificultad": [
+    "Desde el helicóptero, dispara a la rodilla del tirador.",
+    "En la persecución final, mantén «Saltar» hasta subir a la lancha.",
+    "En el rescate, dispara a la camioneta roja cuando Brian te lo diga."
+   ]
+  },
+  "Don Gone": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/don-desaparecido",
+   "preparacion": [
+    "Lo primero: fuerza el maletero del coche de Donnie."
+   ],
+   "equipo": [
+    "La H&L 38 de Donnie (variante que no admite modificaciones) y su Blista para salir de Key Lento."
+   ],
+   "recompensa": [
+    "Los matones que aparecen a la salida llevan dinero."
+   ],
+   "dificultad": [
+    "Para hundir el Blista sin que intervenga la policía, lánzate al mar a toda velocidad."
+   ]
+  },
+  "Donnie's Lost Drugs": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/terreno-pantanoso",
+   "equipo": [
+    "El barco de Kenton y el equipo de buceo."
+   ],
+   "preparacion": [
+    "Ve a la esquina nordeste de Cayo Corsario."
+   ],
+   "recompensa": [
+    "Véndele las drogas a Brian."
+   ],
+   "dificultad": [
+    "El pecio está en el cuadrante inferior derecho del círculo; para saber cuál de las tres taquillas abrir, usa la Concentración."
+   ]
+  },
+  "Recalibration": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/recalibracion",
+   "nota": "Vandal no ve ningún objetivo complicado ni decisiones."
+  },
+  "Tourist Trap": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/trampa-para-turistas",
+   "preparacion": [
+    "ANTES de empezar: ingresa 5.000 $ en los ahorros familiares (es lo que se conserva al cerrar el capítulo) y gasta el resto, del escondite y del banco, en armas o ropa.",
+    "Haz antes las secundarias del capítulo 1 que se pierden (el ron de Shirley y la scooter)."
+   ],
+   "eleccion": [
+    "Incapacita en lugar de matar: dispara a piernas o manos."
+   ],
+   "dificultad": [
+    "La huida final es la parte dura: los enemigos se cubren. Si no tienes un disparo limpio, dispara igualmente para que no asomen.",
+    "En la cafetería, protege a tu compañero."
+   ]
+  },
+  "Home Sweet Home": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/hogar-dulce-hogar",
+   "eleccion": [
+    "Llama a Andy: es la salida más cómoda (te espera con su coche cerca de la Sunbelt Highway). Huir por la costa hasta una lancha también es fácil; robar un vehículo es lo más difícil y caro."
+   ],
+   "dificultad": [
+    "No huyas hacia el norte de Key Lento: los puentes están más vigilados.",
+    "Avanza en sigilo y cuidado con las luces de los porches."
+   ]
+  },
+  "Discharge Time": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/hora-del-alta",
+   "eleccion": [
+    "Sigue incapacitando: un solo tiro en la pierna suele bastar."
+   ],
+   "dificultad": [
+    "En el tramo final, apunta a las ruedas; si un coche se te echa encima, dispara al bloque del motor.",
+    "Cúbrete y dispara rápido para que no maten a tu pareja."
+   ]
+  },
+  "What's in the Bag?": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-whats-in-the-bag-walkthrough/",
+   "nota": "Misión breve, sin decisiones. El disco duro aún no sirve: no tenéis ordenador.",
+   "recompensa": [
+    "Al cerrar el capítulo 1 cae el trofeo de bronce «Paradise Lost»."
+   ]
+  },
+  "Ambulance Chaser": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-ambulance-chaser-move-the-ambulance-walkthrough/",
+   "equipo": [
+    "El quad del granero para la persecución y el bidón rojo de gasolina que hay detrás de la ambulancia (un arma ayuda a hacerlo estallar)."
+   ],
+   "dificultad": [
+    "No hace falta alcanzar la ambulancia a toda costa: más al sur choca sola contra un árbol. Pégate sin estrellarte.",
+    "Tras la explosión, márchate rápido: atrae a la policía."
+   ]
+  },
+  "Play Nurse": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-take-care-of-jason-walkthrough/",
+   "preparacion": [
+    "Vuelve al Starlet Motel al acabar cada jornada; se completa sola al avanzar el capítulo."
+   ],
+   "recompensa": [
+    "Solo mejora la relación."
+   ]
+  },
+  "Overnight Charges": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-overnight-charges-see-linda-the-manager-walkthrough/",
+   "preparacion": [
+    "Ten el collar de «Buy Lucia a Necklace»: Linda lo acepta como garantía y la misión se cierra al momento."
+   ],
+   "recompensa": [
+    "Si te saltas la indicación de entregarlo, Lucia se lo da igualmente."
+   ]
+  },
+  "Just Moved In": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-just-moved-in-walkthrough/",
+   "recompensa": [
+    "Compra los ocho artículos marcados en la tienda Alpha frente al motel: mejora la relación."
+   ]
+  },
+  "Girls' Trip": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-girls-trip-find-painkillers-walkthrough/",
+   "eleccion": [
+    "En el túnel de lavado, elige «Calmar» las dos veces: evitas la pelea con los Kolts y ganas reputación profesional."
+   ],
+   "recompensa": [
+    "Vicki te devuelve por BuckMe los 50 $ de las pastillas."
+   ]
+  },
+  "Pick Up a Gun": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-pick-up-a-gun-walkthrough/",
+   "eleccion": [
+    "Si ya tienes armas guardadas, sácalas del armero verde y te ahorras la compra en Ammu-Nation."
+   ],
+   "nota": "Misión opcional muy breve; cuenta para el 100 %."
+  },
+  "Moses": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-moses-take-a-vehicle-to-moses-walkthrough/",
+   "eleccion": [
+    "Llévale un coche sin localizador: lo puedes registrar en el acto. Moses no acepta coches robados cerca de su taller."
+   ],
+   "preparacion": [
+    "Escanea con Waink (cruceta arriba) para ver qué coches no llevan localizador; los de gama baja casi nunca lo tienen."
+   ],
+   "recompensa": [
+    "Desde ahora, venderle coches sin localizador es dinero fácil. El taller cierra uno o dos minutos entre venta y venta."
+   ],
+   "dificultad": [
+    "Ganzúa (Slim Jim): inclina el stick derecho hasta que la barra cambie de color."
+   ]
+  },
+  "New Look": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-new-look-walkthrough/",
+   "nota": "Cualquier peinado vale. No da recompensa.",
+   "preparacion": [
+    "Lleva efectivo para el corte."
+   ]
+  },
+  "How Do I Look?": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-how-do-i-look-walkthrough/",
+   "nota": "Cualquier parte de arriba y de abajo de Bargain World sirve. No da recompensa."
+  },
+  "Got Pills?": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-painkiller-supplier-walkthrough/",
+   "preparacion": [
+    "Se completa sola en unos días de juego. Para que Dunk llame antes, avanza con «Moses», «New Look», «How Do I Look?» y «Ambulance Chaser»."
+   ]
+  },
+  "Daily Driver": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-daily-driver-steal-the-crawler-for-moses-walkthrough/",
+   "recompensa": [
+    "Entrega el Canis Crawler blanco en buen estado: 1.250 $ más 500 $ de bonificación. Moses te regala además un garaje en Port Gellhorn y se abre la app inmobiliaria de Vice City."
+   ],
+   "dificultad": [
+    "Hay guardias junto al jeep. Si no quieres pelea, corre al coche y arranca."
+   ]
+  },
+  "Behind on Payments": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-behind-on-payments-walkthrough/",
+   "preparacion": [
+    "Reúne 900 $. Lo más rápido: venderle coches a Moses; también sirven los atracos a cajas registradoras."
+   ]
+  },
+  "Slam Dunk": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-slam-dunk-walkthrough/",
+   "recompensa": [
+    "Unos 1.700 $ por BuckMe al día siguiente. Registra el cuerpo de Bill: unos 1.000 $ más."
+   ],
+   "preparacion": [
+    "Lleva Zombix para curarte."
+   ],
+   "dificultad": [
+    "El tiroteo de la pista: avanza despacio de cobertura en cobertura y limpia a los Kolts dentro de cada edificio."
+   ]
+  },
+  "Breakfast Run": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-breakfast-run-check-on-jason-walkthrough/",
+   "dificultad": [
+    "Cada atraco tiene un minuto: sobra tiempo.",
+    "Para despistar las dos estrellas, métete por caminos de tierra."
+   ],
+   "recompensa": [
+    "Al final, trofeo de bronce «Trust»."
+   ]
+  },
+  "Coffee Break": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-coffee-break-walkthrough/",
+   "nota": "Abre cuatro encargos que puedes hacer en cualquier orden y que tendrás que completar igualmente."
+  },
+  "Thrillbillies": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-thrillbillies-check-out-the-mud-club-walkthrough/",
+   "eleccion": [
+    "Alquila la Sanchez: cuesta más que la Manchez, pero es más rápida y una buena posición compensa el gasto."
+   ],
+   "preparacion": [
+    "Si te apetece, compra antes los conjuntos de Lucia y Jason en el puesto de merchandising."
+   ],
+   "recompensa": [
+    "Primero: 2.500 $; tercero: 625 $. No hace falta ganar: basta con quedar 13.º o mejor para que Billy esté contento."
+   ],
+   "dificultad": [
+    "No embistas coches: te tiran de la moto."
+   ]
+  },
+  "Twist Wrist, Smash, Grab": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-twist-wrist-smash-grab-join-billy-on-a-job-walkthrough/",
+   "eleccion": [
+    "Con el guardia, lo limpio es no hacerle nada o dejarlo inconsciente, nunca matarlo."
+   ],
+   "recompensa": [
+    "2.000 $."
+   ],
+   "dificultad": [
+    "Lo único es no caerte de la moto: el camión acaba chocando solo contra un árbol, no hace falta disparar."
+   ]
+  },
+  "Hit Avery Pawn": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-hit-avery-pawn-walkthrough/",
+   "eleccion": [
+    "Amenaza al personal para sacar la combinación y quédate a vaciar la caja: más botín, aunque la policía llega antes."
+   ],
+   "equipo": [
+    "Una moto deportiva de buena aceleración para la huida."
+   ],
+   "recompensa": [
+    "Vende el botín al perista del tráiler de Dunk."
+   ],
+   "dificultad": [
+    "Romper una vitrina o una puerta da dos estrellas. Mete la moto entre el tráfico, donde los coches patrulla se atascan, o sal campo a través."
+   ]
+  },
+  "Hit Kingpin Bowling": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-hit-kingpin-bowling-walkthrough/",
+   "preparacion": [
+    "Compra bombas lapa y chaleco en Ammu-Nation, lleva 5 Zombix y llama a tu pareja para que te cubra."
+   ],
+   "recompensa": [
+    "Llévate los tres objetos de valor: da el trofeo de bronce «Let's Go Bowling» (salta con retraso, ya en el coche). Vende el botín al perista."
+   ],
+   "dificultad": [
+    "Dentro hay muchos Kolts: chaleco y apoyo de tu pareja. Luego, a perder las dos estrellas."
+   ],
+   "perdible": [
+    "No se pierde: la bolera vuelve a estar disponible en el capítulo 3."
+   ]
+  },
+  "Impounded Vehicle": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-impounded-vehicle-walkthrough/",
+   "dificultad": [
+    "Al atravesar la valla aparecen dos agentes y dos estrellas: súbete rápido al coche y huye."
+   ],
+   "recompensa": [
+    "Si piensas recuperar coches a menudo, la suscripción premium de Scooter Bros (12.500 $) da créditos diarios para sacarlos gratis."
+   ]
+  },
+  "Prepare for Vice City": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-prepare-for-vice-city-walkthrough/",
+   "eleccion": [
+    "Necesitas al menos 15.000 $; puedes conseguirlos como quieras, las siete misiones marcadas son solo una sugerencia."
+   ],
+   "preparacion": [
+    "Ingresa el efectivo en BuckMe para no perderlo.",
+    "«Veteran Hunted» solo la puede hacer Jason."
+   ]
+  },
+  "Afternoon Delight": {
+   "fuente": "Vandal",
+   "url": "https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/delicias-vespertinas",
+   "eleccion": [
+    "Ayuda a Vicki en la función y que Jason baile: Lucia va sola a la caja fuerte y en la huida hay menos moteros."
+   ],
+   "recompensa": [
+    "Vicki paga 10.000 $ al final."
+   ],
+   "dificultad": [
+    "En la huida, conduce sin pararte hasta que acabe la misión."
+   ]
+  },
+  "Checking Out": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-checking-out-move-to-vice-city-walkthrough/",
+   "perdible": [
+    "Punto sin retorno: cierra el capítulo 2 y perdéis el Starlet Motel como casa. Haz antes lo que te quede en Port Gellhorn y guarda en un hueco manual."
+   ],
+   "equipo": [
+    "Coge la escopeta de la cama."
+   ],
+   "dificultad": [
+    "En la persecución en moto, no te separes del punto rosa de Jason en el minimapa; si mueres puede romperse el objetivo, así que reinicia. Dispara a las ruedas de la policía."
+   ]
+  },
+  "Optional – Check Out McKittrick Farm (Kyle 1)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-check-out-mckittrick-farm-walkthrough/",
+   "equipo": [
+    "La avioneta fumigadora de Kyle; equipa «Rociar químicos» en la rueda de armas."
+   ],
+   "recompensa": [
+    "400 $. Aterriza en la pista y deja la avioneta donde la encontraste."
+   ]
+  },
+  "Optional – Collect Chemicals for Kyle (Kyle 2)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-collect-chemicals-for-kyle-walkthrough/",
+   "eleccion": [
+    "Roba la furgoneta: pagar 5.000 $ es tirar el dinero."
+   ],
+   "recompensa": [
+    "1.000 $."
+   ],
+   "dificultad": [
+    "Regatear acaba a tiros: elimina rápido a los enemigos.",
+    "Si la verja no se abre, bájate a pie para que se abra y bloquéala con un vehículo. Después tendrás dos estrellas."
+   ]
+  },
+  "Optional – Veteran Hunted (Meet Bret)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-veteran-hunted-meet-bret-walkthrough/",
+   "preparacion": [
+    "Ve solo con Jason: si Lucia te acompaña, la misión no arranca."
+   ],
+   "equipo": [
+    "El rifle de caza Killtelligence SM-69 que te da Bret (te lo quedas)."
+   ],
+   "recompensa": [
+    "Mata al ciervo de un solo tiro al corazón o a la cabeza: queda en estado impecable. 500 $ por BuckMe."
+   ],
+   "dificultad": [
+    "Sigue el rastro de olor: se vuelve amarillo cerca del animal."
+   ]
+  },
+  "Welcome to Vice City": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-welcome-to-vice-city-walkthrough/",
+   "eleccion": [
+    "Aceptar o no la oferta de Dre'Quan de tirar dinero a las bailarinas: la guía no le ve consecuencias."
+   ],
+   "recompensa": [
+    "El apartamento de Bayside (201), acceso a los Pay 'n' Spray y el trofeo de bronce de la misión."
+   ]
+  },
+  "Dealer's Choice": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-dealers-choice-go-see-drequan-walkthrough/",
+   "eleccion": [
+    "Puro: evitas el riesgo de la prueba del comprador. Con el cortado puedes ofrecerlo a mitad de precio. No afecta a nada posterior."
+   ],
+   "recompensa": [
+    "Si lo resuelves sin violencia, al recoger el pago cae la bonificación de profesional."
+   ],
+   "dificultad": [
+    "El tipo que reclama la bolsa te ataca hagas lo que hagas: déjalo KO cuerpo a cuerpo y vete en coche."
+   ]
+  },
+  "Meet the Heders": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-meet-the-heders-walkthrough/",
+   "eleccion": [
+    "Pide lo mismo que Lucia (Surf and Turf): mejora la relación. El puro de Brian, a tu gusto."
+   ],
+   "recompensa": [
+    "El primer contenedor del muelle guarda un puro y 600 $. Obtienes la herramienta de corte."
+   ],
+   "dificultad": [
+    "Ve directo al contenedor de arriba: es más rápido que abrirte paso por los demás.",
+    "En la persecución en moto, acércate y mantén Cuadrado/X para saltar; L2/LT para liberar el coche. Para perder a la policía, sigue por la autopista sin chocar."
+   ]
+  },
+  "Dubious Provenance": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-dubious-provenance-visit-the-antique-store-walkthrough/",
+   "eleccion": [
+    "Entrega la estatua a Halifax (reloj de la parte 1) y fíate de él en el motel (abre la parte 3): es la ruta que más da.",
+    "Matarlo o perdonarlo al final no tiene consecuencias conocidas; perdonarlo es lo coherente con un perfil profesional."
+   ],
+   "recompensa": [
+    "Acepta la tasación, devuélvele la llamada, saquea el trastero (unos 2.500 $) y vende el Hustler del 32 (o quédatelo)."
+   ],
+   "perdible": [
+    "Si rechazas la estatua, la llamada opcional de Halifax caduca al acabar el capítulo 3 y pierdes las partes 2 y 3 con su dinero."
+   ],
+   "dificultad": [
+    "Barco, nado y persecución en moto; remata con un disparo con Concentración a la pierna de Halifax."
+   ],
+   "spoiler_campos": [
+    "eleccion"
+   ]
+  },
+  "Mami Knows Best": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-mami-knows-best-catch-up-with-mia-walkthrough/",
+   "equipo": [
+    "La excavadora para arrasar la casa y los coches."
+   ],
+   "dificultad": [
+    "Cuando el caimán agarre a Mia por la pierna, dispárale enseguida."
+   ]
+  },
+  "Tyrone": {
+   "fuente": "—",
+   "url": null,
+   "nota": "Sin guía propia. Lo que se sabe de Tyrone está en «Here, Kitty Kitty»."
+  },
+  "Here, Kitty Kitty": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-here-kitty-kitty-speak-with-tyrone-walkthrough/",
+   "eleccion": [
+    "Sobornar con 20 $ o entrar en el piso vacío: mismo resultado. Si quieres evitar delitos, paga."
+   ],
+   "recompensa": [
+    "Tyrone queda como punto de entrega de mercancía."
+   ],
+   "dificultad": [
+    "En las escaleras del campamento te atacan unos vagabundos: cuerpo a cuerpo, no a tiros."
+   ]
+  },
+  "Send Money to Lorena": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-send-money-to-lorena-walkthrough/",
+   "preparacion": [
+    "Ten 5.000 $ en la cuenta corriente y envíalos con BuckMe desde donde estés."
+   ]
+  },
+  "Car Service": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-car-service-steal-the-car-for-raul-walkthrough/",
+   "equipo": [
+    "La Klose K17 con silenciador del maletero: te permite mantener el sigilo más tiempo. Las granadas cegadoras, opcionales."
+   ],
+   "eleccion": [
+    "No dispares a los perros: penaliza mucho tu perfil criminal."
+   ],
+   "recompensa": [
+    "3.000 $."
+   ],
+   "dificultad": [
+    "Sube al techo de la furgoneta blanca para entrar sin que te vean. Disparar cerca de la verja atrae más pandilleros. Sal antes de que te vea la policía."
+   ]
+  },
+  "Send More Money to Lorena": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-send-more-money-to-lorena-walkthrough/",
+   "preparacion": [
+    "Otros 5.000 $ por BuckMe. Es el último envío: el banco empieza a sospechar y Lorena te pide que pares."
+   ]
+  },
+  "Top Billing": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-top-billing-watch-the-real-dimez-walkthrough/",
+   "dificultad": [
+    "Si Jacki bloquea la puerta, abre la de la cocina: su perro sale al patio y ella va detrás.",
+    "A Kamal, déjalo KO cuerpo a cuerpo."
+   ]
+  },
+  "Boobie Time": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-boobie-time-talk-to-boobie-walkthrough/",
+   "recompensa": [
+    "Yasmani queda como punto de entrega y paga más que nadie por joyas y billetes marcados."
+   ],
+   "dificultad": [
+    "En la persecución en moto de agua, los ladrones dan vueltas en un callejón sin salida: aprovecha para acertarles."
+   ]
+  },
+  "Yasmani's Jewelry Jobs": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-yasmanis-jewelry-jobs-walkthrough/",
+   "eleccion": [
+    "Empieza por Casa de Empeño: no tiene puerta trasera y es la más pequeña. Al entregar su pieza consigues la pistola de ganzúas (Snap Gun) para las otras dos.",
+    "Romper vitrinas da más dinero pero adelanta la alarma: decide según lo cómodo que vayas."
+   ],
+   "recompensa": [
+    "En Richardson & Donovan, si entras en silencio, vacía también las vitrinas delanteras: la paga extra depende de lo que te lleves."
+   ],
+   "preparacion": [
+    "Combinaciones: Casa de Empeño 1680, Richardson 6815, Donovan 0104."
+   ],
+   "dificultad": [
+    "Usa la Snap Gun en las puertas traseras, borra las grabaciones y desactiva la seguridad antes de tocar nada."
+   ]
+  },
+  "First Impressions": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-first-impressions-meeting-with-raul-walkthrough/",
+   "eleccion": [
+    "Dispara a ruedas y motores, no a los conductores: así mantienes un perfil profesional o curtido en vez de violento."
+   ],
+   "preparacion": [
+    "Código del garaje de Waxman Island: 2404."
+   ],
+   "recompensa": [
+    "3.000 $."
+   ],
+   "dificultad": [
+    "En la persecución policial, dispara a las piernas de los agentes y cúrate desde el inventario cuando Jason vaya mal de vida."
+   ]
+  },
+  "Caught Slipping": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-caught-slipping-walkthrough/",
+   "dificultad": [
+    "Persigues a pie: saca el arma y usa Concentración + R3 para apuntar a las piernas de los ladrones."
+   ]
+  },
+  "Crosstown Traffic": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-crosstown-traffic-meet-raul-walkthrough/",
+   "equipo": [
+    "Los fusiles de asalto de los asientos traseros de la lancha: munición infinita durante la defensa."
+   ],
+   "recompensa": [
+    "3.000 $."
+   ],
+   "dificultad": [
+    "En el tren, cuerpo a cuerpo.",
+    "Desde la lancha, dispara a los pilotos para que sus barcas choquen, y al piloto del helicóptero por el parabrisas."
+   ]
+  },
+  "Credit Check": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-credit-check-meet-rauls-crew-walkthrough/",
+   "eleccion": [
+    "Las máscaras son estéticas."
+   ],
+   "equipo": [
+    "Imprescindible el inhibidor de tinta (Dye Pack Jammer): sin él no puedes llevarte billetes marcados. Bombas lapa opcionales y Snap Gun para las puertas."
+   ],
+   "preparacion": [
+    "Equipa la máscara en la ranura superior de objetos antes de entrar en cada banco."
+   ],
+   "recompensa": [
+    "Vacía los cuatro cajones marcados de cada banco. Cambia de personaje cuando uno llene la bolsa."
+   ],
+   "dificultad": [
+    "Amenaza a los guardias antes de que desenfunden, o dispárales a manos o rodillas.",
+    "En el último banco llegan seguridad y policía tras la alarma: sal rápido y usa la opción de separaros para perderlos."
+   ]
+  },
+  "Clonin' Keys, Makin' Gs": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-clonin-keys-makin-gs-steal-the-zorrusso-for-randy-walkthrough/",
+   "recompensa": [
+    "Entrega el Zorrusso en muy buen estado: 21.250 $ más 10.000 $ de bonificación.",
+    "Entregar todos los coches de la lista de Randy da el trofeo «Supply & Demand»."
+   ],
+   "dificultad": [
+    "Si conduces despacio, el localizador se llena y avisa a la policía: mantén la velocidad.",
+    "Clonador: mueve el stick derecho en la dirección correcta cuando la barra se ponga rosa."
+   ]
+  },
+  "Race Against Yago": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-race-against-yago-walkthrough/",
+   "eleccion": [
+    "En la quedada de Santiago, elige la segunda carrera, «Freeway Run»."
+   ],
+   "recompensa": [
+    "Primer puesto: 3.800 $."
+   ],
+   "perdible": [
+    "Tiene límite de tiempo (icono de reloj de arena): empiézala en cuanto aparezca."
+   ]
+  },
+  "Sinfrontera National Bank": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-sinfrontera-national-bank-scope-out-the-bank-walkthrough/",
+   "preparacion": [
+    "Revisa todos los puntos de seguridad antes de que Raul te llame arriba."
+   ]
+  },
+  "Security Expert": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-security-expert-walkthrough/",
+   "dificultad": [
+    "Ve pegado detrás de Jason: así ningún guardia te detecta."
+   ]
+  },
+  "Heist Planning": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-heist-planning-walkthrough/",
+   "preparacion": [
+    "Se completa sola al empezar el golpe. Antes, termina las seis preparaciones: Sinfrontera, Security Expert, Company Property, Safe Word, The Missing Link y Hidden Charges."
+   ]
+  },
+  "Ride or Die": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-ride-or-die-meet-drequan-walkthrough/",
+   "eleccion": [
+    "Tira el balón al vendedor: te llevas las zapatillas gratis y te ahorras 1.580 $."
+   ],
+   "preparacion": [
+    "Ve solo con Jason."
+   ],
+   "dificultad": [
+    "Da volantazos para quitarte al pandillero del capó; para perder a los perseguidores, sal de la zona roja.",
+    "En la puerta VIP, elige «Enseñar zapatillas» y no pagas entrada."
+   ]
+  },
+  "Company Property": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-company-property-walkthrough/",
+   "eleccion": [
+    "Salva todas las cajas: cada una perdida es una carga menos en «Hidden Charges» (y menos tiempo en el golpe). Además, conservar todo da la bonificación de profesional."
+   ],
+   "equipo": [
+    "El fusil de asalto del hangar; la ametralladora de Lucia tiene munición infinita."
+   ],
+   "dificultad": [
+    "Que ningún coche embista el camión de Brian. Recarga solo cuando no tengas a nadie pegado.",
+    "En la pista llegan coches sin parar: tira de la palanca pronto para despegar. Para aterrizar, busca el campo de colores a la derecha del río."
+   ]
+  },
+  "The Missing Link": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-the-missing-link-meet-andrea-walkthrough/",
+   "eleccion": [
+    "Monty: tierra o caimán, a tu gusto. Durante el interrogatorio, no lo mates por accidente: es la bonificación de profesional."
+   ],
+   "perdible": [
+    "La pistola de 1992 de Monty: cógela después del primer enemigo, antes de avanzar."
+   ],
+   "dificultad": [
+    "Sigue las indicaciones de subir y bajar de Raul sin hundirlo del todo.",
+    "En la huida, vigila puertas y los coches del garaje."
+   ],
+   "spoiler_campos": [
+    "eleccion"
+   ]
+  },
+  "Safe Word": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-safe-word-steal-the-practice-safe-walkthrough/",
+   "eleccion": [
+    "Rechaza la pelea con Rodney para no enfadar a Lucia.",
+    "Esquiva ciclistas y lápidas: atropellar dispara la valoración de psicópata."
+   ],
+   "recompensa": [
+    "Haz la práctica de la caja fuerte: Gil te da la Kalinga .50 y 1.500 $ (se puede repetir)."
+   ],
+   "perdible": [
+    "Si te saltas la práctica, pierdes la Kalinga .50 y el dinero."
+   ],
+   "equipo": [
+    "El camión grande; balancea la caja arrastrada para destrozar a los perseguidores."
+   ],
+   "dificultad": [
+    "Taladro: mantén estable el indicador derecho, sin que la luz se ponga roja. Cable: síguelo sin tocarlo ni rozar las paredes."
+   ]
+  },
+  "Cooties": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-cooties-shoot-the-music-video-walkthrough/",
+   "recompensa": [
+    "El bate variante de Bae-Luxe."
+   ],
+   "dificultad": [
+    "En la huida, conduce hasta perder a los coches y salir de la zona roja."
+   ]
+  },
+  "South Leonida Real Estate": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-south-leonida-real-estate-meet-mia-walkthrough/",
+   "equipo": [
+    "Empiezas solo con pistola: recoge armas de los enemigos."
+   ],
+   "recompensa": [
+    "2.000 $ de Mia, que llegan muchos días de juego después."
+   ],
+   "dificultad": [
+    "Sigue el coche a buena distancia.",
+    "En el tiroteo, limpia primero el patio trasero y luego la parte delantera. Con el rehén, dispara a Viper mientras hablan."
+   ]
+  },
+  "Pick Up Shayna": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough/",
+   "eleccion": [
+    "Calma a Shayna cuando encañone a Raph.",
+    "Con los pandilleros, dos caminos: convencerlos (se van y te ahorras perder unos 1.200 $ en droga; mejor para un perfil profesional) o abatir a los tres (más botín)."
+   ],
+   "recompensa": [
+    "Máximo posible: unos 1.500 $ de la mesa de la cocina y el dormitorio más tu mitad de la droga (unos 5.000 $), unos 6.500 $ en total, si eliminas a los tres."
+   ],
+   "perdible": [
+    "Solo está disponible un tiempo limitado: hazla en cuanto aparezca. PowerPyx la sitúa tras «Lawyer Up» (capítulo 4), aunque en esta guía figura en el capítulo 3; no está aclarado."
+   ],
+   "spoiler_campos": [
+    "eleccion"
+   ]
+  },
+  "Hidden Charges": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-hidden-charges-walkthrough/",
+   "eleccion": [
+    "Empieza por la torre Este, justo encima de la furgoneta. Hazla con los dos personajes: es más rápido y sube la relación."
+   ],
+   "recompensa": [
+    "Coloca todas las cargas que tengas (hasta tres): alargan el temporizador del golpe."
+   ],
+   "dificultad": [
+    "En la obra de la torre Oeste los obreros denuncian enseguida a los intrusos. Escapa en paracaídas y sal de la zona de búsqueda."
+   ]
+  },
+  "Bricked Up": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-bricked-up-return-to-the-apartment-walkthrough/",
+   "eleccion": [
+    "Aparca fuera de la zona roja: si lo dejas delante, te embargan el coche."
+   ],
+   "equipo": [
+    "Empiezas con pistola: coge armas largas de los enemigos. Las de la policía llevan linterna, útil en las plantas oscuras."
+   ],
+   "recompensa": [
+    "Coge la bolsa roja junto a la mesa de la primera habitación (bonificación de profesional). Los 3.500 $ exigen sacar la droga de Boobie."
+   ],
+   "perdible": [
+    "La bolsa roja solo se puede coger antes de salir de la primera habitación."
+   ],
+   "dificultad": [
+    "La tercera planta está a oscuras: cuidado con las esquinas.",
+    "En la huida, aléjate del helicóptero y evita los controles."
+   ]
+  },
+  "The Cartel Heist": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-the-cartel-heist-walkthrough/",
+   "preparacion": [
+    "Termina todo lo del capítulo 3 (y lo que tengas a medias) y guarda en un hueco manual: al acabar, el juego te ofrece pasar directamente al capítulo 4.",
+    "Con las tres torres voladas tendrás unos 11 minutos."
+   ],
+   "eleccion": [
+    "Desarma a los enemigos disparando a sus manos en lugar de matarlos: mantienes la valoración de profesional."
+   ],
+   "equipo": [
+    "En el vestíbulo, cambia la escopeta por algo de más alcance. Luego, el lanzagranadas de humo del furgón SWAT y el lanzagranadas de Raul (munición infinita) contra los perseguidores."
+   ],
+   "recompensa": [
+    "En la cámara, coge primero los fajos de billetes y después el dinero suelto: valen más."
+   ],
+   "dificultad": [
+    "Cámara: ajusta los dos puntos móviles del taladro y sigue el cable en su giro brusco a la derecha hasta el gancho dorado.",
+    "Huida: embiste a los coches patrulla y usa el lanzagranadas contra el helicóptero; con Concentración (L3+R3) puedes acertar al piloto."
+   ],
+   "trofeo": "Break the Bank (bronce)"
+  },
+  "Encrypted Hard Drive": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-encrypted-hard-drive-walkthrough/",
+   "nota": "Encargo de espera, sin objetivos ni recompensa: sigue con otras misiones y Brian llamará en un día de juego."
+  },
+  "Raul's Next Job": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-rauls-next-job-walkthrough/",
+   "nota": "Encargo de espera (alrededor de un día) que abre la cadena del golpe del cártel. Avanza otras misiones o duerme."
+  },
+  "Optional – Join a Street Race (Yago 1)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-join-a-street-race-walkthrough/",
+   "equipo": [
+    "Alquila el coche más caro (600–900 $): tiene las mejores prestaciones."
+   ],
+   "recompensa": [
+    "Primer puesto: 3.000 $."
+   ]
+  },
+  "Optional – Buddy? (Check on Kyle)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-buddy-check-on-kyle-walkthrough/",
+   "eleccion": [
+    "Final 2: dile a la policía que eres «amigo de Kyle» y luego «Estoy bien», y elimina a Kyle mutado antes de que mate a los agentes. El agente de Mutandis te paga 5.000 $. El final 1 (esconderte) no da nada."
+   ],
+   "equipo": [
+    "El traje NBQ, obligatorio para el final 2."
+   ],
+   "preparacion": [
+    "El mensaje de Kyle puede tardar semanas de juego en llegar."
+   ],
+   "dificultad": [
+    "No le abraces (final 1): te quita vida. No recojas su cadáver: te mata."
+   ],
+   "trofeo": "Cuenta para «Strangers & Freaks» con cualquiera de los dos finales.",
+   "spoiler_campos": [
+    "eleccion",
+    "dificultad"
+   ]
+  },
+  "Optional – Bumper to Bumper (Mentor Yago)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-bumper-to-bumper-mentor-yago-walkthrough/",
+   "eleccion": [
+    "En el taller: Pro Builds > Full Kits > Custom Street Racing Build, y Performance > Boost > Nitrous Boost."
+   ],
+   "preparacion": [
+    "Si el marcador sale con candado, duerme en el apartamento (tarde o noche)."
+   ],
+   "recompensa": [
+    "500 $; la carrera en sí no paga."
+   ],
+   "perdible": [
+    "La siguiente, «Race Against Yago», tiene límite de tiempo en cuanto aparece."
+   ],
+   "dificultad": [
+    "Tras la carrera, sal del radio de búsqueda de la policía."
+   ]
+  },
+  "Optional – Mall Rats (Join Billy on a Job)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-mall-rats-walkthrough/",
+   "eleccion": [
+    "Volar la caja con un explosivo es más rápido; esperar a que Billy saque el código amenazando también vale. Ninguna guía ve diferencias de botín."
+   ],
+   "equipo": [
+    "Ve bien armado y lleva algún explosivo."
+   ],
+   "dificultad": [
+    "En la persecución policial, pégate a Billy y no choques."
+   ]
+  },
+  "Optional – Brother To Brother (Back up Yago)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-brother-to-brother-back-up-yago-walkthrough/",
+   "eleccion": [
+    "Salvarlo o no da igual: el desenlace está guionizado y fallar el evento rápido no cambia nada."
+   ],
+   "recompensa": [
+    "Guarda el coche de Yago en un garaje o véndelo en un Pay 'n' Spray. Recoge las armas de los enemigos (cuentan para el progreso de armas)."
+   ],
+   "dificultad": [
+    "Vuelve al coche abriéndote paso sin alejarte de Yago."
+   ],
+   "trofeo": "Cuenta para «Strangers & Freaks» (plata).",
+   "spoiler_campos": [
+    "eleccion"
+   ]
+  },
+  "Ocean Beach": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-ocean-beach-walkthrough/",
+   "preparacion": [
+    "Antes de empezarla, vacía el apartamento de Bayside de lo que te interese."
+   ],
+   "recompensa": [
+    "La habitación 701 del Y Hotel; su armario trae conjuntos nuevos."
+   ]
+  },
+  "Another Life": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-another-life-walkthrough/",
+   "nota": "Flashback guionizado sin decisiones.",
+   "recompensa": [
+    "Cuenta BuckMe Black con límite de 2.000.000 $ y el trofeo «Vice City, baby!»."
+   ]
+  },
+  "Pool Day": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-pool-day-walkthrough/",
+   "eleccion": [
+    "Aceptar o rechazar la invitación de Eddie Acosta da igual: te invita igualmente y se marca su fiesta opcional."
+   ]
+  },
+  "Attend Eddie Acosta's Party": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-attend-eddie-acostas-party-walkthrough/",
+   "eleccion": [
+    "No pagues los 50.000 $: a cambio solo te llevas un NFT sin valor. Negarte no tiene coste; si quieres, intimida a Eddie en el vestíbulo (dispararle no lo mata)."
+   ],
+   "preparacion": [
+    "Ve solo, sin tu pareja."
+   ],
+   "dificultad": [
+    "Para salir de la azotea, salta con la moto sobre las placas solares a toda velocidad."
+   ],
+   "trofeo": "No cuenta para «Strangers & Freaks»."
+  },
+  "Company Cars": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-company-cars-speak-to-the-concierge-walkthrough/",
+   "eleccion": [
+    "Para Jason, el Pfister Comet S2: el de mejores prestaciones de base. Para Lucia, la camioneta o el todoterreno, más equilibrados. Te quedas los dos, así que elige a tu gusto."
+   ],
+   "recompensa": [
+    "Aprovecha para escanear con Waink los coches de gama alta del concesionario."
+   ]
+  },
+  "Lawyer Up": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-lawyer-up-meet-abe-gonzalez-walkthrough/",
+   "nota": "Misión de conversación, sin decisiones que pesen."
+  },
+  "Party Hard": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-party-hard-work-personal-security-walkthrough/",
+   "equipo": [
+    "Dosifica la pistola con silenciador: empiezas sin munición de repuesto."
+   ],
+   "dificultad": [
+    "En la pelea de la escalera, atento a las pulsaciones.",
+    "En la planta de la fiesta, en silencio: si alertas a un guardia, vienen todos. No alcances a los rehenes.",
+    "En el helicóptero, machaca ataque y esquiva cuando te lo pida."
+   ]
+  },
+  "Heavy Lifting": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-heavy-lifting-bring-raul-the-hard-drive-walkthrough/",
+   "dificultad": [
+    "En la cinta, pulsa X/A al ritmo.",
+    "Al seguir a los culturistas, mantén la distancia: su flecha debe seguir blanca; si se llena de amarillo, estás demasiado cerca."
+   ]
+  },
+  "It's a Date!": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-its-a-date-walkthrough/",
+   "recompensa": [
+    "Sube la relación. Entra en el Courtyard Bar, pide una copa y bailad si queréis. Saltártela no tiene consecuencias, pero es relación gratis."
+   ]
+  },
+  "Photo/Shoot": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-photoshoot-shoot-a-promo-walkthrough/",
+   "recompensa": [
+    "6.000 $ y dos variantes del arma W-10."
+   ],
+   "dificultad": [
+    "En la persecución no puedes disparar al coche objetivo, pero sí a los que se suman tras el segundo salto.",
+    "En el rescate, ojo a los enemigos que llegan por la derecha y a los portones de la izquierda bajo la autopista."
+   ]
+  },
+  "Making Gainz": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-making-gainz-walkthrough/",
+   "eleccion": [
+    "Esteroides: aceptarlos cambia el físico de Lucia el resto de la partida. Ninguna guía dice que tenga otro efecto; si quieres mantener su aspecto, rechaza (es la opción por defecto)."
+   ],
+   "perdible": [
+    "Desde aquí y hasta «VCIA Takedown», Jason y Lucia no pueden dejarse ver juntos en público."
+   ]
+  },
+  "Too Much Baggage": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-too-much-baggage-scope-out-the-airport-walkthrough/",
+   "dificultad": [
+    "Al lanzar maletas a Omar, mantén pulsado para cargar y suelta un poco antes de la franja buena: la barra se pasa."
+   ]
+  },
+  "Watch It": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-watch-it-walkthrough/",
+   "eleccion": [
+    "Cualquiera de los dos conjuntos: paga Dre'Quan."
+   ],
+   "dificultad": [
+    "En el aparcamiento de Cruda llegan atacantes en coche y otros por la escalera. Límpialo y vete antes de que llegue la policía."
+   ]
+  },
+  "Cash Injections": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-cash-injections-hang-out-with-nate-walkthrough/",
+   "dificultad": [
+    "El tiroteo del callejón del motel: vienen enemigos de la planta de arriba y de puertas laterales. Si la policía te ve al huir, tendrás que despistarla para seguir."
+   ]
+  },
+  "Amateur Hour": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-amateur-hour-walkthrough/",
+   "recompensa": [
+    "1.000 $."
+   ],
+   "dificultad": [
+    "Para detener la Coochie Camper, dispara a las ruedas."
+   ]
+  },
+  "Bad Driver!": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-bad-driver-find-felipe-walkthrough/",
+   "eleccion": [
+    "Perdonarlo abre «Collect Felipe's Gift» (recoges el vehículo que deja) y casa con un perfil profesional; matarlo da 20.000 $ de Andrea. Si vas a por el mejor final, perdónalo; si solo buscas dinero, mátalo."
+   ],
+   "perdible": [
+    "Hazla antes de «Power Play»: después desaparece para siempre."
+   ],
+   "dificultad": [
+    "Dispárale por la espalda o a las piernas y remata cuerpo a cuerpo."
+   ],
+   "spoiler_campos": [
+    "eleccion"
+   ]
+  },
+  "Dirty Work": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-dirty-work-deal-with-raina-walkthrough/",
+   "dificultad": [
+    "Cuando Raina te sujete, pulsa sin parar el botón indicado hasta que Jason abra la ventana."
+   ]
+  },
+  "Adventures in Babysitting": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-adventures-in-babysitting-work-security-for-andres-walkthrough/",
+   "eleccion": [
+    "Las drogas de Andrés y el «sin lima» no cambian nada. No alcances a los civiles que huyen: penaliza tu perfil criminal."
+   ],
+   "equipo": [
+    "La ametralladora del coche, el fusil de asalto con munición infinita del helicóptero y el lanzacohetes contra los helicópteros enemigos."
+   ],
+   "dificultad": [
+    "Al salir, un ataque con cuchillo: machaca el botón.",
+    "Los helicópteros enemigos caen si les dañas el rotor de cola.",
+    "Vigila la vida de Jason en el techo del coche."
+   ]
+  },
+  "Fresh Evidence": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-fresh-evidence-walkthrough/",
+   "preparacion": [
+    "Espera a que sea de noche antes de acercarte a la mansión."
+   ],
+   "recompensa": [
+    "10.000 $."
+   ],
+   "equipo": [
+    "Coge un par de armas de la pared antes de huir en la lancha de Dante."
+   ],
+   "dificultad": [
+    "Tigre: saca carne cruda de la nevera y lánzala al otro lado del salón.",
+    "Guardias del ascensor: tira una botella a su izquierda.",
+    "Puerta: busca el objeto cuyo símbolo falta en el mural y colócalo en el hueco."
+   ]
+  },
+  "Power Play": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-power-play-help-kordells-crew-walkthrough/",
+   "preparacion": [
+    "Antes de empezarla, termina «Bad Driver!»: después se pierde.",
+    "Abre la puerta de la sala de planificación con la Snap Gun, sin ruido."
+   ],
+   "perdible": [
+    "Da la vuelta a la pizarra para fotografiar los planes de verdad."
+   ],
+   "recompensa": [
+    "40.000 $."
+   ],
+   "equipo": [
+    "El fusil de asalto que queda a la vista cuando Kordell tumba la cobertura. Para huir, el coche pequeño que mira calle abajo, no los que te cierran el paso."
+   ],
+   "dificultad": [
+    "La policía llega por todos los cruces y hay enemigos bajo el puente y en los balcones. Toma la primera salida a la derecha de la autopista para esquivar el control."
+   ]
+  },
+  "Child's Play": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-childs-play-rescue-rafa-from-kidnappers-walkthrough/",
+   "equipo": [
+    "Lucia empieza con pistola con silenciador. En la persecución, dispara desde la parte trasera de la moto contra el camión."
+   ],
+   "recompensa": [
+    "30.000 $ y el trofeo de bronce «Family Matters»."
+   ],
+   "dificultad": [
+    "Con Rafa en brazos, Lucia apunta peor: déjalo en el suelo antes de pelear.",
+    "Abate pronto a los ocupantes o al piloto del helicóptero.",
+    "Si agarran a Lucia, machaca el botón para soltarte."
+   ]
+  },
+  "Headliners": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-headliners-help-with-the-launch-party-walkthrough/",
+   "eleccion": [
+    "Deja pasar al asistente de Donatello (más seguidores), a los desarrolladores de videojuegos (la oferta inicial más alta) y a KD.",
+    "Para liberar mesa para Sexxy Red, echa a los desarrolladores: te quedas con su pago, aportan pocos seguidores y aceptan el «cambio» sin problema."
+   ],
+   "equipo": [
+    "Puño americano. En el combate final, coge un cuchillo de la barra y, tras dejar KO a DWNPLY, su pistola."
+   ],
+   "recompensa": [
+    "Hasta unos 50.000 $ según cómo salga. Los invitados con muchos seguidores dan más dinero después. Trofeo «DWNFALL»."
+   ],
+   "dificultad": [
+    "El grandullón de arriba es el rival cuerpo a cuerpo más duro: esquiva sus golpes con puño americano."
+   ]
+  },
+  "Close Surveillance": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-close-surveillance-spy-on-the-bodybuilders-walkthrough/",
+   "recompensa": [
+    "Recuperar el dron en la furgoneta da la bonificación de profesional."
+   ],
+   "dificultad": [
+    "Coloca los micrófonos siempre en una habitación distinta a la de Omar, vigilando su indicador.",
+    "Cuando Karim retransmita sin querer en el piso, saca el dron de ahí cuanto antes."
+   ]
+  },
+  "Delivery Method": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-delivery-method-help-andrea-walkthrough/",
+   "recompensa": [
+    "Terminar sin que te pillen da la bonificación de profesional."
+   ],
+   "dificultad": [
+    "Date prisa: si tardas, vuelve el personal y te denuncia por intrusión."
+   ]
+  },
+  "Team Building": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-team-building-meet-kordell-walkthrough/",
+   "dificultad": [
+    "Combate en la jaula: bloquea y esquiva (X/A) y golpea hasta dejar KO a cada uno. Kordell te echa una mano con los últimos."
+   ]
+  },
+  "Fully Catered": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-fully-catered-steal-a-catering-truck-walkthrough/",
+   "eleccion": [
+    "Ruta silenciosa: rodea el edificio por la derecha, sube al tejado y déjate caer a la izquierda del camión del medio, donde no hay trabajadores."
+   ],
+   "nota": "El dinero que metes en la bolsa es falso: no hay recompensa.",
+   "dificultad": [
+    "Usa la ganzúa (Slim Jim) para robar el camión rápido."
+   ]
+  },
+  "VCIA Takedown": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-vcia-takedown-walkthrough/",
+   "preparacion": [
+    "Termina todas las preparaciones y «Headliners» de Dre'Quan.",
+    "Guarda en un hueco manual: tras este golpe llega «Sunset», que abre el capítulo 5."
+   ],
+   "eleccion": [
+    "Con Omar, déjalo KO o dispárale a las piernas: bonificación de profesional."
+   ],
+   "equipo": [
+    "Pistola con silenciador para los guardias de la azotea."
+   ],
+   "recompensa": [
+    "250.000 $ y la variante LMG-6 de Francisco, que solo consigues si la recoges del suelo en la pelea final. Trofeo de bronce «Hi-Jacked»."
+   ],
+   "perdible": [
+    "La LMG-6 de Francisco."
+   ],
+   "dificultad": [
+    "La azotea tiene un límite de 5 minutos y guardias en plataformas altas.",
+    "En el avión hay pandilleros escondidos entre los asientos."
+   ]
+  },
+  "Tie Up Loose Ends": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-tie-up-loose-ends-walkthrough/",
+   "preparacion": [
+    "Encargo de espera. Aprovecha para ganar dinero: lo vas a necesitar en el capítulo 5."
+   ]
+  },
+  "That's Where the Money Is…": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-thats-where-the-money-is-wait-at-the-cafe-walkthrough/",
+   "recompensa": [
+    "Llévate todos los billetes marcados: unos 80.000 $ de bonificación. Pásale bolsas a tu pareja para cargar más. Trofeo «Classic Blitz Play» si aún no lo tienes."
+   ],
+   "equipo": [
+    "Disfraz dentro del banco y un vehículo rápido para la autopista."
+   ],
+   "dificultad": [
+    "Sales con cuatro estrellas y sin puerta trasera: ábrete paso por delante. Para perderlos, métete en un aparcamiento, cambia de coche y ponte gorra y gafas. Ojo, hay controles frecuentes."
+   ]
+  },
+  "Sunset": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-sunset-stop-by-the-front-desk-walkthrough/",
+   "preparacion": [
+    "Punto sin retorno: te mete en el capítulo 5 y el mundo abierto no vuelve hasta acabar casi todas sus misiones. Antes, cierra todo lo del capítulo 4 y guarda en un hueco manual."
+   ],
+   "perdible": [
+    "Recoge el mensaje en la recepción del Y Hotel, no en el de Santino, para no perder sus servicios."
+   ],
+   "dificultad": [
+    "Derriba pronto el helicóptero. En la defensa de la lancha la munición es escasa: no la malgastes."
+   ]
+  },
+  "Starting From Zero": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-starting-from-zero-walkthrough/",
+   "eleccion": [
+    "Disparar a Mattia o no es indiferente: la pistola está descargada."
+   ],
+   "dificultad": [
+    "Roba el coche al sur del estadio, junto a las barcas. Si la policía te ve, Andrea te deja el disco duro para que lo recojas; cuando lleguen al estadio, cambia de coche."
+   ],
+   "recompensa": [
+    "Trofeo «Top of the World, Ma»."
+   ],
+   "spoiler_campos": [
+    "eleccion"
+   ]
+  },
+  "Pay Abe's Fee": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough/",
+   "preparacion": [
+    "75.000 $ por BuckMe al Lucretia Law Group. Es obligatorio para avanzar: ve ahorrando antes."
+   ]
+  },
+  "Optional – Dre'Quan's Gift": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-drequans-gift-walkthrough/",
+   "eleccion": [
+    "Quédate la SFB 1000 de KD (en el callejón detrás del Pay 'n' Spray de La Perle) si no tienes moto de carreras: mejorada es rapidísima."
+   ]
+  },
+  "Blood Sweat and Gear (Work Out)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-blood-sweat-and-gear-work-out-walkthrough/",
+   "nota": "Responde a Kordell como quieras: no cambia nada. Ve con Lucia y cámbiate en la taquilla."
+  },
+  "Nate Will Be in Touch (Help Kordell's Crew)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-nate-will-be-in-touch-walkthrough/",
+   "preparacion": [
+    "La llamada solo llega si Jason ha terminado lo suyo (Too Much Baggage, Watch It, Adventures in Babysitting, Fresh Evidence, Child's Play). Después cambia a Lucia."
+   ]
+  },
+  "Rafa's Kidnapping": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-rafas-kidnapping-walkthrough/",
+   "preparacion": [
+    "Con Jason, termina «Watch It» y «Fresh Evidence» y espera la llamada de Abe."
+   ]
+  },
+  "Bird in the Hand": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-bird-in-the-hand-walkthrough/",
+   "eleccion": [
+    "Sigilo: quédate en la sombra, no dispares y silba para distraer. Llegar a la trampilla del tejado sin que te detecten da la bonificación de profesional."
+   ],
+   "equipo": [
+    "Jason recibe un lanzacohetes para la persecución de los cazas."
+   ],
+   "dificultad": [
+    "En la defensa del hangar, abate rápido a los soldados para proteger el helicóptero.",
+    "Contra los cazas, espera a que el recuadro se ponga rojo antes de disparar."
+   ]
+  },
+  "Taking Liberties": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-taking-liberties-walkthrough/",
+   "nota": "Reunión breve: busca a Giorgio en el spa junto al gimnasio y síguelo a su despacho."
+  },
+  "Doggie Bag": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-doggie-bag-meet-vinny-walkthrough/",
+   "equipo": [
+    "La pistola con silenciador y munición no letal de Lucia para dejar KO a los guardias; Snap Gun para la puerta azul del almacén."
+   ],
+   "recompensa": [
+    "Hay dinero opcional en el almacén."
+   ],
+   "dificultad": [
+    "Espera a que los guardias despejen el puente antes de cruzar; usa los caminos de abajo.",
+    "Deja que Rocco se acerque antes de darle la galleta."
+   ]
+  },
+  "VC Baby": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-vc-baby-talk-to-mattia-walkthrough/",
+   "eleccion": [
+    "Ayuda a Mattia: si te niegas, la misión termina en el acto (y cambia una escena de los créditos)."
+   ],
+   "recompensa": [
+    "Llegar al hospital a tiempo (algo menos de 4 minutos) da una bonificación por encima de la de profesional."
+   ],
+   "equipo": [
+    "Cualquiera de los coches de Giorgio del garaje."
+   ],
+   "dificultad": [
+    "Coge la llave rápido y conduce sin chocar."
+   ],
+   "spoiler_campos": [
+    "eleccion"
+   ]
+  },
+  "Operation Savage Glory": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-operation-savage-glory-walkthrough/",
+   "equipo": [
+    "El rifle de francotirador con munición infinita para el barco y el helicóptero, y el lanzagranadas infinito en la persecución."
+   ],
+   "recompensa": [
+    "50.000 $, el ático de Pegassi Residences, tu equipo de vuelta y el trofeo «Snow Storm»."
+   ],
+   "dificultad": [
+    "Sigue los avisos de Kevin y derriba primero los helicópteros que sueltan enemigos.",
+    "Al final, gira a la derecha para esquivar la torre y el tren."
+   ]
+  },
+  "Honest Abe": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-honest-abe-negotiate-a-deal-with-abe-walkthrough/",
+   "nota": "Escena de vídeo en el despacho de Abe, sin decisiones."
+  },
+  "Unfinished Business": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-unfinished-business-walkthrough/",
+   "preparacion": [
+    "Última oportunidad de moverte libremente antes del final. Paga los 150.000 $ y pasa TODO el efectivo a los ahorros familiares: el dinero que lleves encima se pierde al empezar el desenlace.",
+    "Guarda en un hueco manual aparte antes de seguir."
+   ],
+   "recompensa": [
+    "Ahorros y final: PowerPyx comenta que con unos 500.000 $ le bastó para su desenlace, pero la ficha de finales de esta guía (también de PowerPyx) liga los mejores finales a 2.000.000 $ en ahorros. Si puedes, llega a los 2 millones."
+   ],
+   "spoiler_campos": [
+    "recompensa"
+   ]
+  },
+  "Protective Custody": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-protective-custody-walkthrough/",
+   "preparacion": [
+    "Al empezarla encadenas las dos últimas misiones sin pausa. Guarda antes.",
+    "Coge armas largas del arsenal y chaleco; en los maleteros del combate final hay más chalecos y curas."
+   ],
+   "eleccion": [
+    "La decisión clave del final está aquí, según la página de finales de PowerPyx (la del recorrido de la misión no la menciona). Mira «Finales» en esta guía antes de decidir."
+   ],
+   "dificultad": [
+    "La ametralladora del camión de Méndez hace muchísimo daño: quédate a cubierto mientras dispara.",
+    "Jason empieza con un solo cargador; recoge armas por el camino."
+   ],
+   "spoiler_campos": [
+    "eleccion"
+   ]
+  },
+  "The End of the Road": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-the-end-of-the-road-walkthrough/",
+   "eleccion": [
+    "En el puente, «SWIM FOR IT» es el desenlace bueno: los dos viven. «NO SURRENDER» acaba con ambos muertos."
+   ],
+   "equipo": [
+    "Elige armas en el hangar de Brian; lleva chaleco y explosivos. Hay más chalecos en el garaje."
+   ],
+   "dificultad": [
+    "Dispara primero a los que van a por Jason.",
+    "En la persecución del helicóptero, no sueltes el acelerador alrededor del edificio y abate a los dos que saltan al coche."
+   ],
+   "recompensa": [
+    "Trofeo «You Gotta Know When to Get Off». Tras los créditos se abre la lista del 100 % y vuelves a antes de las dos últimas misiones para probar otros finales."
+   ],
+   "spoiler_campos": [
+    "eleccion",
+    "recompensa"
+   ]
+  },
+  "Pay Abe's Fee (2ª)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough-chapter-5/",
+   "preparacion": [
+    "150.000 $ por BuckMe. Si te faltan, un atraco a una cámara acorazada grande da para ello en unos 3 minutos. Es obligatorio para llegar al final."
+   ]
+  },
+  "Endings (página de finales)": {
+   "fuente": "PowerPyx",
+   "url": null,
+   "nota": "Consulta la sección «Finales» de esta guía."
+  },
+  "Call Nate": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-call-nate-walkthrough/",
+   "nota": "Llamada de enlace con Lucia: llama a Nate desde el móvil y se marca «Cash Injections». Sin decisiones."
+  },
+  "Heist Plans in Place": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-heist-plans-in-place-walkthrough/",
+   "preparacion": [
+    "Para que llegue la llamada de Nate, termina la línea de Dre'Quan: «Watch It», «Fresh Evidence» y «Headliners». Es el momento de cerrar pendientes del capítulo 4."
+   ]
+  },
+  "Call Valentina Back": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-call-valentina-back-walkthrough/",
+   "perdible": [
+    "Devolverle la llamada adelanta «Sunset», que abre el capítulo 5. No llames hasta haber cerrado lo pendiente del capítulo 4."
+   ]
+  },
+  "The Final Flush (Meet at Frank's Waffles)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-the-final-flush-meet-at-franks-waffles-walkthrough/",
+   "preparacion": [
+    "Escanea un cartel de No Flushers (hay uno en el camping de Watson Bay) y responde «TRUTH» al mensaje."
+   ],
+   "recompensa": [
+    "Aumento permanente de resistencia."
+   ],
+   "dificultad": [
+    "Llega a la puerta suroeste sin que te vean; con el operario que pasa, elige «Calmar».",
+    "En la consola, pon todas las luces en verde y luego baja la palanca derecha."
+   ],
+   "trofeo": "Cuenta para «Strangers & Freaks»."
+  },
+  "Retest Freddie's Defenses": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-retest-freddies-defenses-walkthrough/",
+   "preparacion": [
+    "Primero tienes que colarte una vez por tu cuenta en el recinto; Freddie llama a los pocos días."
+   ],
+   "equipo": [
+    "Un arma automática para los drones. La pala cargadora del lado este despeja la primera entrada."
+   ],
+   "recompensa": [
+    "10.000 $. Al terminarla se activa el clima de huracán."
+   ],
+   "perdible": [
+    "El primer túnel queda sellado: entra por la torre de agua."
+   ],
+   "eleccion": [
+    "Tras el cierre por el huracán, salir o quedarte dentro da igual."
+   ],
+   "dificultad": [
+    "Dispara o esquiva las minas de proximidad. Derriba pronto los drones explosivos; con Concentración (L3+R3) apuntas a los grupos."
+   ],
+   "trofeo": "Cuenta para «Strangers & Freaks»."
+  },
+  "Bring Out the Chimp (Help Save the Chimps)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-bring-out-the-chimp-help-save-the-chimps-walkthrough/",
+   "preparacion": [
+    "Habla con Noah, el manifestante al sur de la VCIA, y dale tus datos; te escribe en un día. Ve solo."
+   ],
+   "equipo": [
+    "La carretilla elevadora para levantar la jaula."
+   ],
+   "recompensa": [
+    "Agarra a los guardias para dejarlos KO: bonificación de profesional. No atropelles a los que estén inconscientes."
+   ]
+  },
+  "Sisters of the Sea (Help Free the Orca)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-sisters-of-the-sea-help-free-the-orca-walkthrough/",
+   "preparacion": [
+    "Dale tus datos a Rosebud; te contacta en un día. Ve solo."
+   ],
+   "eleccion": [
+    "Recuperar o no el cristal de Rosebud no cambia nada."
+   ],
+   "recompensa": [
+    "Sin dinero, pero puedes quedarte la furgoneta Speedo de Rosebud."
+   ],
+   "dificultad": [
+    "Al primer guardia, cuerpo a cuerpo; a los demás, agachado. Dispara al aire para espantar a los operarios y llévate el camión de la orca; sigue conduciendo hasta perder a la policía."
+   ]
+  },
+  "Twin Flames (Shut Down the Fracking Site)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-twin-flames-shut-down-the-fracking-site-walkthrough/",
+   "preparacion": [
+    "Haz antes las del chimpancé y la orca; después, ve con Lucia a ver a Tyler en Watson Bay."
+   ],
+   "dificultad": [
+    "Válvula: la segunda por la izquierda de la tubería rosa de abajo.",
+    "Taladro: sube la escalera de la torre y pulsa el botón de retracción.",
+    "Steve: levanta la tubería de sus piernas y llévalo a cuestas. Sal rápido cuando te lo pidan."
+   ]
+  },
+  "Dodo Rise (Meet with the Dodos Contact)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-dodo-rise-meet-with-the-dodos-contact-walkthrough/",
+   "preparacion": [
+    "Tras «Twin Flames», con Lucia, en cualquier capítulo."
+   ],
+   "recompensa": [
+    "5.000 $."
+   ],
+   "dificultad": [
+    "El huevo, cuerpo a cuerpo con los guardias. Dispara al motero para recuperar el dodo y aguanta a los agentes de Mutandis en el veterinario.",
+    "Detalle: puedes darle al dodo un Sprunk de la máquina del mercado."
+   ]
+  },
+  "Scarlet Sun (Return to Scarlet)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-scarlet-sun-return-to-scarlet-walkthrough/",
+   "preparacion": [
+    "Acepta una lectura de aura con Scarlet en Grayson; a los pocos días te invita a una segunda. Vuelve solo y siéntate."
+   ],
+   "eleccion": [
+    "Puedes robar 30 $ del bote de propinas, pero no compensa si cuidas tu perfil."
+   ]
+  },
+  "Search the Dive Sites (Kenton Sets / Shipwrecks)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-all-kenton-sets-locations-search-the-dive-sites/",
+   "equipo": [
+    "Barco, equipo de buceo y el detector de metales de la rueda de objetos."
+   ],
+   "preparacion": [
+    "Son 7 pecios (cofres morados en el mapa tras «Island Dreams»); para el 100 % bastan 5. El primer pecio del capítulo 1 no cuenta.",
+    "Haz los dos primeros y entrega los tesoros a Kenton: «Check in with Kenton» abre el tercero."
+   ],
+   "perdible": [
+    "No se pierde: Kenton vuelve más adelante."
+   ]
+  },
+  "Check in with Kenton": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-check-in-with-kenton-walkthrough/",
+   "preparacion": [
+    "Tras los tres primeros pecios, con Jason. Es una escena; después Kenton marca tres pecios más."
+   ]
+  },
+  "Maritime Dispute (Stop by Kenton's Shop)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-maritime-dispute-stop-by-kentons-shop-walkthrough/",
+   "preparacion": [
+    "Kenton vuelve a escribir a Jason en el capítulo 3 (en el 2 no está disponible)."
+   ],
+   "equipo": [
+    "El fusil arpón que le quitas a un pandillero y el fusil de asalto del barco: cógelo antes de las escaleras, empiezas sin armas normales."
+   ],
+   "dificultad": [
+    "A la vuelta, dos enemigos bajo el agua: arpón."
+   ],
+   "trofeo": "This Was No Boat Accident (bronce)."
+  },
+  "Search for the Skunk Ape (Skunk Apeology 101)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-search-for-the-skunk-ape-walkthrough/",
+   "preparacion": [
+    "Lee el cartel de Kirk en el bar de Skeeter (Hamlet) y llámale. Solo de noche: duerme para adelantar el reloj.",
+    "Ojo: haz las tres de Kirk con el mismo personaje."
+   ],
+   "equipo": [
+    "La linterna de la rueda de armas."
+   ],
+   "recompensa": [
+    "1.000 $."
+   ],
+   "dificultad": [
+    "Cuando aparezca el jabalí junto a la talla, corre a la camioneta de Kirk: te embestirá, pero Kirk te saca del apuro."
+   ]
+  },
+  "Search for Tree Effigies": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-search-for-tree-effigies-locations-walkthrough/",
+   "preparacion": [
+    "El mensaje de Kirk tarda: haz otras cosas mientras. Son tres tallas en los pantanos, en cualquier orden; la misión acaba al examinar la tercera."
+   ]
+  },
+  "Help Kirk Find Mr. Mangrove (Advanced Skunk Apeonomics)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-help-kirk-find-mr-mangrove-walkthrough/",
+   "preparacion": [
+    "Mismo personaje que en las dos anteriores, a partir del capítulo 2 y de noche."
+   ],
+   "eleccion": [
+    "Disparar a Mr. Mangrove paga 10.000 $, pero según PowerPyx el helicóptero se estrella. No disparar (o disparar a Kirk) no paga nada y Mr. Mangrove se lleva a Kirk al pantano. Elige según prefieras dinero o desenlace; cuenta para el trofeo en ambos casos."
+   ],
+   "equipo": [
+    "El rifle tranquilizante Laird 350 de Mister Mangrove."
+   ],
+   "trofeo": "Cuenta para «Strangers & Freaks».",
+   "spoiler_campos": [
+    "eleccion"
+   ]
+  },
+  "Gellhorn's Missing Tourists": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-gellhorns-missing-tourists-walkthrough/",
+   "preparacion": [
+    "Desde el capítulo 2: examina un cartel de desaparecidos y revisa las taquillas del edificio al norte del taller de Moses."
+   ],
+   "dificultad": [
+    "Pistas: coche en el estanque, maletero del coche rosa del desguace y bajo el suelo de la caravana. Si la persiana está cerrada, entra por el hueco lateral."
+   ],
+   "trofeo": "Cuenta para «Strangers & Freaks»."
+  },
+  "Missing Person (Return to the Trophy Room)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-missing-person-return-to-the-trophy-room-walkthrough/",
+   "preparacion": [
+    "Ve solo: si llegas con Jason y Lucia juntos, la misión se cierra antes de tiempo."
+   ],
+   "recompensa": [
+    "Sube la relación entre Jason y Lucia."
+   ],
+   "dificultad": [
+    "En el túnel, guíate por la voz de Alvan: puede flanquearte por los pasillos laterales."
+   ],
+   "trofeo": "Cuenta para «Strangers & Freaks»."
+  },
+  "Steal Vehicles for Moses": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-steal-vehicles-for-moses-walkthrough/",
+   "recompensa": [
+    "Seis encargos, cada uno con paga más bonificación por estado. Los mejores: Western Nightblade (6.310 $), Declasse Vamos (4.200 $) y BF Bandito (3.350 $). Entrégalos sin un rasguño."
+   ],
+   "preparacion": [
+    "Código del cobertizo del Vamos: 2727 (está en carteles dentro de la caravana principal).",
+    "Bandito: es de una plaza, despide antes a tu acompañante."
+   ],
+   "dificultad": [
+    "Grúa Yosemite: deja KO al conductor y baja el vehículo del gancho.",
+    "En Draper Island, aparca antes de las verjas y salta las vallas para no levantar sospechas."
+   ]
+  },
+  "Collect Moses' Gift": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-collect-moses-gift-walkthrough/",
+   "eleccion": [
+    "Regístralo y quédatelo: es el Sultan de Moses, un coche de carreras callejeras único. Venderlo es irrecuperable."
+   ]
+  },
+  "Bret's Target Decks": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+   "preparacion": [
+    "Tras «Veteran Hunted», solo con Jason. Son 15 barajas y el 100 % las pide todas."
+   ],
+   "equipo": [
+    "SM-69, W-22 y los Mediator de Hawk & Little, según la presa."
+   ],
+   "recompensa": [
+    "Entrega las piezas en estado bueno o impecable: hasta 18.250 $ por baraja, más equipo. La última da la camioneta Rebel de Bret."
+   ],
+   "dificultad": [
+    "Apunta a los puntos rojos de la Concentración y cuidado con los caimanes. Si el mal tiempo hace desaparecer a los animales, adelanta el reloj."
+   ]
+  },
+  "The Impaler (Steal the Impaler)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-the-impaler-steal-the-impaler-walkthrough/",
+   "preparacion": [
+    "Tras «Mall Rats», espera la llamada de Billy y contesta al mensaje de Wyman."
+   ],
+   "perdible": [
+    "Lleva el Impaler intacto hasta la entrega."
+   ],
+   "dificultad": [
+    "Tres estrellas al sacarlo del depósito de Ambrosia: métete por las vías del tren en el túnel, la policía no te sigue. Aparca en el túnel marcado y aléjate."
+   ]
+  },
+  "Hometown Heroes (Join Billy on a Job)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-hometown-heroes-walkthrough/",
+   "preparacion": [
+    "Hacen falta Jason y Lucia: tu pareja se une sola."
+   ],
+   "recompensa": [
+    "10.000 $ del botín de la gasolinera y el trofeo de bronce «The Lone Rider»."
+   ],
+   "dificultad": [
+    "La huida de la fábrica: abre paso a tiros protegiendo a Billy y a tu pareja, y aléjate mucho en coche."
+   ],
+   "nota": "Parte del desenlace está guionizado y no puedes cambiarlo. Esta misión no cuenta para «Strangers & Freaks».",
+   "spoiler_campos": [
+    "nota"
+   ]
+  },
+  "Climbing the Cellerichain (Part 1-3)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-climbing-the-cellerichain-walkthrough/",
+   "preparacion": [
+    "Con Lucia en el capítulo 3, tras «Mami Knows Best» y «Car Service»."
+   ],
+   "eleccion": [
+    "En Ambrosia, si un yonqui intenta quedarse el paquete, niégate: se va sin más. Si se lo das, tendrás que perseguirlo."
+   ],
+   "perdible": [
+    "Coge la revista coleccionable del garaje de Andy. Las charlas con las señoras de Waning Sands son opcionales."
+   ]
+  },
+  "Pay the Cellerica Fee": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-pay-the-cellerica-fee-walkthrough/",
+   "preparacion": [
+    "5.000 $ a Andy por BuckMe, con Lucia. Ninguna guía dice que los recuperes: cuéntalo como gasto para seguir la línea."
+   ]
+  },
+  "Peach! (Join the Cellerica Initiation)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-peach-join-the-cellerica-initiation-walkthrough/",
+   "eleccion": [
+    "Usa siempre el vapeador y calma los ánimos: Cecilia lo aprueba (no cambia la línea, pero es la vía limpia)."
+   ],
+   "preparacion": [
+    "Cámbiate en la caja de ropa del vestuario."
+   ]
+  },
+  "Read the Label (Retrieve the Cellerica Van)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-read-the-label-retrieve-the-cellerica-van-walkthrough/",
+   "preparacion": [
+    "Solo Lucia. El aviso de Cecilia tarda en llegar."
+   ],
+   "dificultad": [
+    "Deja KO a los dos yonquis de la furgoneta y aparca en el punto amarillo del almacén de Belville."
+   ],
+   "recompensa": [
+    "1.800 $ por BuckMe."
+   ]
+  },
+  "Puff Puff Pass (Meet at the Warehouse)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-puff-puff-pass-meet-at-the-warehouse-walkthrough/",
+   "recompensa": [
+    "10.000 $ y el trofeo de bronce «Road to Rehabilitation»."
+   ],
+   "dificultad": [
+    "Defiende a Andy hasta acabar con todos los sectarios del almacén.",
+    "En el vestíbulo de la mansión: puerta derecha, arriba y la puerta del fondo del pasillo."
+   ]
+  },
+  "Yasmani's ATM Jobs": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-yasmanis-atm-jobs-walkthrough/",
+   "equipo": [
+    "Un vehículo con cabrestante: grúa, camión con torno trasero o el Rancher del 86 de Yasmani. Bombas lapa para el cajero del casino."
+   ],
+   "recompensa": [
+    "Entre 30.000 y 40.000 $ en total. Vende los billetes marcados a Yasmani, que es quien mejor paga."
+   ],
+   "perdible": [
+    "PowerPyx la marca como opcional y perdible; los cajeros solo están llenos un día de juego. Hazla en cuanto la tengas."
+   ],
+   "dificultad": [
+    "Acércate marcha atrás al cajero para enganchar el torno, arrastra hasta que caigan las bandejas y ábrelas a tiros o a golpes."
+   ]
+  },
+  "Yasmani's Payday Loan Jobs": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-yasmanis-payday-loan-jobs-walkthrough/",
+   "preparacion": [
+    "Paga a Yasmani 1.000 $ por el soplo."
+   ],
+   "eleccion": [
+    "Entra por la puerta trasera con la Snap Gun: los explosivos hacen saltar la alarma."
+   ],
+   "equipo": [
+    "Snap Gun y destornillador para las cajas pequeñas."
+   ],
+   "recompensa": [
+    "Unos 12.000 $ por caja. Vende los billetes marcados a Yasmani."
+   ]
+  },
+  "Steal the Gold Blammer": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-yasmani-steal-the-gold-blammer-walkthrough/",
+   "eleccion": [
+    "Ve directo a Vice City Gun & Pawn: el objetivo está en una caja cerrada sobre la mesa de la trastienda. Los otros negocios sobran."
+   ],
+   "recompensa": [
+    "15.000 $."
+   ],
+   "nota": "Se puede saltar sin perder nada si haces antes «That's Where the Money Is…»."
+  },
+  "Yasmani's Bank Jobs": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-yasmanis-bank-jobs-walkthrough/",
+   "equipo": [
+    "Snap Gun, bombas lapa e inhibidor de tinta."
+   ],
+   "recompensa": [
+    "Unos 20.000 $ por caja fuerte."
+   ],
+   "dificultad": [
+    "Las puertas traseras con teclado piden bomba lapa (salta la alarma); con el código de Yasmani te ahorras una. La Snap Gun abre en silencio las puertas de ventanilla; donde no hay teclado, borra las grabaciones."
+   ],
+   "nota": "Se puede saltar sin perder nada si haces antes «That's Where the Money Is…»."
+  },
+  "Tail the Security Van": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-yasmani-tail-the-security-van-walkthrough/",
+   "preparacion": [
+    "Tras «That's Where the Money Is…», paga a Yasmani 10.000 $ por el soplo."
+   ],
+   "recompensa": [
+    "Unos 100.000 $ en billetes marcados: pasa bolsas a tu pareja y vacía también la caja de la trastienda. Véndeselo todo a Yasmani. Es de lo más rentable del juego."
+   ],
+   "dificultad": [
+    "Sigue al furgón a distancia o el conductor se asusta y no para en el banco.",
+    "En la puerta del teclado empiezan los tiros enseguida, y fuera te esperan cuatro estrellas."
+   ]
+  },
+  "Randy's Wish List": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+   "recompensa": [
+    "16 coches. Los que más pagan: Furia y Gallivanter Baller ST-D (20.200 $ cada uno) y Grotti Itali RSX (16.600 $).",
+    "Antes de entregar, repara el coche en la gasolinera justo al norte del concesionario de Randy: cobra la bonificación por estado.",
+    "Robar el Bravado Banshee da el trofeo «Capitol Offense»; entregarlos todos, «Supply & Demand»."
+   ],
+   "dificultad": [
+    "Muchos llevan localizador avanzado: entrega rápido."
+   ],
+   "nota": "Las guías discrepan en el número de coches (16 o 18); ver «Dinero»."
+  },
+  "Dale Mamba (Steal the Declasse Mamba GT)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-dale-mamba-steal-the-declasse-mamba-gt-walkthrough/",
+   "eleccion": [
+    "Sigilo: agarra o deja KO a los guardias de la mansión antes de que te vean."
+   ],
+   "recompensa": [
+    "12.110 $ más bonificación por estado: entrégalo sin daños."
+   ],
+   "dificultad": [
+    "Ignora o deja KO al dueño y coge la llave de la bandeja roja detrás del sofá."
+   ]
+  },
+  "Mansion Thrax (Steal the Truffade Thrax)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-mansion-thrax-steal-the-truffade-thrax-walkthrough/",
+   "preparacion": [
+    "A Dalton Island se llega en ferri, barco o helicóptero."
+   ],
+   "recompensa": [
+    "31.510 $."
+   ],
+   "dificultad": [
+    "El Thrax está en la zona del club, al oeste, junto al arco SPA SPLENDIDO. Deja KO a los de traje negro antes de cogerlo.",
+    "Si te ven, no te pares en los controles: corre al ferri del norte y pierde a la policía del muelle."
+   ]
+  },
+  "Delivery Day (Meet Randy)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-delivery-day-meet-randy-walkthrough/",
+   "eleccion": [
+    "Conduce el Mamba o el Thrax, a tu gusto: tu pareja va con Randy en el otro."
+   ],
+   "recompensa": [
+    "25.000 $ y el trofeo «Supply & Demand»."
+   ],
+   "dificultad": [
+    "Mantén el acelerador para seguir a Randy y dispara a los vehículos enemigos con el subfusil."
+   ]
+  },
+  "Collect the Tempesta": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-collect-the-tempesta-walkthrough/",
+   "eleccion": [
+    "Véndelo (unos 27.150 $ en buen estado) salvo que lo quieras de verdad; registrarlo cuesta 11.600 $. También abre el garaje de Domestic Timbers."
+   ]
+  },
+  "Take Out Kitty Litter (Kitty Litter Labs)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-all-kitty-litter-lab-locations/",
+   "equipo": [
+    "Explosivos, fuego o bidones de gas a los que disparar. Los cócteles molotov funcionan lanzados por la puerta."
+   ],
+   "recompensa": [
+    "14 laboratorios a 2.000–2.500 $ cada uno por BuckMe."
+   ],
+   "preparacion": [
+    "Código del teclado del laboratorio 2 de Balsero: 1999."
+   ],
+   "dificultad": [
+    "Ojo con los cocineros que lanzan vasos de precipitados."
+   ],
+   "perdible": [
+    "No se pierden: se pueden destruir en juego libre."
+   ]
+  },
+  "Spin On This (Shut Down the Labs)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-spin-on-this-shut-down-the-labs-walkthrough/",
+   "preparacion": [
+    "Destruye antes suficientes laboratorios. Lleva chaleco y un arma larga."
+   ],
+   "eleccion": [
+    "En la puerta verde, sigilo (agarrar o golpear al guardia) es lo más limpio."
+   ],
+   "recompensa": [
+    "10.000 $ y el trofeo de bronce «Spin On This!»."
+   ],
+   "dificultad": [
+    "En la tubería, disparar no sirve: corre hasta el final. Fuera, apunta a la cabeza de Rocky."
+   ]
+  },
+  "The Unknown Stuntman": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-the-unknown-stuntman-walkthrough/",
+   "preparacion": [
+    "Examina el cartel del vestíbulo de Bayside (capítulo 3) y habla con el especialista de blanco al sur del parque de Ocean Beach."
+   ],
+   "eleccion": [
+    "Acepta «Dar datos» al ingeniero de AudaCity: abre el resto de la línea."
+   ],
+   "trofeo": "La línea completa cuenta para «Strangers & Freaks»."
+  },
+  "Trial by Tire (Meet the AudaCity Engineer)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-trial-by-tire-meet-the-audacity-engineer-walkthrough/",
+   "preparacion": [
+    "Usa el mismo personaje que en «The Unknown Stuntman»."
+   ],
+   "dificultad": [
+    "Circuito: sigue flechas y marcadores y evita las pilas de cajas rosas.",
+    "Prueba de la azotea: llega a x50 en algo más de un minuto; los saltos grandes del centro suman x10 cada uno.",
+    "Salto de fe: a fondo desde la rampa de la esquina para caer al agua."
+   ]
+  },
+  "Quit Your Job, Sell Your House (Help Papa Audacity)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-quit-your-job-sell-your-house-help-papa-audacity-walkthrough/",
+   "recompensa": [
+    "El AudaCity Sandking: quédatelo por la pintura o véndelo por más de 10.000 $."
+   ],
+   "dificultad": [
+    "Tras el estadio te persigue la policía: salta por encima del puente para despistarla."
+   ]
+  },
+  "AudaCity Stunts": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-audacity-stunts-walkthrough/",
+   "preparacion": [
+    "Siete acrobacias (cinco saltos más las de Downtown y la VCIA). A Dalton Island se llega en ferri, barco o helicóptero."
+   ],
+   "dificultad": [
+    "En Leonida Power and Light, reiniciar limpia de coches la carretera.",
+    "En el callejón del aparcamiento de Ocean Beach, ve por el centro.",
+    "En Mastadon Sand Mill, date prisa antes de que te denuncien por intrusión."
+   ]
+  },
+  "Catching a Whale (Help Papa Audacity)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-catching-a-whale-help-papa-audacity-walkthrough/",
+   "dificultad": [
+    "Evita estrellar el avión en las acrobacias del puerto; usa la cámara cinematográfica si te ayuda.",
+    "Para el yate, abre el paracaídas y planea cerca: el aterrizaje se activa solo."
+   ]
+  },
+  "The Audacity (Attend the Launch Party)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-the-audacity-attend-the-launch-party-walkthrough/",
+   "eleccion": [
+    "Vende las DacityCoin en cuanto puedas: esperar solo suma unos 3.000 $ y, si no vendes antes del punto álgido del salto, te quedas sin recompensa."
+   ],
+   "recompensa": [
+    "Unos 25.000 $."
+   ],
+   "dificultad": [
+    "En la piscina atacan unos matones: ábrete paso y coge el ascensor del otro lado. Sal rápido de la zona para perder a la policía."
+   ],
+   "trofeo": "Cuenta para «Strangers & Freaks»."
+  },
+  "The Last Mile: Passing the Torch (Recover Pete's Plane)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-the-last-mile-passing-the-torch-recover-petes-plane-walkthrough/",
+   "preparacion": [
+    "Solo Jason, a principios del capítulo 4 (tras «Pool Day»)."
+   ],
+   "perdible": [
+    "Coge el fusil KZ-59 de Pete de la mesa de la trastienda del hangar. La caja fuerte se abre con 3718."
+   ],
+   "recompensa": [
+    "12.000 $ al aterrizar en la pista al sur de Port Gellhorn."
+   ]
+  },
+  "The Last Mile: Backseat Pilot (Deliver Packages)": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-the-last-mile-backseat-pilot-deliver-packages-walkthrough/",
+   "recompensa": [
+    "20.000 $ si entregas todo a tiempo: siete entregas en dos horas de juego."
+   ],
+   "dificultad": [
+    "Ameriza junto al proveedor, sobrevuela cada punto y suelta el paquete. Evita los círculos rojos grandes: dan nivel de búsqueda."
+   ]
+  },
+  "Pete's Deliveries: Southpoint Airfield": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-petes-deliveries-southpoint-airfield-avery-allen-co-walkthrough/",
+   "recompensa": [
+    "20.000 $ si entregas los siete paquetes antes de las 20:00."
+   ],
+   "dificultad": [
+    "Al aterrizar empieza un tiroteo: no hace falta ganarlo, coge la bolsa rápido y despega."
+   ],
+   "trofeo": "Cuenta para «Strangers & Freaks»."
+  },
+  "Pete's Deliveries: Avery Allen & Co.": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-petes-deliveries-southpoint-airfield-avery-allen-co-walkthrough/",
+   "recompensa": [
+    "20.000 $ si entregas los siete paquetes antes de las 14:00."
+   ],
+   "dificultad": [
+    "Con el hidroavión, ameriza junto al proveedor y evita los círculos rojos (nivel de búsqueda)."
+   ],
+   "trofeo": "Cuenta para «Strangers & Freaks»."
+  },
+  "Deliver Packages": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-petes-deliveries-southpoint-airfield-avery-allen-co-walkthrough/",
+   "preparacion": [
+    "Solo Jason, un par de días después de las dos anteriores."
+   ],
+   "recompensa": [
+    "20.000 $ si entregas los siete paquetes antes de las 08:00. Cierra la línea de Pete."
+   ],
+   "dificultad": [
+    "Aterriza en el campo junto al proveedor."
+   ],
+   "trofeo": "Cuenta para «Strangers & Freaks»."
+  },
+  "Dunk's Robbery Tips": {
+   "fuente": "—",
+   "url": null,
+   "nota": "PowerPyx no publica guía propia de este encargo."
+  },
+  "Get Your Wheels": {
+   "fuente": "PowerPyx",
+   "url": "https://www.powerpyx.com/gta-6-get-your-wheels-walkthrough/",
+   "eleccion": [
+    "Lo más barato y rápido suele ser registrar otro coche en un Pay 'n' Spray (si no tienes el cupo lleno). Recuperar el coche embargado con Scooter Bros cuesta unos 700–900 $."
+   ],
+   "nota": "Basta con recuperar o registrar un coche de los dos."
+  }
+ }
+}

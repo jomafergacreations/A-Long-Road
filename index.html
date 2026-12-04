@@ -1044,6 +1044,30 @@ function missionDetail(m){
   const h=L("Pasos",m.pasos,true)+L("Consejos",m.consejos)+L("Decisiones",m.decisiones)+L("Recompensas y perdibles",m.recompensas);
   return h?`<details class="det" ${m.pasos?.length?"":""}><summary>Guía paso a paso${m.pasos_fuente?` <span class="where">· según ${m.pasos_url?`<a href="${esc(m.pasos_url)}" target="_blank" rel="noopener">${esc(m.pasos_fuente)}</a>`:esc(m.pasos_fuente)}</span>`:""}</summary>${h}</details>`:"";
 }
+/* Lo más recomendable (datos/recomendaciones.json) */
+const RECO_F=[["eleccion","Qué elegir"],["preparacion","Antes de empezar"],["equipo","Armas y vehículos"],["recompensa","Para sacar más"],["perdible","Que no se te escape"],["dificultad","Partes difíciles"]];
+function recoBlock(r,key,d){
+  if(!r)return "";
+  const sp=new Set(r.spoiler_campos||[]), cut=(f,x)=>sp.has(f)?spoil("rs"+f+key,d?-1:99,x,{auto:true}):x;
+  let h=RECO_F.map(([f,t])=>r[f]&&r[f].length?cut(f,`<div class="dt">${t}</div><ul class="steps">${r[f].map(s=>`<li>${esc(subNames(s))}</li>`).join("")}</ul>`):"").join("");
+  if(r.trofeo)h+=`<div class="dt">Trofeo</div><p class="desc" style="font-size:14px">${esc(subNames(r.trofeo))}</p>`;
+  if(r.nota)h+=cut("nota",`<p class="desc" style="font-size:14px">${esc(subNames(r.nota))}</p>`);
+  if(!h)return "";
+  const src=r.fuente&&r.fuente!=="—"?` <span class="where">· según ${r.url?`<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.fuente)}</a>`:esc(r.fuente)}</span>`:"";
+  return `<details class="det reco"><summary>★ Lo más recomendable${src}</summary>${h}<p class="where">Redactado a partir de la guía citada; no verificado en el juego. Puede adelantar detalles de la misión.</p></details>`;
+}
+function reglasBlock(){
+  const R=S.data.recomendaciones;if(!R?.reglas_generales)return "";
+  return `<details class="note"><summary><b>★ Lo más recomendable en toda la partida</b></summary><ul class="steps">${R.reglas_generales.map(s=>`<li>${esc(s)}</li>`).join("")}</ul>${R.reglas_spoiler?spoil("reglas-final",5,`<p class="desc" style="font-size:14px">${esc(R.reglas_spoiler)}</p>`,{auto:true}):""}</details>`;
+}
+function antesBlock(c){
+  const R=S.data.recomendaciones?.capitulos?.[c];if(!R)return "";
+  const psr=R.punto_sin_retorno?(S.data.misiones?.misiones||[]).find(m=>m.nombre_original===R.punto_sin_retorno):null;
+  const L=(t,a)=>a&&a.length?`<div class="dt">${t}</div><ul class="steps">${a.map(s=>`<li>${esc(subNames(s))}</li>`).join("")}</ul>`:"";
+  const tit=c<5?`Antes de pasar al ${CHAPNAME[c+1]}`:"Antes del desenlace";
+  const html=`${psr?`<p class="desc" style="font-size:14px">Punto sin retorno: <b>«${esc(nm(psr))}»</b>. Guarda en un hueco manual antes de empezarla.</p>`:""}${L("Haz antes",R.hacer)}${L("No se pierde",R.no_se_pierde)}${L("Ten en cuenta",R.otros)}${L("Trofeos",R.trofeos)}<p class="where">Resumen propio a partir de PowerPyx, Vandal y GTABase; no verificado en el juego.</p>`;
+  return `<details class="det antes" style="margin:10px 12px 12px"><summary>⚑ ${tit}: lo que puedes hacer y lo que se pierde</summary>${spoil("antes"+c,c,html,{auto:true})}</details>`;
+}
 function subNames(t){const ms=S.data.misiones?.misiones||[];return String(t).replace(/«([^»]+)»/g,(a,n0)=>{const n=n0.replace(/\s*\(.*\)$/,"");const m=ms.find(q=>q.nombre_original===n||q.nombre_original.replace(/^Optional – /,"").replace(/\s*\(.*\)$/,"")===n);return m?"«"+nm(m)+"»":a})}
 function msById(id){return (S.data.misiones?.misiones||[]).find(m=>m.id===id)}
 function editName(id){
@@ -1072,13 +1096,14 @@ function gridRef(x,y){let c=0,r=0,b=1e9;COLX.forEach((v,i)=>{const d=Math.abs(v-
 function protPill(p){if(!p||!PROT[p])return"";const[c,t]=PROT[p];return `<span class="pill ${c}">${t}</span>`}
 
 async function load(){
-  const names=["misiones","golpes","extranos_y_locos","finales","armas","vehiculos","actividades_coleccionables","eventos_aleatorios","personajes","zonas_leonida","mapa_oficial","fuentes","puntos","capas","pasos_misiones","trucos","trofeos","dinero"];
+  const names=["misiones","golpes","extranos_y_locos","finales","armas","vehiculos","actividades_coleccionables","eventos_aleatorios","personajes","zonas_leonida","mapa_oficial","fuentes","puntos","capas","pasos_misiones","trucos","trofeos","dinero","recomendaciones"];
   const res=await Promise.all(names.map(n=>fetch("datos/"+n+".json").then(r=>r.ok?r.json():null).catch(()=>null)));
   names.forEach((n,i)=>S.data[n]=res[i]);
   // Puntos de GTABase: si no vienen con la app, se usan los que hayas importado en este dispositivo
   if(!Array.isArray(S.data.puntos)){const imp=store.get("puntos_importados",null);S.data.puntos=Array.isArray(imp)?imp:[];S.puntosImportados=Array.isArray(imp)}
   const PS=S.data.pasos_misiones?.pasos||{};
   (S.data.misiones?.misiones||[]).forEach(m=>{const x=PS[m.nombre_original];if(x){m.pasos=x.pasos;m.consejos=x.consejos;m.decisiones=x.decisiones;m.recompensas=x.recompensas;m.pasos_fuente=x.fuente;m.pasos_url=x.url}});
+  const RC=S.data.recomendaciones||{};S.reco=k=>{const M=RC.misiones||{};return M[k]||M[(RC.alias||{})[k]]||null};
   S.cat={};S.grp={};(S.data.capas?.categorias||[]).forEach(c=>S.cat[c.id]=c);(S.data.capas?.grupos||[]).forEach(g=>S.grp[g.id]=g);
 }
 
@@ -1090,7 +1115,7 @@ function vMisiones(prin){
   const q=($("#q")?.value||"").toLowerCase();
   let h=`${prin?`<h2 class="sec">Historia</h2><p class="lede">Las ${ms.length} misiones de la trama principal, en orden. Las opcionales y los encargos están en <a href="#opcionales">Opcionales</a>, y las secundarias en <a href="#secundarias">Extraños y locos</a>. Marca las que completes.`:`<h2 class="sec">Misiones opcionales</h2><p class="lede">Las 26 misiones opcionales de la historia y 20 pasos o encargos que solo recoge PowerPyx, por capítulo. No forman parte de la trama principal. Las secundarias de personajes están en <a href="#secundarias">Extraños y locos</a>. Marca las que completes.`} Lo que pertenece a capítulos que aún no has jugado sale oculto; las descripciones del capítulo en curso también, hasta que marques la misión.</p>
   ${modoAuto?`<div class="note"><b>Modo automático activado.</b> Ves los nombres de las misiones hasta el ${cap>5?"final":CHAPNAME[cap]}; los de capítulos posteriores siguen ocultos. La descripción y los pasos de cada misión aparecen solo cuando la marcas como completada. Aquí no hay que confirmar nada ni se puede destapar a mano.</div>`:cap>0?`<div class="note warn">Vas por el ${cap>5?"final":CHAPNAME[cap]}: las misiones de historia ${cap>5?"de todos los capítulos":"desde el Prólogo hasta el "+CHAPNAME[cap-1]} se muestran sin ocultar, con su descripción y sus pasos.</div>`:""}<details class="note"><summary>Sobre los nombres en castellano</summary>Títulos en castellano de las guías de <a href="https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/historia-y-misiones" target="_blank" rel="noopener">Vandal</a> (prólogo y capítulos 1–2) y <a href="https://www.3djuegosguias.com/accion/todas-misiones-principales-gta-6-como-funcionan-capitulos-campana" target="_blank" rel="noopener">3DJuegos Guías</a> (capítulos 1–5), con el original en inglés al lado. Ninguna de las dos dice que sean los títulos oficiales del juego. Una etiqueta avisa cuando el nombre sale de una sola guía, cuando las guías discrepan o cuando lo he emparejado por orden. Pulsa ✎ junto a una misión para poner tú el nombre que veas en el juego; se guarda en este dispositivo y puedes copiarlo desde «Fuentes y ajustes».</details>
-  <div class="toolbar"><input class="search" id="q" type="search" placeholder="Buscar misión, lugar o personaje…" value="${esc(q)}"><button class="btn small" id="chapAll" type="button">Abrir o cerrar todos</button><label class="switch ctrl" style="color:var(--ink)" for="modoAuto"><input type="checkbox" id="modoAuto" ${modoAuto?"checked":""}> Modo automático</label></div>`;
+  ${prin?reglasBlock():""}<div class="toolbar"><input class="search" id="q" type="search" placeholder="Buscar misión, lugar o personaje…" value="${esc(q)}"><button class="btn small" id="chapAll" type="button">Abrir o cerrar todos</button><label class="switch ctrl" style="color:var(--ink)" for="modoAuto"><input type="checkbox" id="modoAuto" ${modoAuto?"checked":""}> Modo automático</label></div>`;
   for(let c=0;c<=5;c++){
     const list=ms.filter(m=>m.capitulo===c);
     const shown=list.filter(m=>!q||(m.nombre_original+" "+nm(m)+" "+(m.ubicacion_texto||"")).toLowerCase().includes(q)); if(!shown.length)continue;
@@ -1104,9 +1129,9 @@ function vMisiones(prin){
       const meta=[mine_?spoil("ns"+m.id,c,`<span class="pill mine">Nombre tuyo</span>`,{inline:true,auto:true}):(m.nombre_es&&unc)?spoil("ns"+m.id,c,`<span class="pill src" title="${esc((m.nombre_es_nota||"")+" Fuentes: "+(m.nombre_es_fuentes||[]).join(", "))}">Nombre: ${esc(m.nombre_es_estado)}</span>`,{inline:true,auto:true}):(!m.nombre_es&&!mine_?'<span class="pill src">Sin nombre en castellano</span>':""),m.tipo==="opcional"?'<span class="pill">Opcional</span>':m.tipo==="paso_o_opcional_solo_powerpyx"?'<span class="pill src">Paso o encargo (solo PowerPyx)</span>':"",protPill(m.protagonista),m.perdible?'<span class="pill warn">Perdible</span>':"",m.golpe?spoil("g"+m.id,c,`<span class="pill heist">${esc(m.golpe)}</span>`,{inline:true,auto:true}):""].join("");
       const det=missionDetail(m);
       const body=((m.descripcion||det)?spoil("d"+m.id,lvlDesc,`${m.descripcion?`<p class="desc">${esc(m.descripcion)}</p>`:""}${m.ubicacion_texto?`<div class="where">Dónde: <b>${esc(m.ubicacion_texto)}</b></div>`:""}${det}`,{auto:true}):"")+(m.conflicto_fuentes?`<div class="where">Nota de fuentes: ${esc(m.conflicto_fuentes)}</div>`:"");
-      h+=`<li class="item ${d?"done":""}"><span class="num">${m.orden_gtabase??"·"}</span><div class="body">${name}<div class="meta">${meta}</div>${body}</div><div class="acts">${favBtn(m.id,esN,prin?"historia":"opcionales",c)}<input type="checkbox" class="chk" data-done="${m.id}" ${d?"checked":""} aria-label="Completada: ${esc(esN)}"></div></li>`;
+      h+=`<li class="item ${d?"done":""}"><span class="num">${m.orden_gtabase??"·"}</span><div class="body">${name}<div class="meta">${meta}</div>${body}${(()=>{const rc=recoBlock(S.reco(m.nombre_original),m.id,d);return rc?spoil("r"+m.id,c,rc,{auto:true}):""})()}</div><div class="acts">${favBtn(m.id,esN,prin?"historia":"opcionales",c)}<input type="checkbox" class="chk" data-done="${m.id}" ${d?"checked":""} aria-label="Completada: ${esc(esN)}"></div></li>`;
     }
-    h+=`</ul></details>`;
+    h+=`</ul>${prin?antesBlock(c):""}</details>`;
   }
   return h;
 }
@@ -1131,7 +1156,7 @@ function vSecundarias(){
     const id="sf"+i, n=l.misiones.length, dn=l.misiones.filter((_,j)=>isDone(id+"-"+j)).length;
     const flags=[l.cuenta_trofeo_strangers_freaks===true?'<span class="pill heist">Cuenta para el trofeo</span>':l.cuenta_trofeo_strangers_freaks===false?'<span class="pill">No cuenta</span>':'<span class="pill src">Sin dato</span>',protPill(l.protagonista)].join(" ");
     const ul=l.misiones.map((m,j)=>{const t=[m.perdible?'<span class="pill warn">Perdible</span>':"",m.solo_noche?'<span class="pill">Solo de noche</span>':"",m.protagonista?`<span class="pill">${esc(m.protagonista)}</span>`:"",m.sensible_tiempo?'<span class="pill warn">Por tiempo</span>':"",m.saltable?'<span class="pill">Se puede saltar</span>':"",m.trofeo?`<span class="pill src">🏆 ${esc(m.trofeo)}</span>`:"",m.nota?`<span class="pill src">${esc(m.nota)}</span>`:""].join(" ");
-      return `<li class="item compact ${isDone(id+"-"+j)?"done":""}" style="grid-template-columns:1fr auto"><div class="body"><span class="name">${esc(m.nombre_original)}</span><div class="meta">${t}</div></div><div class="acts"><input type="checkbox" class="chk" data-done="${id}-${j}" ${isDone(id+"-"+j)?"checked":""} aria-label="Completada: ${esc(m.nombre_original)}"></div></li>`}).join("");
+      return `<li class="item compact ${isDone(id+"-"+j)?"done":""}" style="grid-template-columns:1fr auto"><div class="body"><span class="name">${esc(m.nombre_original)}</span><div class="meta">${t}</div>${recoBlock(S.reco(m.nombre_original),id+"-"+j,isDone(id+"-"+j))}</div><div class="acts"><input type="checkbox" class="chk" data-done="${id}-${j}" ${isDone(id+"-"+j)?"checked":""} aria-label="Completada: ${esc(m.nombre_original)}"></div></li>`}).join("");
     h+=`<article class="card"><div class="k">${typeof l.capitulo_desbloqueo==="number"?"Desde el "+CHAPNAME[l.capitulo_desbloqueo]:"Cualquier capítulo"} · <span class="prog">${dn}/${n}</span></div>${spoil(id,lvl,`<div class="hd"><h4>${esc(l.contacto)}</h4>${favBtn(id,l.contacto,"secundarias",lvl)}</div><div class="meta">${flags}</div><ul class="list">${ul}</ul>`)}</article>`;
   }
   return h+`</div>`;

@@ -961,7 +961,7 @@ const ROWY=[205,455,745,1040,1330,1625,1915,2210,2500,2790,3085,3375,3640];
 const ROWS="ABCDEFGHIJKLM";
 const FRAME={x0:92,x1:2713,y0:92,y1:3748};
 const GB="https://www.gtabase.com/gta-6/map/?feature=";
-const TABS=[["inicio","Inicio"],["mapa","Mapa"],["historia","Historia"],["golpes","Golpes"],["secundarias","Extraños y locos"],["actividades","100 %"],["trofeos","Trofeos"],["trucos","Trucos"],["dinero","Dinero"],["eventos","Eventos"],["armas","Armas"],["vehiculos","Vehículos"],["personajes","Personajes"],["finales","Finales"],["fuentes","Fuentes"]];
+const TABS=[["inicio","Inicio"],["mapa","Mapa"],["historia","Historia"],["opcionales","Opcionales"],["golpes","Golpes"],["secundarias","Extraños y locos"],["actividades","100 %"],["trofeos","Trofeos"],["trucos","Trucos"],["dinero","Dinero"],["eventos","Eventos"],["armas","Armas"],["vehiculos","Vehículos"],["personajes","Personajes"],["finales","Finales"],["fuentes","Fuentes"]];
 const ICO={inicio:'<path d="M3 11 12 3l9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',mapa:'<path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2zM9 4v14M15 6v14"/>',historia:'<path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h11"/>',trucos:'<path d="M6 9h4M8 7v4M15 9h.01M18 11h.01M7 5h10a5 5 0 0 1 5 5v1a5 5 0 0 1-9 3h-2a5 5 0 0 1-9-3v-1a5 5 0 0 1 5-5z"/>',mas:'<path d="M4 6h16M4 12h16M4 18h16"/>'};
 const BNAV=[["inicio","Inicio"],["mapa","Mapa"],["historia","Historia"],["trucos","Trucos"],["mas","Más"]];
 const CHAPNAME=["Prólogo","Capítulo 1","Capítulo 2","Capítulo 3","Capítulo 4","Capítulo 5"];
@@ -1083,19 +1083,20 @@ async function load(){
 }
 
 /* ---------- Vistas ---------- */
-function vHistoria(){
-  const ms=(S.data.misiones?.misiones||[]);
+function vHistoria(){return vMisiones(true)}
+function vOpcionales(){return vMisiones(false)}
+function vMisiones(prin){
+  const ms=(S.data.misiones?.misiones||[]).filter(m=>prin?m.tipo==="principal":m.tipo!=="principal");
   const q=($("#q")?.value||"").toLowerCase();
-  let h=`<h2 class="sec">Historia</h2><p class="lede">Las 109 misiones principales y 26 opcionales en orden, más 20 pasos o encargos que solo recoge PowerPyx (al final de cada capítulo). Marca las que completes. Lo que pertenece a capítulos que aún no has jugado sale oculto; las descripciones del capítulo en curso también, hasta que marques la misión.</p>
+  let h=`${prin?`<h2 class="sec">Historia</h2><p class="lede">Las ${ms.length} misiones de la trama principal, en orden. Las opcionales y los encargos están en <a href="#opcionales">Opcionales</a>, y las secundarias en <a href="#secundarias">Extraños y locos</a>. Marca las que completes.`:`<h2 class="sec">Misiones opcionales</h2><p class="lede">Las 26 misiones opcionales de la historia y 20 pasos o encargos que solo recoge PowerPyx, por capítulo. No forman parte de la trama principal. Las secundarias de personajes están en <a href="#secundarias">Extraños y locos</a>. Marca las que completes.`} Lo que pertenece a capítulos que aún no has jugado sale oculto; las descripciones del capítulo en curso también, hasta que marques la misión.</p>
   ${modoAuto?`<div class="note"><b>Modo automático activado.</b> Ves los nombres de las misiones hasta el ${cap>5?"final":CHAPNAME[cap]}; los de capítulos posteriores siguen ocultos. La descripción y los pasos de cada misión aparecen solo cuando la marcas como completada. Aquí no hay que confirmar nada ni se puede destapar a mano.</div>`:cap>0?`<div class="note warn">Vas por el ${cap>5?"final":CHAPNAME[cap]}: las misiones de historia ${cap>5?"de todos los capítulos":"desde el Prólogo hasta el "+CHAPNAME[cap-1]} se muestran sin ocultar, con su descripción y sus pasos.</div>`:""}<details class="note"><summary>Sobre los nombres en castellano</summary>Títulos en castellano de las guías de <a href="https://vandal.elespanol.com/guias/guia-grand-theft-auto-vi-trucos-consejos-y-secretos/historia-y-misiones" target="_blank" rel="noopener">Vandal</a> (prólogo y capítulos 1–2) y <a href="https://www.3djuegosguias.com/accion/todas-misiones-principales-gta-6-como-funcionan-capitulos-campana" target="_blank" rel="noopener">3DJuegos Guías</a> (capítulos 1–5), con el original en inglés al lado. Ninguna de las dos dice que sean los títulos oficiales del juego. Una etiqueta avisa cuando el nombre sale de una sola guía, cuando las guías discrepan o cuando lo he emparejado por orden. Pulsa ✎ junto a una misión para poner tú el nombre que veas en el juego; se guarda en este dispositivo y puedes copiarlo desde «Fuentes y ajustes».</details>
-  <div class="toolbar"><input class="search" id="q" type="search" placeholder="Buscar misión, lugar o personaje…" value="${esc(q)}"><button class="btn small" id="chapAll" type="button">Abrir o cerrar todos</button><label class="switch ctrl" style="color:var(--ink)" for="onlyMain"><input type="checkbox" id="onlyMain" ${store.get("onlyMain",false)?"checked":""}> Ocultar opcionales</label><label class="switch ctrl" style="color:var(--ink)" for="modoAuto"><input type="checkbox" id="modoAuto" ${modoAuto?"checked":""}> Modo automático</label></div>`;
-  const onlyMain=store.get("onlyMain",false);
+  <div class="toolbar"><input class="search" id="q" type="search" placeholder="Buscar misión, lugar o personaje…" value="${esc(q)}"><button class="btn small" id="chapAll" type="button">Abrir o cerrar todos</button><label class="switch ctrl" style="color:var(--ink)" for="modoAuto"><input type="checkbox" id="modoAuto" ${modoAuto?"checked":""}> Modo automático</label></div>`;
   for(let c=0;c<=5;c++){
-    const list=ms.filter(m=>m.capitulo===c && (!onlyMain||m.tipo==="principal"));
+    const list=ms.filter(m=>m.capitulo===c);
     const shown=list.filter(m=>!q||(m.nombre_original+" "+nm(m)+" "+(m.ubicacion_texto||"")).toLowerCase().includes(q)); if(!shown.length)continue;
     const dn=list.filter(m=>isDone(m.id)).length;
-    const op=q?true:store.get("chapOpen:"+c,c===Math.min(cap,5));
-    h+=`<details class="chap fold-chap" data-chap="${c}" ${op?"open":""}><summary class="chap-h"><span class="chev" aria-hidden="true"></span><h3>${CHAPNAME[c]}</h3><span class="count">${dn}/${list.length}</span><span class="bar"><i style="width:${list.length?dn/list.length*100:0}%"></i></span></summary><ul class="list">`;
+    const op=q?true:store.get("chapOpen:"+(prin?"":"o")+c,c===Math.min(cap,5));
+    h+=`<details class="chap fold-chap" data-chap="${prin?"":"o"}${c}" ${op?"open":""}><summary class="chap-h"><span class="chev" aria-hidden="true"></span><h3>${CHAPNAME[c]}</h3><span class="count">${dn}/${list.length}</span><span class="bar"><i style="width:${list.length?dn/list.length*100:0}%"></i></span></summary><ul class="list">`;
     for(const m of shown){
       const d=isDone(m.id), lvlDesc=(d||(!modoAuto&&c<cap))?-1:99;
       const mine_=myNames[m.id], esN=nm(m), unc=!mine_&&m.nombre_es&&m.nombre_es_estado&&!/^coinciden/.test(m.nombre_es_estado);
@@ -1103,7 +1104,7 @@ function vHistoria(){
       const meta=[mine_?spoil("ns"+m.id,c,`<span class="pill mine">Nombre tuyo</span>`,{inline:true,auto:true}):(m.nombre_es&&unc)?spoil("ns"+m.id,c,`<span class="pill src" title="${esc((m.nombre_es_nota||"")+" Fuentes: "+(m.nombre_es_fuentes||[]).join(", "))}">Nombre: ${esc(m.nombre_es_estado)}</span>`,{inline:true,auto:true}):(!m.nombre_es&&!mine_?'<span class="pill src">Sin nombre en castellano</span>':""),m.tipo==="opcional"?'<span class="pill">Opcional</span>':m.tipo==="paso_o_opcional_solo_powerpyx"?'<span class="pill src">Paso o encargo (solo PowerPyx)</span>':"",protPill(m.protagonista),m.perdible?'<span class="pill warn">Perdible</span>':"",m.golpe?spoil("g"+m.id,c,`<span class="pill heist">${esc(m.golpe)}</span>`,{inline:true,auto:true}):""].join("");
       const det=missionDetail(m);
       const body=((m.descripcion||det)?spoil("d"+m.id,lvlDesc,`${m.descripcion?`<p class="desc">${esc(m.descripcion)}</p>`:""}${m.ubicacion_texto?`<div class="where">Dónde: <b>${esc(m.ubicacion_texto)}</b></div>`:""}${det}`,{auto:true}):"")+(m.conflicto_fuentes?`<div class="where">Nota de fuentes: ${esc(m.conflicto_fuentes)}</div>`:"");
-      h+=`<li class="item ${d?"done":""}"><span class="num">${m.orden_gtabase??"·"}</span><div class="body">${name}<div class="meta">${meta}</div>${body}</div><div class="acts">${favBtn(m.id,esN,"historia",c)}<input type="checkbox" class="chk" data-done="${m.id}" ${d?"checked":""} aria-label="Completada: ${esc(esN)}"></div></li>`;
+      h+=`<li class="item ${d?"done":""}"><span class="num">${m.orden_gtabase??"·"}</span><div class="body">${name}<div class="meta">${meta}</div>${body}</div><div class="acts">${favBtn(m.id,esN,prin?"historia":"opcionales",c)}<input type="checkbox" class="chk" data-done="${m.id}" ${d?"checked":""} aria-label="Completada: ${esc(esN)}"></div></li>`;
     }
     h+=`</ul></details>`;
   }
@@ -1243,10 +1244,11 @@ function progreso(){
   let vD=0;(S.data.vehiculos?.clases||[]).forEach(c=>c.vehiculos.forEach((n,i)=>{if(isDone("v"+c.clase+i))vD++}));
   const K=(S.data.trucos?.grupos||[]).flatMap(g=>g.trucos), kD=K.filter(k=>isDone(k.id)).length;
   const E=S.data.eventos_aleatorios?.eventos||[], eD=E.filter(e=>isDone(e.id)).length;
-  const hD=ms.filter(m=>isDone(m.id)).length;
+  const MP=ms.filter(m=>m.tipo==="principal"), MO=ms.filter(m=>m.tipo!=="principal"), hD=MP.filter(m=>isDone(m.id)).length, oD=MO.filter(m=>isDone(m.id)).length;
   const r=[
-    {k:"historia",n:"Historia",d:hD,t:ms.length,p:pct(hD,ms.length),x:"misiones"},
+    {k:"historia",n:"Historia",d:hD,t:MP.length,p:pct(hD,MP.length),x:"misiones principales"},
     {k:"secundarias",n:"Extraños y locos",d:sfD,t:sfT,p:pct(sfD,sfT),x:"misiones"},
+    {k:"opcionales",n:"Opcionales",d:oD,t:MO.length,p:pct(oD,MO.length),x:"misiones y encargos"},
     {k:"actividades",n:"Lista del 100 %",d:null,t:null,p:cien,x:"media de tus contadores"},
     {k:"trofeos",n:"Trofeos",d:tD,t:T.length,p:pct(tD,T.length),x:"trofeos"},
     {k:"armas",n:"Armas",d:wD,t:50,p:pct(wD,50),x:"para el 100 %"},
@@ -1254,10 +1256,10 @@ function progreso(){
     {k:"trucos",n:"Trucos desbloqueados",d:kD,t:K.length,p:pct(kD,K.length),x:"trucos"},
     {k:"eventos",n:"Eventos aleatorios",d:eD,t:E.length,p:pct(eD,E.length),x:"de los descritos"},
   ];
-  const global=Math.round((r[0].p+r[1].p+r[2].p+r[3].p)/4);
+  const P=k=>r.find(x=>x.k===k).p, global=Math.round((P("historia")+P("secundarias")+P("actividades")+P("trofeos"))/4);
   return {r,global};
 }
-const SECS=[["mapa","Mapa","Ubicaciones sobre el mapa oficial"],["historia","Historia","Misiones con pasos"],["golpes","Golpes","Los dos grandes golpes"],["secundarias","Extraños y locos","Misiones secundarias"],["actividades","100 %","Lista de compleción"],["trofeos","Trofeos","Los 55 y la hoja de ruta"],["trucos","Trucos","Los 61 códigos"],["dinero","Dinero","Cómo ganarlo por capítulo"],["eventos","Eventos","Eventos aleatorios"],["armas","Armas","Precios y variantes"],["vehiculos","Vehículos","Escaneo y los más rápidos"],["personajes","Personajes","Quién es quién"],["finales","Finales","Con spoilers"],["fuentes","Fuentes y ajustes","Copias, importación y créditos"]];
+const SECS=[["mapa","Mapa","Ubicaciones sobre el mapa oficial"],["historia","Historia","Trama principal con pasos"],["opcionales","Opcionales","Opcionales y encargos"],["golpes","Golpes","Los dos grandes golpes"],["secundarias","Extraños y locos","Misiones secundarias"],["actividades","100 %","Lista de compleción"],["trofeos","Trofeos","Los 55 y la hoja de ruta"],["trucos","Trucos","Los 61 códigos"],["dinero","Dinero","Cómo ganarlo por capítulo"],["eventos","Eventos","Eventos aleatorios"],["armas","Armas","Precios y variantes"],["vehiculos","Vehículos","Escaneo y los más rápidos"],["personajes","Personajes","Quién es quién"],["finales","Finales","Con spoilers"],["fuentes","Fuentes y ajustes","Copias, importación y créditos"]];
 function vInicio(){
   const {r,global}=progreso(); const last=store.get("last",null); const sec=SECS.find(s=>s[0]===last);
   const F=Object.entries(favs).sort((a,b)=>(b[1].f||0)-(a[1].f||0));
@@ -1437,7 +1439,7 @@ function finishPlace(x,y){
 }
 
 /* ---------- Router ---------- */
-const VIEWS={inicio:vInicio,mas:vMas,trofeos:vTrofeos,trucos:vTrucos,dinero:vDinero,mapa:vMapa,historia:vHistoria,golpes:vGolpes,secundarias:vSecundarias,actividades:vActividades,eventos:vEventos,armas:vArmas,vehiculos:vVehiculos,personajes:vPersonajes,finales:vFinales,fuentes:vFuentes};
+const VIEWS={inicio:vInicio,opcionales:vOpcionales,mas:vMas,trofeos:vTrofeos,trucos:vTrucos,dinero:vDinero,mapa:vMapa,historia:vHistoria,golpes:vGolpes,secundarias:vSecundarias,actividades:vActividades,eventos:vEventos,armas:vArmas,vehiculos:vVehiculos,personajes:vPersonajes,finales:vFinales,fuentes:vFuentes};
 function render(keepFocus){
   const r=VIEWS[S.route]?S.route:"inicio";
   $("#tabs").innerHTML=TABS.map(([k,n])=>`<a href="#${k}" ${k===r?'aria-current="page"':""}>${n}</a>`).join("");

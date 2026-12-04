@@ -16,6 +16,7 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kanit:wght@400;600&family=Mr+Dafoe&display=swap">
+<script>(function(){try{var t=JSON.parse(localStorage.getItem("leonida:tema")||'"oscuro"');if(t==="auto")t=matchMedia("(prefers-color-scheme: light)").matches?"claro":"oscuro";document.documentElement.dataset.theme=t==="claro"?"light":"dark"}catch(e){}})()</script>
 <style>
 /* required styles */
 
@@ -740,6 +741,45 @@ nav.bottom{display:none}
   .ctrl .lbl{display:none}
 }
 @media (max-width:420px){.brand h1{font-size:24px}.top .ctrl select{max-width:118px}.switch .lbl{display:none}}
+@media (max-width:379px){.brand h1{display:none}}
+
+/* ---------- Modo claro «Vice pastel»: crema melocotón, rosa y aguamarina pastel, con el neón en los acentos (contraste AA) ---------- */
+:root[data-theme="light"]{
+  --bg:#FFF5EF; --surface:#FFFFFF; --surface-2:#FFE8F2; --input-bg:#FFFFFF;
+  --text:#2A1240; --text-muted:#6B5580;
+  --primary:#C2186F; --primary-text:#FFFFFF; --secondary:#007A72; --accent:#B45309;
+  --border:rgba(42,18,64,.12); --border-strong:rgba(42,18,64,.26);
+  --success:#0A7F55; --warning:#8A5A00; --danger:#C62F3A;
+  color-scheme:light;
+}
+:root[data-theme="light"] header.top{border-bottom:3px solid #FF3EA5;border-image:linear-gradient(90deg,#FF3EA5,#FFB37A 50%,#16E0D0) 1}
+:root[data-theme="light"] nav.bottom{border-top:2px solid #FFB3D6}
+:root[data-theme="light"] .pill{background:rgba(42,18,64,.07)}
+:root[data-theme="light"] .pill.a,:root[data-theme="light"] .pill.heist{background:#FFE0EF;color:#A8125F}
+:root[data-theme="light"] .pill.j{background:#FFEBD9}
+:root[data-theme="light"] .pill.l,:root[data-theme="light"] .pill.mine,:root[data-theme="light"] .pill.platino{background:#D9F7F3}
+:root[data-theme="light"] .pill.warn,:root[data-theme="light"] .pill.oro{background:#FFF0C7}
+:root[data-theme="light"] .pill.ok{background:#D8F5E8}
+:root[data-theme="light"] .pill.plata{background:#ECECF4;color:#5A5A78}
+:root[data-theme="light"] .pill.bronce{background:#FBE5D2;color:#8F4E12}
+:root[data-theme="light"] .note{background:#E9FBF8;border-color:#9FE6DE}
+:root[data-theme="light"] .note.warn{background:#FFF6DD;border-color:#F2D58A}
+:root[data-theme="light"] .sp.hide{background:repeating-linear-gradient(135deg,#FFE8F2 0 10px,#FAD3E6 10px 20px);border-color:rgba(194,24,111,.45)}
+:root[data-theme="light"] .modal{background:rgba(42,18,64,.45)}
+:root[data-theme="light"] .card,:root[data-theme="light"] .tile{box-shadow:0 1px 2px rgba(42,18,64,.06)}
+:root[data-theme="light"] .bar i{background:linear-gradient(90deg,#FF3EA5,#C2186F)}
+:root[data-theme="light"] .leaflet-control-attribution{background:rgba(255,255,255,.85)!important}
+:root[data-theme="light"] .side{box-shadow:0 -10px 30px rgba(42,18,64,.18)}
+:root[data-theme="light"] .mapbtn{box-shadow:0 6px 20px rgba(42,18,64,.25)}
+
+/* ---------- Botón de spoilers (visible también en el móvil) ---------- */
+.spobtn{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 10px 0 8px;border-radius:var(--radius-sm);border:1px solid var(--border-strong);background:transparent;color:var(--text);cursor:pointer;flex:none}
+.spobtn svg{width:20px;height:20px;flex:none}
+.spobtn .st{display:flex;flex-direction:column;line-height:1.1;text-align:left}
+.spobtn .st small{font-size:10px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--text-muted)}
+.spobtn .st b{font-size:13px;font-weight:600}
+.spobtn[aria-pressed="true"]{border-color:var(--primary);color:var(--primary)}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 2px}
 
 /* ---------- Estructura ---------- */
 main{flex:1;padding:18px max(14px,env(safe-area-inset-right,0px)) 48px max(14px,env(safe-area-inset-left,0px));width:100%;max-width:1100px;margin:0 auto}
@@ -943,7 +983,7 @@ details.fold-chap .chev{display:block;margin-right:2px}
         <option value="0">Prólogo</option><option value="1">Capítulo 1</option><option value="2">Capítulo 2</option>
         <option value="3">Capítulo 3</option><option value="4">Capítulo 4</option><option value="5">Capítulo 5</option><option value="6">Final (todo visto)</option>
       </select></label>
-    <label class="ctrl switch" for="spo"><input type="checkbox" id="spo" aria-label="Mostrar spoilers"><span class="lbl">Spoilers</span></label>
+    <button type="button" class="spobtn" id="spo" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/><path class="tachado" d="M3 3l18 18"/></svg><span class="st"><small>Spoilers</small><b id="spoSt">Ocultos</b></span></button>
   </div>
   <nav class="tabs" id="tabs" aria-label="Secciones"></nav>
 </header>
@@ -1092,6 +1132,20 @@ function askCap(v){
 }
 function alertBox(msg){document.body.insertAdjacentHTML("beforeend",`<div id="modal" class="modal" role="alertdialog" aria-modal="true"><div class="mbox"><p>${esc(msg)}</p><div class="toolbar" style="justify-content:flex-end;margin:0"><button class="btn primary" id="capNo">Vale</button></div></div></div>`)}
 function closeModal(){$("#modal")?.remove()}
+/* ---------- Botón de spoilers ---------- */
+function pintaSpo(){const b=$("#spo");if(!b)return;b.setAttribute("aria-pressed",String(showSp));$("#spoSt").textContent=showSp?"Visibles":"Ocultos";b.querySelector(".tachado").style.display=showSp?"none":"";
+  b.title=showSp?"Los spoilers se ven todos. Toca para volver a ocultarlos.":"Los spoilers están ocultos. Toca para mostrarlos todos.";b.setAttribute("aria-label",b.title)}
+function askSpo(){document.body.insertAdjacentHTML("beforeend",`<div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="mdt"><div class="mbox"><h3 id="mdt">¿Mostrar todos los spoilers?</h3><p>Este botón controla lo que la guía oculta para no destriparte la historia. Ahora mismo están <b>ocultos</b>: nombres, descripciones y pasos de las misiones de capítulos a los que aún no has llegado, trofeos de la historia, finales, golpes…</p><p>Si los muestras, se verá <b>todo</b>, aunque no hayas llegado a ese capítulo. Puedes volver a ocultarlos cuando quieras con el mismo botón.</p><div class="toolbar" style="justify-content:flex-end;margin:0"><button class="btn" id="capNo">Mejor no</button><button class="btn primary" id="spoOk">Mostrar spoilers</button></div></div></div>`);$("#capNo").focus()}
+/* ---------- Tema: oscuro (por defecto), claro o automático ---------- */
+let tema=store.get("tema","oscuro");
+const mqClaro=matchMedia("(prefers-color-scheme: light)");
+function aplicarTema(){const t=tema==="auto"?(mqClaro.matches?"claro":"oscuro"):tema, l=t==="claro";document.documentElement.dataset.theme=l?"light":"dark";
+  const m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",l?"#FFF5EF":"#1A0B2E")}
+mqClaro.addEventListener?.("change",()=>{if(tema==="auto")aplicarTema()});
+aplicarTema();
+function selTema(){return `<div class="seg" role="group" aria-label="Apariencia">${[["oscuro","Oscuro"],["claro","Claro"],["auto","Como el teléfono"]].map(([k,n])=>`<button type="button" class="chip" data-tema="${k}" aria-pressed="${tema===k}">${n}</button>`).join("")}</div>`}
+function ajustesRapidos(){return `<div class="card" style="margin-bottom:16px"><div class="k">Apariencia</div><p class="where" style="margin:0">Oscuro es el de siempre; claro es la versión pastel y neón para el día.</p>${selTema()}</div>
+  <div class="card" style="margin-bottom:16px"><div class="k">Spoilers</div><p class="desc" style="margin:0">El botón del ojo de arriba a la derecha decide qué se oculta. Con <b>Ocultos</b> (ojo tachado) solo ves lo que corresponde al capítulo que eliges en el selector de capítulo; lo demás sale tapado y se destapa tocándolo. Con <b>Visibles</b> se ve todo. Ahora están <b>${showSp?"visibles":"ocultos"}</b>.</p><div class="toolbar" style="margin:8px 0 0"><button class="btn" id="spoToggle">${showSp?"Volver a ocultarlos":"Mostrar spoilers"}</button></div></div>`}
 function gridRef(x,y){let c=0,r=0,b=1e9;COLX.forEach((v,i)=>{const d=Math.abs(v-x);if(d<b){b=d;c=i}});b=1e9;ROWY.forEach((v,i)=>{const d=Math.abs(v-y);if(d<b){b=d;r=i}});return ROWS[r]+(c+1)}
 function protPill(p){if(!p||!PROT[p])return"";const[c,t]=PROT[p];return `<span class="pill ${c}">${t}</span>`}
 
@@ -1246,6 +1300,7 @@ function vFuentes(){
   <div class="card" style="margin-bottom:16px"><div class="k">Mapa oficial</div><h4>${esc(M?.titulo_oficial)}</h4><p class="desc">Imagen publicada por Rockstar Games en <a href="https://www.rockstargames.com/VI/media" target="_blank" rel="noopener">rockstargames.com/VI/media</a> (2.805 × 3.840 px). © Rockstar Games / Take-Two Interactive. Se usa aquí para uso personal y no comercial.</p><p class="where">Cuadrícula de referencia del propio mapa: columnas 1–9, filas A–M.</p><p class="desc">Ubicaciones: ${(S.data.puntos||[]).length.toLocaleString("es-ES")} puntos del <a href="https://www.gtabase.com/gta-6/map/" target="_blank" rel="noopener">mapa interactivo de GTABase</a> (© GTABase), copiados el 29/11/2026 solo para uso privado. Se han trasladado al mapa oficial con una transformación afín calculada superponiendo la silueta de tierra de ambos mapas; a la escala del mapa, el desfase debería quedarse en unas decenas de metros del juego.</p></div>
   <div class="card" style="margin-bottom:16px"><div class="k">Ubicaciones privadas</div><p class="desc">${S.puntosImportados?`Tienes ${(S.data.puntos||[]).length.toLocaleString("es-ES")} puntos importados en este dispositivo.`:(S.data.puntos||[]).length?"Los puntos vienen incluidos en esta copia de la app.":"Esta copia no incluye los puntos de GTABase. Importa tu archivo privado <b>puntos.json</b> para verlos en el mapa; se guarda solo en este dispositivo."}</p><div class="toolbar" style="margin:8px 0 0"><label class="btn">Importar puntos.json<input type="file" id="ptsFile" accept=".json,application/json" hidden></label>${S.puntosImportados?'<button class="btn" id="ptsDel">Borrar puntos importados</button>':""}</div></div>
   <div class="tw"><table class="t"><thead><tr><th>Fuente</th><th>Nota</th></tr></thead><tbody>${(Fs?.fuentes||[]).map(f=>`<tr><td><a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.id)}</a></td><td>${esc(f.nota)}</td></tr>`).join("")}</tbody></table></div>
+  <div class="card" style="margin-bottom:16px"><div class="k">Apariencia</div>${selTema()}</div>
   <p class="where">Guía no oficial. No está afiliada a Rockstar Games ni a GTABase. Datos recopilados el 29/11/2026.</p>
   <div class="toolbar" style="margin-top:16px"><button class="btn" id="resetRev">Volver a ocultar todos los spoilers</button><button class="btn" id="copyAll">Copiar todo mi progreso</button><button class="btn" id="pasteAll">Restaurar progreso</button><button class="btn" id="copyMine">Copiar mis marcadores (JSON)</button><button class="btn" id="copyNames">Copiar mis nombres de misiones (JSON)</button><button class="btn" id="pasteNames">Pegar nombres guardados</button></div><p class="where">Has editado ${Object.keys(myNames).length} nombres de misiones.</p>`;
 }
@@ -1297,7 +1352,7 @@ function vInicio(){
   <p class="where" style="margin-top:16px">El progreso se guarda solo en este dispositivo. Puedes copiarlo desde <a href="#fuentes">Fuentes y ajustes</a>.</p>`;
 }
 function vMas(){
-  return `<h2 class="sec">Todas las secciones</h2><div class="tiles">${SECS.map(s=>`<a class="tile" href="#${s[0]}">${esc(s[1])}<small>${esc(s[2])}</small></a>`).join("")}</div>`;
+  return `<h2 class="sec">Ajustes rápidos</h2>${ajustesRapidos()}<h2 class="sec">Todas las secciones</h2><div class="tiles">${SECS.map(s=>`<a class="tile" href="#${s[0]}">${esc(s[1])}<small>${esc(s[2])}</small></a>`).join("")}</div>`;
 }
 
 /* ---------- Trofeos ---------- */
@@ -1545,7 +1600,6 @@ document.addEventListener("change",e=>{
   else if(t.id==="cap"){const v=+t.value; if(v>cap&&!showSp){t.value=String(cap);askCap(v)}else{if(v>cap)tickPrev(v);cap=v;store.set("cap",cap);render()}}
   else if(t.id==="modoAuto"){modoAuto=t.checked;store.set("modoAuto",modoAuto);render()}
   else if(t.id==="ptsFile"&&t.files[0]){t.files[0].text().then(txt=>{const a=JSON.parse(txt);if(!Array.isArray(a)||!Array.isArray(a[0]))throw 0;store.set("puntos_importados",a);if(store.get("puntos_importados",null)==null)throw new Error("sin espacio");S.data.puntos=a;S.puntosImportados=true;render()}).catch(err=>alertBox("No se pudo importar: el archivo no es un puntos.json válido o no hay espacio en el navegador."))}
-  else if(t.id==="spo"){showSp=t.checked;store.set("sp",showSp);render()}
 });
 document.addEventListener("input",e=>{if(e.target.id==="q")render(true);else if(e.target.id==="mq")searchPoints(e.target.value)});
 document.addEventListener("toggle",e=>{const d=e.target;if(!d.dataset)return;if(d.dataset.grp)store.set("open:"+d.dataset.grp,d.open);if(d.dataset.chap!=null&&!$("#q")?.value)store.set("chapOpen:"+d.dataset.chap,d.open)},true);
@@ -1576,6 +1630,9 @@ document.addEventListener("click",async e=>{
   else if(t.dataset.cancelname)render();
   else if(t.id==="capOk"){cap=+t.dataset.v;tickPrev(cap);store.set("cap",cap);$("#cap").value=String(cap);closeModal();render()}
   else if(t.id==="capNo"){closeModal()}
+  else if(t.id==="spo"||t.id==="spoToggle"){if(showSp){showSp=false;store.set("sp",false);pintaSpo();render()}else askSpo()}
+  else if(t.id==="spoOk"){showSp=true;store.set("sp",true);closeModal();pintaSpo();render()}
+  else if(t.dataset.tema){tema=t.dataset.tema;store.set("tema",tema);aplicarTema();render()}
   else if(t.id==="copyNames"){const txt=JSON.stringify(myNames,null,1);try{await navigator.clipboard.writeText(txt);t.textContent="Copiado"}catch(err){t.insertAdjacentHTML("afterend",`<textarea readonly style="width:100%;height:120px;margin-top:8px">${esc(txt)}</textarea>`)}}
   else if(t.id==="pasteNames"){t.insertAdjacentHTML("afterend",`<div style="width:100%"><textarea id="namesIn" style="width:100%;height:120px;margin-top:8px" placeholder='{"m002":"Día de pesca"}'></textarea><button class="btn" id="namesLoad">Cargar</button></div>`);t.remove()}
   else if(t.id==="namesLoad"){try{const o=JSON.parse($("#namesIn").value);if(!o||typeof o!=="object"||Array.isArray(o))throw 0;for(const[k,v] of Object.entries(o))if(typeof v==="string"&&v.trim())myNames[k]=v.trim();store.set("nombres",myNames);render()}catch(err){t.textContent="El texto no es un JSON válido"}}
@@ -1588,7 +1645,7 @@ document.addEventListener("click",async e=>{
   else if(t.id==="copyMine"){const txt=JSON.stringify(mine,null,1);try{await navigator.clipboard.writeText(txt);t.textContent="Copiado"}catch(err){t.insertAdjacentHTML("afterend",`<textarea readonly style="width:100%;height:120px;margin-top:8px">${esc(txt)}</textarea>`)}}
 });
 (async function(){
-  $("#cap").value=String(cap); $("#spo").checked=showSp;
+  $("#cap").value=String(cap); pintaSpo();
   S.route=(location.hash||"#inicio").slice(1); render();
   await load(); render();
 })();

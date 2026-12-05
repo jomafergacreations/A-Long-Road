@@ -968,9 +968,34 @@ details.fold-chap .chev{display:block;margin-right:2px}
   .cols{columns:1}
 }
 
-/* Movimiento mínimo */
-.sp.revealed{animation:unveil var(--duration) var(--ease)}
-@keyframes unveil{from{opacity:.3}to{opacity:1}}
+/* Movimiento: suave y corto, solo opacidad y desplazamiento (ligero en el móvil) */
+.sp.revealed{animation:unveil .35s var(--ease)}
+@keyframes unveil{from{opacity:0;transform:scale(.98)}to{opacity:1;transform:none}}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+@keyframes sheet{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+@keyframes grow{from{width:0}}
+@keyframes pop{0%{transform:scale(1)}40%{transform:scale(1.22)}100%{transform:scale(1)}}
+@keyframes tick{from{opacity:0;transform:rotate(45deg) translate(-1px,-1px) scale(.3)}to{opacity:1;transform:rotate(45deg) translate(-1px,-1px) scale(1)}}
+@keyframes navpop{0%{transform:translateY(0)}45%{transform:translateY(-4px)}100%{transform:translateY(0)}}
+main.enter:not(.full)>*{animation:rise .32s var(--ease) both}
+main.enter:not(.full)>*:nth-child(2){animation-delay:.03s}main.enter:not(.full)>*:nth-child(3){animation-delay:.06s}
+main.enter:not(.full)>*:nth-child(4){animation-delay:.09s}main.enter:not(.full)>*:nth-child(5){animation-delay:.12s}
+main.enter:not(.full)>*:nth-child(6){animation-delay:.15s}main.enter:not(.full)>*:nth-child(n+7){animation-delay:.18s}
+main.enter.full{animation:fadein .3s var(--ease) both}
+main.enter .bar i{animation:grow .7s var(--ease) both .1s}
+.modal{animation:fadein .2s var(--ease) both}
+.modal .mbox{animation:sheet .28s var(--ease) both}
+details.opening>*:not(summary){animation:rise .26s var(--ease) both}
+.chk{transition:background-color .18s var(--ease),border-color .18s var(--ease)}
+.chk.pop{animation:pop .32s var(--ease)}
+.chk.pop:checked::after{animation:tick .22s var(--ease) both .05s}
+.fav.pop{animation:pop .32s var(--ease)}
+.btn,.chip,.tile,.spobtn,nav.tabs a{transition:transform .12s var(--ease),background-color var(--duration) var(--ease),color var(--duration) var(--ease),border-color var(--duration) var(--ease)}
+.btn:active,.chip:active,.tile:active,.spobtn:active{transform:scale(.97)}
+nav.bottom a{transition:color var(--duration) var(--ease)}
+nav.bottom.chg a[aria-current="page"] svg{animation:navpop .34s var(--ease)}
+html.theming,html.theming *{transition:background-color .4s var(--ease),color .4s var(--ease),border-color .4s var(--ease),fill .4s,stroke .4s!important}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
 </style>
 
@@ -1349,7 +1374,7 @@ function vFuentes(){
 let favs=store.get("fav",{});
 function favBtn(id,label,route,lvl=0){const on=!!favs[id];return `<button type="button" class="fav" data-fav="${esc(id)}" data-fl="${esc(label)}" data-fr="${esc(route)}" data-flv="${lvl}" aria-pressed="${on}" aria-label="${on?"Quitar de":"Añadir a"} favoritos: ${esc(label)}" title="Favorito">${on?"★":"☆"}</button>`}
 function toggleFav(b){const id=b.dataset.fav;if(favs[id])delete favs[id];else favs[id]={t:b.dataset.fl,r:b.dataset.fr,l:+b.dataset.flv||0,f:Date.now()};store.set("fav",favs);
-  const on=!!favs[id];document.querySelectorAll(`[data-fav="${CSS.escape(id)}"]`).forEach(x=>{x.setAttribute("aria-pressed",String(on));x.textContent=on?"★":"☆"});if(S.route==="inicio")render()}
+  const on=!!favs[id];document.querySelectorAll(`[data-fav="${CSS.escape(id)}"]`).forEach(x=>{x.setAttribute("aria-pressed",String(on));x.textContent=on?"★":"☆";x.classList.remove("pop");void x.offsetWidth;x.classList.add("pop")});if(S.route==="inicio")render()}
 
 /* ---------- Progreso ---------- */
 function pct(a,b){return b?Math.min(100,Math.round(a/b*100)):0}
@@ -1623,8 +1648,9 @@ function render(keepFocus){
   let pos=null; const q=$("#q"); if(keepFocus&&q&&document.activeElement===q)pos=q.selectionStart;
   if(S.map&&r!=="mapa"){S.map.remove();S.map=null}
   main.innerHTML=VIEWS[r]();
-  if(S.lastRoute!==r){main.classList.remove("enter");void main.offsetWidth;main.classList.add("enter");S.lastRoute=r;clearTimeout(S.enterT);S.enterT=setTimeout(()=>main.classList.remove("enter"),700)}
+  if(S.lastRoute!==r){main.classList.remove("enter");void main.offsetWidth;main.classList.add("enter");S.lastRoute=r;const bn=$("#bnav");bn.classList.add("chg");clearTimeout(S.enterT);S.enterT=setTimeout(()=>{main.classList.remove("enter");bn.classList.remove("chg")},1000)}
   addEyes(main);
+  if(S.pop){main.querySelector(`[data-done="${CSS.escape(S.pop)}"]`)?.classList.add("pop");S.pop=null}
   if(r==="mapa"){try{initMap()}catch(err){const m=$("#map");if(m)m.innerHTML=`<p class="empty" style="padding:16px;color:#fff">No se pudo cargar el mapa: ${esc(err.message)}</p>`}}
   if(pos!=null){const n=$("#q");n.focus();n.setSelectionRange(pos,pos)}
 }
@@ -1632,7 +1658,7 @@ function route(){S.route=(location.hash||"#inicio").slice(1);render()}
 window.addEventListener("hashchange",route);
 document.addEventListener("change",e=>{
   const t=e.target;
-  if(t.dataset.done){toggleDone(t.dataset.done,t.checked);if(t.dataset.done[0]==="p"&&S.map){drawLayers()}else render()}
+  if(t.dataset.done){toggleDone(t.dataset.done,t.checked);S.pop=t.dataset.done;if(t.dataset.done[0]==="p"&&S.map){drawLayers()}else render()}
   else if(t.dataset.cat){const v=catVis();t.checked?v.add(t.dataset.cat):v.delete(t.dataset.cat);setCatVis(v);drawLayers()}
   else if(t.id==="hideFound"){store.set("hideFound",t.checked);drawLayers()}
   else if(t.id==="onlyMain"){store.set("onlyMain",t.checked);render()}
@@ -1645,6 +1671,7 @@ document.addEventListener("change",e=>{
 });
 document.addEventListener("input",e=>{if(e.target.id==="q")render(true);else if(e.target.id==="mq")searchPoints(e.target.value)});
 document.addEventListener("toggle",e=>{const d=e.target;if(!d.dataset)return;if(d.dataset.grp)store.set("open:"+d.dataset.grp,d.open);if(d.dataset.chap!=null&&!$("#q")?.value)store.set("chapOpen:"+d.dataset.chap,d.open)},true);
+document.addEventListener("click",e=>{const sm=e.target.closest("summary");const d=sm&&sm.parentElement;if(d&&d.tagName==="DETAILS"&&!d.open){d.classList.add("opening");setTimeout(()=>d.classList.remove("opening"),400)}},true);
 document.addEventListener("click",async e=>{
   const t=e.target.closest("button,[data-cnt]"); if(!t)return;
   if(t.dataset.showcats){const v=new Set(expandCats(t.dataset.showcats));setCatVis(v);store.set("view",null);location.hash="#mapa";return}
@@ -1681,7 +1708,7 @@ document.addEventListener("click",async e=>{
   else if(t.id==="rsAll")askReset("all");
   else if(t.id==="rsOk")doReset(t.dataset.t,!!$("#rsRe")?.checked);
   else if(t.id==="spoOk"){showSp=true;store.set("sp",true);closeModal();pintaSpo();render()}
-  else if(t.dataset.tema){tema=t.dataset.tema;store.set("tema",tema);aplicarTema();render()}
+  else if(t.dataset.tema){const h=document.documentElement;h.classList.add("theming");clearTimeout(S.themeT);S.themeT=setTimeout(()=>h.classList.remove("theming"),450);tema=t.dataset.tema;store.set("tema",tema);aplicarTema();render()}
   else if(t.id==="copyNames"){const txt=JSON.stringify(myNames,null,1);try{await navigator.clipboard.writeText(txt);t.textContent="Copiado"}catch(err){t.insertAdjacentHTML("afterend",`<textarea readonly style="width:100%;height:120px;margin-top:8px">${esc(txt)}</textarea>`)}}
   else if(t.id==="pasteNames"){t.insertAdjacentHTML("afterend",`<div style="width:100%"><textarea id="namesIn" style="width:100%;height:120px;margin-top:8px" placeholder='{"m002":"Día de pesca"}'></textarea><button class="btn" id="namesLoad">Cargar</button></div>`);t.remove()}
   else if(t.id==="namesLoad"){try{const o=JSON.parse($("#namesIn").value);if(!o||typeof o!=="object"||Array.isArray(o))throw 0;for(const[k,v] of Object.entries(o))if(typeof v==="string"&&v.trim())myNames[k]=v.trim();store.set("nombres",myNames);render()}catch(err){t.textContent="El texto no es un JSON válido"}}

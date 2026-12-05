@@ -1127,9 +1127,30 @@ function prevMain(v){return (S.data.misiones?.misiones||[]).filter(m=>m.tipo==="
 function tickPrev(v){if(!S.data.misiones)return 0;let n=0;prevMain(v).forEach(m=>{if(!done[m.id]){done[m.id]=1;n++}});if(n)store.set("done",done);store.set("capAplicado",v);return n}
 // Al abrir la app: si el capítulo guardado aún no se ha aplicado (p. ej. se eligió antes de la v10), marca ya las principales anteriores
 function syncCap(){if(S.data.misiones&&store.get("capAplicado",-1)!==cap)tickPrev(cap)}
+/* ---------- Bienvenida: la primera vez, cada persona indica por dónde va ---------- */
+function chapMain(v){return (S.data.misiones?.misiones||[]).filter(m=>m.tipo==="principal"&&m.capitulo===v)}
+function vBienvenida(){
+  const b=S.bv||(S.bv={cap:cap,last:-1,sp:showSp}); const ms=b.cap<=5?chapMain(b.cap):[];
+  const opts=[...CHAPNAME.map((n,i)=>[i,i===0?"Prólogo (acabo de empezar)":n]),[6,"Ya me he pasado la historia"]];
+  return `<h2 class="sec">Te damos la bienvenida a la guía</h2><p class="lede">Es una guía no oficial de GTA VI para ir marcando lo que haces. Antes de empezar, dinos por dónde vas para que no te destripe nada de lo que aún no has jugado. Se guarda solo en este teléfono y puedes cambiarlo cuando quieras.</p>
+  ${store.get("bienvenida",0)?`<div class="note warn">Lo que ya tengas marcado se mantiene. Si quieres empezar de cero, usa «Restablecer» en Más.</div>`:""}
+  <div class="card" style="margin-bottom:16px"><div class="k">1 · ¿Por qué capítulo vas?</div><select id="bvCap" style="width:100%;min-height:44px;margin-top:6px">${opts.map(([v,n])=>`<option value="${v}" ${v===b.cap?"selected":""}>${esc(n)}</option>`).join("")}</select>
+   <p class="where" style="margin:8px 0 0">${b.cap===0?"No se marcará nada.":b.cap>5?"Se marcarán todas las misiones principales.":`Se marcarán como completadas las misiones principales del Prólogo${b.cap>1?" al "+esc(CHAPNAME[b.cap-1]):""}.`}</p></div>
+  ${b.cap<=5?`<div class="card" style="margin-bottom:16px"><div class="k">2 · Última misión que has terminado (opcional)</div>${ms.length?`<select id="bvLast" style="width:100%;min-height:44px;margin-top:6px"><option value="-1">Ninguna de este capítulo todavía</option>${ms.map((m,i)=>`<option value="${i}" ${i===b.last?"selected":""}>${i+1}. ${esc(nm(m))}</option>`).join("")}</select><p class="where" style="margin:8px 0 0">Solo salen los nombres de las misiones del ${esc(CHAPNAME[b.cap])}; las de capítulos siguientes no se muestran.</p>`:`<p class="where">Cargando la lista de misiones…</p>`}</div>`:""}
+  <div class="card" style="margin-bottom:16px"><div class="k">${b.cap<=5?"3":"2"} · Spoilers</div><div class="seg" role="group" aria-label="Spoilers"><button type="button" class="chip" data-bvsp="0" aria-pressed="${!b.sp}">Ocultos (recomendado)</button><button type="button" class="chip" data-bvsp="1" aria-pressed="${b.sp}">Visibles: quiero verlo todo</button></div><p class="where" style="margin:6px 0 0">Con «Ocultos», lo de capítulos posteriores sale tapado. Lo puedes cambiar luego con el botón del ojo de arriba.</p></div>
+  <div class="card" style="margin-bottom:16px"><div class="k">${b.cap<=5?"4":"3"} · Apariencia</div>${selTema()}</div>
+  <div class="toolbar"><button class="btn primary" id="bvOk">Empezar</button><button class="btn" id="bvSkip">Saltar</button></div>`;
+}
+function aplicarBienvenida(){
+  const b=S.bv||{cap:cap,last:-1,sp:showSp};
+  cap=b.cap;store.set("cap",cap);$("#cap").value=String(cap);tickPrev(cap);
+  if(cap<=5&&b.last>=0){chapMain(cap).slice(0,b.last+1).forEach(m=>{done[m.id]=1});store.set("done",done)}
+  showSp=!!b.sp;store.set("sp",showSp);pintaSpo();store.set("bienvenida",1);S.bv=null;
+  if(location.hash==="#inicio")render();else location.hash="#inicio"}
+
 /* ---------- Modo reset ---------- */
 function resetCard(){return `<div class="card" style="margin-bottom:16px"><div class="k">Restablecer</div><p class="where" style="margin:0">Si lo marcado no cuadra con el capítulo por el que vas, arréglalo aquí. Antes de borrar nada puedes guardar una copia con «Copiar todo mi progreso» en <a href="#fuentes">Fuentes y ajustes</a>.</p>
-  <div class="toolbar" style="margin:8px 0 0">${cap>0?`<button class="btn" id="rsCap">Marcar lo anterior al ${esc(cap>5?"final":CHAPNAME[cap])}</button>`:""}<button class="btn" id="rsHist">Borrar el progreso de la historia</button><button class="btn" id="rsAll">Borrar todo mi progreso</button></div></div>`}
+  <div class="toolbar" style="margin:8px 0 0">${cap>0?`<button class="btn" id="rsCap">Marcar lo anterior al ${esc(cap>5?"final":CHAPNAME[cap])}</button>`:""}<button class="btn" id="rsHist">Borrar el progreso de la historia</button><button class="btn" id="rsAll">Borrar todo mi progreso</button><a class="btn" href="#bienvenida">Repetir la bienvenida</a></div></div>`}
 function askReset(tipo){
   const capTxt=cap>5?"todos los capítulos":(cap===0?"":"del Prólogo al "+CHAPNAME[cap-1]);
   const T={cap:["¿Marcar las misiones anteriores?",`Se marcarán como completadas las <b>${prevMain(cap).filter(m=>!done[m.id]).length}</b> misiones principales ${esc(capTxt)} que aún no lo estaban. Las opcionales y lo demás no se tocan.`,"Marcar"],
@@ -1590,13 +1611,13 @@ function vActualizar(){
 }
 
 /* ---------- Router ---------- */
-const VIEWS={inicio:vInicio,actualizar:vActualizar,opcionales:vOpcionales,mas:vMas,trofeos:vTrofeos,trucos:vTrucos,dinero:vDinero,mapa:vMapa,historia:vHistoria,golpes:vGolpes,secundarias:vSecundarias,actividades:vActividades,eventos:vEventos,armas:vArmas,vehiculos:vVehiculos,personajes:vPersonajes,finales:vFinales,fuentes:vFuentes};
+const VIEWS={bienvenida:vBienvenida,inicio:vInicio,actualizar:vActualizar,opcionales:vOpcionales,mas:vMas,trofeos:vTrofeos,trucos:vTrucos,dinero:vDinero,mapa:vMapa,historia:vHistoria,golpes:vGolpes,secundarias:vSecundarias,actividades:vActividades,eventos:vEventos,armas:vArmas,vehiculos:vVehiculos,personajes:vPersonajes,finales:vFinales,fuentes:vFuentes};
 function render(keepFocus){
   const r=VIEWS[S.route]?S.route:"inicio";
   $("#tabs").innerHTML=TABS.map(([k,n])=>`<a href="#${k}" ${k===r?'aria-current="page"':""}>${n}</a>`).join("");
   const inB=BNAV.some(([k])=>k===r);
   $("#bnav").innerHTML=BNAV.map(([k,n])=>`<a href="#${k}" ${(k===r||(k==="mas"&&!inB))?'aria-current="page"':""}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICO[k]}</svg>${n}</a>`).join("");
-  if(r!=="inicio"&&r!=="mas")store.set("last",r);
+  if(!["inicio","mas","bienvenida","actualizar"].includes(r))store.set("last",r);
   if(S.lastRoute!==r)window.scrollTo(0,0);
   const main=$("#main"); main.classList.toggle("full",r==="mapa");
   let pos=null; const q=$("#q"); if(keepFocus&&q&&document.activeElement===q)pos=q.selectionStart;
@@ -1617,6 +1638,8 @@ document.addEventListener("change",e=>{
   else if(t.id==="onlyMain"){store.set("onlyMain",t.checked);render()}
   else if(t.id==="armOrd"){store.set("armOrd",t.value);render()}
   else if(t.id==="cap"){const v=+t.value; if(v>cap&&!showSp){t.value=String(cap);askCap(v)}else{if(v>cap)tickPrev(v);else store.set("capAplicado",v);cap=v;store.set("cap",cap);render()}}
+  else if(t.id==="bvCap"){S.bv={...(S.bv||{sp:showSp}),cap:+t.value,last:-1};render()}
+  else if(t.id==="bvLast"){(S.bv||(S.bv={cap,sp:showSp})).last=+t.value}
   else if(t.id==="modoAuto"){modoAuto=t.checked;store.set("modoAuto",modoAuto);render()}
   else if(t.id==="ptsFile"&&t.files[0]){t.files[0].text().then(txt=>{const a=JSON.parse(txt);if(!Array.isArray(a)||!Array.isArray(a[0]))throw 0;store.set("puntos_importados",a);if(store.get("puntos_importados",null)==null)throw new Error("sin espacio");S.data.puntos=a;S.puntosImportados=true;render()}).catch(err=>alertBox("No se pudo importar: el archivo no es un puntos.json válido o no hay espacio en el navegador."))}
 });
@@ -1651,6 +1674,9 @@ document.addEventListener("click",async e=>{
   else if(t.id==="capNo"){closeModal()}
   else if(t.id==="spo"||t.id==="spoToggle"){if(showSp){showSp=false;store.set("sp",false);pintaSpo();render()}else askSpo()}
   else if(t.id==="rsCap")askReset("cap");
+  else if(t.dataset.bvsp!=null){(S.bv||(S.bv={cap,last:-1})).sp=t.dataset.bvsp==="1";render()}
+  else if(t.id==="bvOk")aplicarBienvenida();
+  else if(t.id==="bvSkip"){store.set("bienvenida",1);S.bv=null;location.hash="#inicio"}
   else if(t.id==="rsHist")askReset("hist");
   else if(t.id==="rsAll")askReset("all");
   else if(t.id==="rsOk")doReset(t.dataset.t,!!$("#rsRe")?.checked);
@@ -1669,6 +1695,7 @@ document.addEventListener("click",async e=>{
 });
 (async function(){
   $("#cap").value=String(cap); pintaSpo();
+  if(!store.get("bienvenida",0)){if(Object.keys(done).length||cap>0)store.set("bienvenida",1);else if(!location.hash||location.hash==="#inicio")history.replaceState(null,"","#bienvenida")}
   S.route=(location.hash||"#inicio").slice(1); render();
   await load(); syncCap(); render();
 })();
